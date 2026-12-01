@@ -39,6 +39,7 @@ within each directory where available.
 | clay-r6 | [ah-cog/Clay](https://github.com/ah-cog/Clay/tree/master/Circuit/R6) | MIT | Michael Gubbels |
 | digital-convertor | [wodykr/orcad_project](https://github.com/wodykr/orcad_project/tree/main/Digital_Convertor) | LGPL-3.0 | wodykr |
 | gprino-lf | [miricip/GPRino](https://github.com/miricip/GPRino/tree/main/Hardware) | MIT | Mirel Paun |
+| labcomm-projecton | [kiki30501/Orcad-Projects](https://github.com/kiki30501/Orcad-Projects/tree/main/labComm_projecton) | No license file | kiki30501 |
 | CutiePi | [cutiepi-io/cutiepi-board](https://github.com/cutiepi-io/cutiepi-board) | BSD 3-Clause | Zhang "Iron Pillar" Hogan, Raspberry Pi (Trading) Ltd |
 | LAUNCHXL-CC1310 | [peterkappelt/kHome](https://github.com/peterkappelt/kHome) | No license file | Peter Kappelt |
 | multio | [fenlogic/multio](https://github.com/fenlogic/multio) | GPL-3.0-or-later (upstream README; included LICENCE contains LGPL-3.0) | Fen Logic Ltd / Gert van Loo |
@@ -48,6 +49,7 @@ within each directory where available.
 | parallella-aafm | [parallella/parallella-hw](https://github.com/parallella/parallella-hw/tree/master/aafm) | CC BY-SA 3.0 US | Parallella Foundation |
 | parallella-meta-carrier | [parallella/parallella-hw](https://github.com/parallella/parallella-hw/tree/master/meta_carrier) | CC BY-SA 3.0 US | Parallella Foundation |
 | pintowin-sensor-board | [4lc0n/PinToWin](https://github.com/4lc0n/PinToWin) | MIT | 4lc0n |
+| scr-236 | [janghe11/Allegro_OrCAD_PCB_Design](https://github.com/janghe11/Allegro_OrCAD_PCB_Design/tree/master/1004) | No license file | janghe11 |
 
 ## KiCad Fixtures
 
