@@ -23,7 +23,7 @@ within each directory where available.
 | qfsae-bspd-variant | [qfsae/pcb](https://github.com/qfsae/pcb/tree/master/bspd/002) | MIT | Queen's Formula SAE |
 | mixr-power | [MIXR-FYDP/mixr-hardware](https://github.com/MIXR-FYDP/mixr-hardware) | MIT | Taiping Li |
 | misko3 | [mjankovec/MiSKo3](https://github.com/mjankovec/MiSKo3) | GPL-3.0 | Matic Jankovec |
-| solarcar-bms | [zbrozek/solarcar-batterypack](https://github.com/zbrozek/solarcar-batterypack) | MIT | Kevin Brozek |
+| solarcar-bms | [zbrozek/solarcar-batterypack](https://github.com/zbrozek/solarcar-batterypack) | MIT | Sasha Zbrozek |
 | fmc-dio-32chlvdsa | [ohwr/project/fmc-dio-32chlvdsa](https://gitlab.com/ohwr/project/fmc-dio-32chlvdsa) | CERN-OHL-1.1 | CERN |
 | easyinverter | [hildogjr/easyinverter](https://github.com/hildogjr/easyinverter) | GPL-3.0 | Hildo Guillardi Júnior and contributors |
 
