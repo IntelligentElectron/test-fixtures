@@ -1,0 +1,4 @@
+(sym_lib_table
+  (lib (name NC_Thermometer-rescue)(type Legacy)(uri ${KIPRJMOD}/NC_Thermometer-rescue.lib)(options "")(descr ""))
+  (lib (name IR_Thermometer-rescue)(type Legacy)(uri ${KIPRJMOD}/IR_Thermometer-rescue.lib)(options "")(descr ""))
+)

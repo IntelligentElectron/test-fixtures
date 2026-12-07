@@ -5,9 +5,12 @@ tooling. Consumed by **universal-netlist** and **pcb-lens** (as a git submodule 
 `test/fixtures`) for CI tests. See `README.md`; attribution in `NOTICE.md`.
 
 ## Structure
-- `kicad/` — 13 KiCad projects, deliberately diverse for **KiCad parser development**:
+- `kicad/` — 16 KiCad projects, deliberately diverse for **KiCad parser development**:
   flat → deep hierarchy (up to 24 sheets, depth 5), buses, global/hierarchical labels,
-  power symbols, varied domains. Exactly one single-sheet design (no-hierarchy baseline).
+  power symbols, varied domains. Exactly one single-sheet design among the schematic fixtures
+  (no-hierarchy baseline). Three small single-sheet projects cover board formats: KiCad 4
+  (`sensact-inpext-kicad4`), KiCad 5 (`ir-thermometer-kicad5`) and a KiCad 10 `padstack`
+  (`wafer-space-cob-mezzanine`).
 - `altium/` — Altium `.PrjPcb`/`.SchDoc` designs.
 - `cadence/` — Cadence Allegro/CIS designs (+ exported `.dat`).
 - `ipc2581/` — IPC-2581 PCB layout boards (RevA/B/C), **downloaded on demand** via
