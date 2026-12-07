@@ -76,6 +76,23 @@ symbols, and varied domains. Each upstream and its license is listed below; a fi
 | ir-thermometer-kicad5 | [kamorrissey/pic-ir-thermometer](https://github.com/kamorrissey/pic-ir-thermometer/tree/d49c910/kicad/IR_Thermometer) (commit d49c910) | MIT | Karen Morrissey | KiCad 5 board (`(version 20171130)`): 4 copper layers, two of them power planes named `3V0.Cu` and `GND.Cu`; 20 footprints, 34 nets; ships the legacy `.pro`/`.sch` and a KiCad 6 `.kicad_sch` |
 | wafer-space-cob-mezzanine | [wafer-space/chip-on-board-wire-bonded-pcbs](https://github.com/wafer-space/chip-on-board-wire-bonded-pcbs/tree/8572b30/run-1/1x1-cob) (commit 8572b30) | Apache 2.0 | wafer.space contributors (Evezor Inc) | KiCad 10 board (`(version 20260206)`) whose pads 76 to 81 carry a `(padstack (mode front_inner_back) ...)` block; 4 copper layers, 98 vias, 2 zones |
 
+## ODB++ Fixtures
+
+ODB++ jobs, each beside the native board of the same design where upstream commits one. See `odbpp/README.md` for exporter, version and form.
+
+| Fixture | Upstream | License | Copyright |
+|---------|----------|---------|-----------|
+| allegro-parallella-meta-carrier | [parallella/parallella-hw](https://github.com/parallella/parallella-hw/tree/a6bcdf8/meta_carrier) (commit a6bcdf8) | CC BY-SA 3.0 US | Parallella Foundation |
+| allegro-pc069c | [uob-hep-cad/uob-hep-pc069](https://github.com/uob-hep-cad/uob-hep-pc069/tree/d86f9c0/hardware/Cadence/worklib/pc069c_toplevel/physical) (commit d86f9c0) | CERN-OHL-S-2.0 | University of Bristol (uob-hep-cad) |
+| altium-infinity-esc | [raphaelchang/infinity-hardware](https://github.com/raphaelchang/infinity-hardware/tree/2fde236/OldVersions/V4.1) (commit 2fde236) | LGPL-3.0 | Raphael Chang |
+| altium-amds-daisy-chain | [Severson-Group/AMDS](https://github.com/Severson-Group/AMDS/tree/3d00371/Accessories/DaisyChainAdapter) (commit 3d00371) | BSD 3-Clause | Eric Severson |
+| diptrace-drv2667 | [FyberLabs/FlexModule](https://github.com/FyberLabs/FlexModule/tree/dcc38e9/haptic/Piezo/DRV2667) (commit dcc38e9) | MIT | Fyber Labs Inc., Chris Hamilton |
+| fusion-koshiro-esc | [KoshiroRobot/Robotic-Actuator-and-ESC](https://github.com/KoshiroRobot/Robotic-Actuator-and-ESC/tree/4cc69d9/ESC/PCB/CAMOutputs/ODBFiles) (commit 4cc69d9) | MIT | Koshiro Robot Creator |
+| xpedition-hw-0004-nixie | [jgrobis/HW-0004](https://github.com/jgrobis/HW-0004/tree/44fd96b/HARDWARE/NIXIE_PCB/ODBpp) (commit 44fd96b) | MIT | Jakub Grobis |
+| flux-derek-cluster-controller | [MrScottFletcher/project-derek](https://github.com/MrScottFletcher/project-derek/tree/3f2e0a2/flux-ai-exports) (commit 3f2e0a2) | MIT | Scott Fletcher |
+| kicad-ir-thermometer | Exported from the `ir-thermometer-kicad5` KiCad fixture | MIT | Karen Morrissey |
+| kicad-wafer-space-cob-mezzanine | Exported from the `wafer-space-cob-mezzanine` KiCad fixture | Apache 2.0 | wafer.space contributors (Evezor Inc) |
+
 ## IPC-2581 Fixtures
 
 Public sample boards published by the IPC-2581 Consortium

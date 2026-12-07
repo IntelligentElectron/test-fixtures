@@ -13,6 +13,9 @@ tooling. Consumed by **universal-netlist** and **pcb-lens** (as a git submodule 
   (`wafer-space-cob-mezzanine`).
 - `altium/` — Altium `.PrjPcb`/`.SchDoc` designs.
 - `cadence/` — Cadence Allegro/CIS designs (+ exported `.dat`).
+- `odbpp/` — ODB++ jobs, one folder per design and exporter, each kept in its published form
+  (dir, zip, tgz) beside its native board where upstream has one. `odbpp/README.md` lists them;
+  the two `kicad-*` jobs are `kicad-cli pcb export odb` output with the command in their README.
 - `ipc2581/` — IPC-2581 PCB layout boards (RevA/B/C), **downloaded on demand** via
   `ipc2581/download-fixtures.sh`; large XML is gitignored, only script + README tracked.
 - `NOTICE.md` — upstream, license, copyright per fixture.

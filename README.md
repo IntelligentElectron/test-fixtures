@@ -20,6 +20,7 @@ submoduled by other repos' CI.
 | `kicad/` | 16 KiCad projects, deliberately spanning **flat → deep hierarchy**, simple → complex, with **buses / global & hierarchical labels / power symbols** — chosen to exercise a KiCad parser. |
 | `altium/` | Altium `.PrjPcb` / `.SchDoc` designs. |
 | `cadence/` | Cadence Allegro / CIS designs (incl. exported `.dat` netlists). |
+| `odbpp/` | ODB++ jobs from Allegro (v7, v8.1), Altium, DipTrace, Fusion, Xpedition, flux.ai and KiCad, as directories, `.zip` and `.tgz`, each beside its native board where upstream commits one. See `odbpp/README.md`. |
 | `ipc2581/` | IPC-2581 PCB layout boards (RevA/B/C). Large XML downloaded on demand via `ipc2581/download-fixtures.sh` — not committed. |
 | `NOTICE.md` | Upstream source, license, and copyright for every fixture. |
 
