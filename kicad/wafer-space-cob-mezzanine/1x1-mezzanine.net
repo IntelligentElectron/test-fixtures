@@ -1,0 +1,4574 @@
+(export
+	(version "E")
+	(design
+		(source "1x1-mezzanine.kicad_sch")
+		(date "")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "wafer.space default digital chip-on-board mezzanine")
+				(company "Evezor Inc")
+				(rev "0")
+				(date "2025-10-23")
+				(source "1x1-mezzanine.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C101")
+			(value "1 uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(description "Unpolarized capacitor, small symbol")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "1x1-mezzanine")
+			)
+			(property
+				(name "Sheetfile")
+				(value "1x1-mezzanine.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8345d54d-1173-4e6a-adb0-5c8b1ab7d11c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C102")
+			(value "1 uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(description "Unpolarized capacitor, small symbol")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "1x1-mezzanine")
+			)
+			(property
+				(name "Sheetfile")
+				(value "1x1-mezzanine.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5f8d9e15-e7ef-482d-9a80-e8e3b1fdc1d8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C103")
+			(value "1 uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(description "Unpolarized capacitor, small symbol")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "1x1-mezzanine")
+			)
+			(property
+				(name "Sheetfile")
+				(value "1x1-mezzanine.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "40d006e5-a705-4ed6-8a43-8d44bb74eb16")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C104")
+			(value "1 uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(description "Unpolarized capacitor, small symbol")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "1x1-mezzanine")
+			)
+			(property
+				(name "Sheetfile")
+				(value "1x1-mezzanine.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c4445108-c1fa-4713-ada8-de91c334aef8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C105")
+			(value "1 uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(description "Unpolarized capacitor, small symbol")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "1x1-mezzanine")
+			)
+			(property
+				(name "Sheetfile")
+				(value "1x1-mezzanine.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ef727734-ed60-4e6e-941d-0f8335c510ad")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C106")
+			(value "1 uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(description "Unpolarized capacitor, small symbol")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "1x1-mezzanine")
+			)
+			(property
+				(name "Sheetfile")
+				(value "1x1-mezzanine.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c768b451-9ac2-4a5c-92eb-538ba2211b08")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C107")
+			(value "1 uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(description "Unpolarized capacitor, small symbol")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "1x1-mezzanine")
+			)
+			(property
+				(name "Sheetfile")
+				(value "1x1-mezzanine.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5d92f0c6-4d4d-4bd0-8e77-eed5be0cbbdd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C108")
+			(value "1 uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(description "Unpolarized capacitor, small symbol")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "1x1-mezzanine")
+			)
+			(property
+				(name "Sheetfile")
+				(value "1x1-mezzanine.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "capacitor cap")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1475bfa0-e01a-429c-9de0-3ab2afe37438")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "~")
+			(footprint "WaferSpace:P0.40_HC-PBB40C-70DS-0.4V-3.0-02_wscob")
+			(fields
+				(field
+					(name "Footprint") "WaferSpace:P0.40_HC-PBB40C-70DS-0.4V-3.0-02_wscob")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "WaferSpace")
+				(part "70pin_ws_default_mezzanine_TT")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "1x1-mezzanine")
+			)
+			(property
+				(name "Sheetfile")
+				(value "1x1-mezzanine.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d29bbb96-1b35-4a95-8176-080f64010354")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "60")
+						)
+						(pin
+							(num "59")
+						)
+						(pin
+							(num "58")
+						)
+						(pin
+							(num "57")
+						)
+						(pin
+							(num "56")
+						)
+						(pin
+							(num "55")
+						)
+						(pin
+							(num "52")
+						)
+						(pin
+							(num "51")
+						)
+						(pin
+							(num "50")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "54")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "62")
+						)
+						(pin
+							(num "MP")
+						)
+						(pin
+							(num "53")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "61")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "70")
+						)
+						(pin
+							(num "69")
+						)
+						(pin
+							(num "68")
+						)
+						(pin
+							(num "67")
+						)
+						(pin
+							(num "66")
+						)
+						(pin
+							(num "65")
+						)
+						(pin
+							(num "64")
+						)
+						(pin
+							(num "63")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "26")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U101")
+			(value "~")
+			(footprint "Connector:CONN-SMD_70P-P0.40_HCTL_HC-PBB40C-70DP-0.4V-02")
+			(fields
+				(field
+					(name "Footprint") "Connector:CONN-SMD_70P-P0.40_HCTL_HC-PBB40C-70DP-0.4V-02")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "WaferSpace")
+				(part "70pin_ws_default_mezzanine")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "1x1-mezzanine")
+			)
+			(property
+				(name "Sheetfile")
+				(value "1x1-mezzanine.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "dfdcf02d-5da1-49bc-bc16-786a7fbf9f7b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "MP")
+						)
+						(pin
+							(num "70")
+						)
+						(pin
+							(num "69")
+						)
+						(pin
+							(num "68")
+						)
+						(pin
+							(num "67")
+						)
+						(pin
+							(num "66")
+						)
+						(pin
+							(num "65")
+						)
+						(pin
+							(num "64")
+						)
+						(pin
+							(num "63")
+						)
+						(pin
+							(num "62")
+						)
+						(pin
+							(num "61")
+						)
+						(pin
+							(num "60")
+						)
+						(pin
+							(num "59")
+						)
+						(pin
+							(num "58")
+						)
+						(pin
+							(num "57")
+						)
+						(pin
+							(num "56")
+						)
+						(pin
+							(num "55")
+						)
+						(pin
+							(num "54")
+						)
+						(pin
+							(num "53")
+						)
+						(pin
+							(num "52")
+						)
+						(pin
+							(num "51")
+						)
+						(pin
+							(num "50")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "36")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U102")
+			(value "~")
+			(footprint "WafeSpace:waferspace_default_padring_v0.2")
+			(fields
+				(field
+					(name "Footprint") "WafeSpace:waferspace_default_padring_v0.2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "WaferSpace")
+				(part "WS_default_74padring")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "1x1-mezzanine")
+			)
+			(property
+				(name "Sheetfile")
+				(value "1x1-mezzanine.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0f343d48-5a9f-411a-8d33-e57106d4eb84")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "55")
+						)
+						(pin
+							(num "56")
+						)
+						(pin
+							(num "57")
+						)
+						(pin
+							(num "58")
+						)
+						(pin
+							(num "59")
+						)
+						(pin
+							(num "60")
+						)
+						(pin
+							(num "61")
+						)
+						(pin
+							(num "62")
+						)
+						(pin
+							(num "63")
+						)
+						(pin
+							(num "64")
+						)
+						(pin
+							(num "65")
+						)
+						(pin
+							(num "66")
+						)
+						(pin
+							(num "67")
+						)
+						(pin
+							(num "68")
+						)
+						(pin
+							(num "69")
+						)
+						(pin
+							(num "70")
+						)
+						(pin
+							(num "71")
+						)
+						(pin
+							(num "72")
+						)
+						(pin
+							(num "73")
+						)
+						(pin
+							(num "74")
+						)
+						(pin
+							(num "54")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "53")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "52")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "51")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "50")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "81")
+						)
+						(pin
+							(num "76")
+						)
+						(pin
+							(num "80")
+						)
+						(pin
+							(num "79")
+						)
+						(pin
+							(num "78")
+						)
+						(pin
+							(num "77")
+						)
+						(pin
+							(num "75")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "18")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Device")
+			(part "C_Small")
+			(description "Unpolarized capacitor, small symbol")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Small")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "WaferSpace")
+			(part "70pin_ws_default_mezzanine")
+			(fields
+				(field
+					(name "Reference") "U101")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint") "Connector_Mezzanine:CONN-SMD_70P-P0.40_HCTL_HC-PBB40C-70DP-0.4V-02")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "pad_7")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "pad_6")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "pad_5")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "pad_4")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "pad_3")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "pad_2")
+					(type "unspecified")
+				)
+				(pin
+					(num "7")
+					(name "pad_1")
+					(type "unspecified")
+				)
+				(pin
+					(num "8")
+					(name "pad_0")
+					(type "unspecified")
+				)
+				(pin
+					(num "9")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "10")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "11")
+					(name "VDD_CORE")
+					(type "power_in")
+				)
+				(pin
+					(num "12")
+					(name "pad_69")
+					(type "unspecified")
+				)
+				(pin
+					(num "13")
+					(name "pad_68")
+					(type "unspecified")
+				)
+				(pin
+					(num "14")
+					(name "pad_67")
+					(type "unspecified")
+				)
+				(pin
+					(num "15")
+					(name "pad_66")
+					(type "unspecified")
+				)
+				(pin
+					(num "16")
+					(name "pad_65")
+					(type "unspecified")
+				)
+				(pin
+					(num "17")
+					(name "pad_64")
+					(type "unspecified")
+				)
+				(pin
+					(num "18")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "19")
+					(name "PWR_AUX")
+					(type "power_in")
+				)
+				(pin
+					(num "20")
+					(name "pad_61")
+					(type "unspecified")
+				)
+				(pin
+					(num "21")
+					(name "pad_60")
+					(type "unspecified")
+				)
+				(pin
+					(num "22")
+					(name "pad_59")
+					(type "unspecified")
+				)
+				(pin
+					(num "23")
+					(name "pad_58")
+					(type "unspecified")
+				)
+				(pin
+					(num "24")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "25")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "26")
+					(name "pad_55")
+					(type "unspecified")
+				)
+				(pin
+					(num "27")
+					(name "pad_54")
+					(type "unspecified")
+				)
+				(pin
+					(num "28")
+					(name "pad_53")
+					(type "unspecified")
+				)
+				(pin
+					(num "29")
+					(name "pad_52")
+					(type "unspecified")
+				)
+				(pin
+					(num "30")
+					(name "pad_51")
+					(type "unspecified")
+				)
+				(pin
+					(num "31")
+					(name "pad_50")
+					(type "unspecified")
+				)
+				(pin
+					(num "32")
+					(name "pad_49")
+					(type "unspecified")
+				)
+				(pin
+					(num "33")
+					(name "pad_48")
+					(type "unspecified")
+				)
+				(pin
+					(num "34")
+					(name "pad_47")
+					(type "unspecified")
+				)
+				(pin
+					(num "35")
+					(name "pad_46")
+					(type "unspecified")
+				)
+				(pin
+					(num "36")
+					(name "pad_44")
+					(type "unspecified")
+				)
+				(pin
+					(num "37")
+					(name "pad_43")
+					(type "unspecified")
+				)
+				(pin
+					(num "38")
+					(name "pad_42")
+					(type "unspecified")
+				)
+				(pin
+					(num "39")
+					(name "pad_41")
+					(type "unspecified")
+				)
+				(pin
+					(num "40")
+					(name "pad_40")
+					(type "unspecified")
+				)
+				(pin
+					(num "41")
+					(name "pad_39")
+					(type "unspecified")
+				)
+				(pin
+					(num "42")
+					(name "pad_38")
+					(type "unspecified")
+				)
+				(pin
+					(num "43")
+					(name "pad_37")
+					(type "unspecified")
+				)
+				(pin
+					(num "44")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "45")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "46")
+					(name "VDD_CORE")
+					(type "power_in")
+				)
+				(pin
+					(num "47")
+					(name "pad_32")
+					(type "unspecified")
+				)
+				(pin
+					(num "48")
+					(name "pad_31")
+					(type "unspecified")
+				)
+				(pin
+					(num "49")
+					(name "pad_30")
+					(type "unspecified")
+				)
+				(pin
+					(num "50")
+					(name "pad_29")
+					(type "unspecified")
+				)
+				(pin
+					(num "51")
+					(name "pad_28")
+					(type "unspecified")
+				)
+				(pin
+					(num "52")
+					(name "pad_27")
+					(type "unspecified")
+				)
+				(pin
+					(num "53")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "54")
+					(name "PWR_AUX")
+					(type "power_in")
+				)
+				(pin
+					(num "55")
+					(name "pad_24")
+					(type "unspecified")
+				)
+				(pin
+					(num "56")
+					(name "pad_23")
+					(type "unspecified")
+				)
+				(pin
+					(num "57")
+					(name "pad_22")
+					(type "unspecified")
+				)
+				(pin
+					(num "58")
+					(name "pad_21")
+					(type "unspecified")
+				)
+				(pin
+					(num "59")
+					(name "pad_20")
+					(type "unspecified")
+				)
+				(pin
+					(num "60")
+					(name "pad_19")
+					(type "unspecified")
+				)
+				(pin
+					(num "61")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "62")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "63")
+					(name "pad_16")
+					(type "unspecified")
+				)
+				(pin
+					(num "64")
+					(name "pad_15")
+					(type "unspecified")
+				)
+				(pin
+					(num "65")
+					(name "pad_14")
+					(type "unspecified")
+				)
+				(pin
+					(num "66")
+					(name "pad_13")
+					(type "unspecified")
+				)
+				(pin
+					(num "67")
+					(name "pad_12")
+					(type "unspecified")
+				)
+				(pin
+					(num "68")
+					(name "pad_11")
+					(type "unspecified")
+				)
+				(pin
+					(num "69")
+					(name "pad_10")
+					(type "unspecified")
+				)
+				(pin
+					(num "70")
+					(name "pad_9")
+					(type "unspecified")
+				)
+				(pin
+					(num "MP")
+					(name "MP")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "WaferSpace")
+			(part "70pin_ws_default_mezzanine_TT")
+			(fields
+				(field
+					(name "Reference") "U101")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint") "Connector_Mezzanine:CONN-SMD_70P-P0.40_HCTL_HC-PBB40C-70DP-0.4V-02")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "pad_7")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "pad_6")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "pad_5")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "pad_4")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "pad_3")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "pad_2")
+					(type "unspecified")
+				)
+				(pin
+					(num "7")
+					(name "pad_1")
+					(type "unspecified")
+				)
+				(pin
+					(num "8")
+					(name "pad_0")
+					(type "unspecified")
+				)
+				(pin
+					(num "9")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "10")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "11")
+					(name "VDD_CORE")
+					(type "power_in")
+				)
+				(pin
+					(num "12")
+					(name "pad_69")
+					(type "unspecified")
+				)
+				(pin
+					(num "13")
+					(name "pad_68")
+					(type "unspecified")
+				)
+				(pin
+					(num "14")
+					(name "pad_67")
+					(type "unspecified")
+				)
+				(pin
+					(num "15")
+					(name "pad_66")
+					(type "unspecified")
+				)
+				(pin
+					(num "16")
+					(name "pad_65")
+					(type "unspecified")
+				)
+				(pin
+					(num "17")
+					(name "pad_64")
+					(type "unspecified")
+				)
+				(pin
+					(num "18")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "19")
+					(name "PWR_AUX")
+					(type "power_in")
+				)
+				(pin
+					(num "20")
+					(name "pad_61")
+					(type "unspecified")
+				)
+				(pin
+					(num "21")
+					(name "pad_60")
+					(type "unspecified")
+				)
+				(pin
+					(num "22")
+					(name "pad_59")
+					(type "unspecified")
+				)
+				(pin
+					(num "23")
+					(name "pad_58")
+					(type "unspecified")
+				)
+				(pin
+					(num "24")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "25")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "26")
+					(name "pad_55")
+					(type "unspecified")
+				)
+				(pin
+					(num "27")
+					(name "pad_54")
+					(type "unspecified")
+				)
+				(pin
+					(num "28")
+					(name "pad_53")
+					(type "unspecified")
+				)
+				(pin
+					(num "29")
+					(name "pad_52")
+					(type "unspecified")
+				)
+				(pin
+					(num "30")
+					(name "pad_51")
+					(type "unspecified")
+				)
+				(pin
+					(num "31")
+					(name "pad_50")
+					(type "unspecified")
+				)
+				(pin
+					(num "32")
+					(name "pad_49")
+					(type "unspecified")
+				)
+				(pin
+					(num "33")
+					(name "pad_48")
+					(type "unspecified")
+				)
+				(pin
+					(num "34")
+					(name "pad_47")
+					(type "unspecified")
+				)
+				(pin
+					(num "35")
+					(name "pad_46")
+					(type "unspecified")
+				)
+				(pin
+					(num "36")
+					(name "pad_44")
+					(type "unspecified")
+				)
+				(pin
+					(num "37")
+					(name "pad_43")
+					(type "unspecified")
+				)
+				(pin
+					(num "38")
+					(name "pad_42")
+					(type "unspecified")
+				)
+				(pin
+					(num "39")
+					(name "pad_41")
+					(type "unspecified")
+				)
+				(pin
+					(num "40")
+					(name "pad_40")
+					(type "unspecified")
+				)
+				(pin
+					(num "41")
+					(name "pad_39")
+					(type "unspecified")
+				)
+				(pin
+					(num "42")
+					(name "pad_38")
+					(type "unspecified")
+				)
+				(pin
+					(num "43")
+					(name "pad_37")
+					(type "unspecified")
+				)
+				(pin
+					(num "44")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "45")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "46")
+					(name "VDD_CORE")
+					(type "power_in")
+				)
+				(pin
+					(num "47")
+					(name "pad_32")
+					(type "unspecified")
+				)
+				(pin
+					(num "48")
+					(name "pad_31")
+					(type "unspecified")
+				)
+				(pin
+					(num "49")
+					(name "pad_30")
+					(type "unspecified")
+				)
+				(pin
+					(num "50")
+					(name "pad_29")
+					(type "unspecified")
+				)
+				(pin
+					(num "51")
+					(name "pad_28")
+					(type "unspecified")
+				)
+				(pin
+					(num "52")
+					(name "pad_27")
+					(type "unspecified")
+				)
+				(pin
+					(num "53")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "54")
+					(name "PWR_AUX")
+					(type "power_in")
+				)
+				(pin
+					(num "55")
+					(name "pad_24")
+					(type "unspecified")
+				)
+				(pin
+					(num "56")
+					(name "pad_23")
+					(type "unspecified")
+				)
+				(pin
+					(num "57")
+					(name "pad_22")
+					(type "unspecified")
+				)
+				(pin
+					(num "58")
+					(name "pad_21")
+					(type "unspecified")
+				)
+				(pin
+					(num "59")
+					(name "pad_20")
+					(type "unspecified")
+				)
+				(pin
+					(num "60")
+					(name "pad_19")
+					(type "unspecified")
+				)
+				(pin
+					(num "61")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "62")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "63")
+					(name "pad_16")
+					(type "unspecified")
+				)
+				(pin
+					(num "64")
+					(name "pad_15")
+					(type "unspecified")
+				)
+				(pin
+					(num "65")
+					(name "pad_14")
+					(type "unspecified")
+				)
+				(pin
+					(num "66")
+					(name "pad_13")
+					(type "unspecified")
+				)
+				(pin
+					(num "67")
+					(name "pad_12")
+					(type "unspecified")
+				)
+				(pin
+					(num "68")
+					(name "pad_11")
+					(type "unspecified")
+				)
+				(pin
+					(num "69")
+					(name "pad_10")
+					(type "unspecified")
+				)
+				(pin
+					(num "70")
+					(name "pad_9")
+					(type "unspecified")
+				)
+				(pin
+					(num "MP")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "WaferSpace")
+			(part "WS_default_74padring")
+			(fields
+				(field
+					(name "Reference") "U102")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint") "WafeSpace:waferspace_default_padring_v0.2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "pad_0")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "pad_1")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "pad_2")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "pad_3")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "pad_4")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "pad_5")
+					(type "unspecified")
+				)
+				(pin
+					(num "7")
+					(name "pad_6")
+					(type "unspecified")
+				)
+				(pin
+					(num "8")
+					(name "pad_7")
+					(type "unspecified")
+				)
+				(pin
+					(num "9")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "10")
+					(name "pad_9")
+					(type "unspecified")
+				)
+				(pin
+					(num "11")
+					(name "pad_10")
+					(type "unspecified")
+				)
+				(pin
+					(num "12")
+					(name "pad_11")
+					(type "unspecified")
+				)
+				(pin
+					(num "13")
+					(name "pad_12")
+					(type "unspecified")
+				)
+				(pin
+					(num "14")
+					(name "pad_13")
+					(type "unspecified")
+				)
+				(pin
+					(num "15")
+					(name "pad_14")
+					(type "unspecified")
+				)
+				(pin
+					(num "16")
+					(name "pad_15")
+					(type "unspecified")
+				)
+				(pin
+					(num "17")
+					(name "pad_16")
+					(type "unspecified")
+				)
+				(pin
+					(num "18")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "19")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "20")
+					(name "pad_19")
+					(type "unspecified")
+				)
+				(pin
+					(num "21")
+					(name "pad_20")
+					(type "unspecified")
+				)
+				(pin
+					(num "22")
+					(name "pad_21")
+					(type "unspecified")
+				)
+				(pin
+					(num "23")
+					(name "pad_22")
+					(type "unspecified")
+				)
+				(pin
+					(num "24")
+					(name "pad_23")
+					(type "unspecified")
+				)
+				(pin
+					(num "25")
+					(name "pad_24")
+					(type "unspecified")
+				)
+				(pin
+					(num "26")
+					(name "PWR_AUX")
+					(type "power_in")
+				)
+				(pin
+					(num "27")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "28")
+					(name "pad_27")
+					(type "unspecified")
+				)
+				(pin
+					(num "29")
+					(name "pad_28")
+					(type "unspecified")
+				)
+				(pin
+					(num "30")
+					(name "pad_29")
+					(type "unspecified")
+				)
+				(pin
+					(num "31")
+					(name "pad_30")
+					(type "unspecified")
+				)
+				(pin
+					(num "32")
+					(name "pad_31")
+					(type "unspecified")
+				)
+				(pin
+					(num "33")
+					(name "pad_32")
+					(type "unspecified")
+				)
+				(pin
+					(num "34")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "35")
+					(name "VDD_CORE")
+					(type "power_in")
+				)
+				(pin
+					(num "36")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "37")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "38")
+					(name "pad_37")
+					(type "unspecified")
+				)
+				(pin
+					(num "39")
+					(name "pad_38")
+					(type "unspecified")
+				)
+				(pin
+					(num "40")
+					(name "pad_39")
+					(type "unspecified")
+				)
+				(pin
+					(num "41")
+					(name "pad_40")
+					(type "unspecified")
+				)
+				(pin
+					(num "42")
+					(name "pad_41")
+					(type "unspecified")
+				)
+				(pin
+					(num "43")
+					(name "pad_42")
+					(type "unspecified")
+				)
+				(pin
+					(num "44")
+					(name "pad_43")
+					(type "unspecified")
+				)
+				(pin
+					(num "45")
+					(name "pad_44")
+					(type "unspecified")
+				)
+				(pin
+					(num "46")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "47")
+					(name "pad_46")
+					(type "unspecified")
+				)
+				(pin
+					(num "48")
+					(name "pad_47")
+					(type "unspecified")
+				)
+				(pin
+					(num "49")
+					(name "pad_48")
+					(type "unspecified")
+				)
+				(pin
+					(num "50")
+					(name "pad_49")
+					(type "unspecified")
+				)
+				(pin
+					(num "51")
+					(name "pad_50")
+					(type "unspecified")
+				)
+				(pin
+					(num "52")
+					(name "pad_51")
+					(type "unspecified")
+				)
+				(pin
+					(num "53")
+					(name "pad_52")
+					(type "unspecified")
+				)
+				(pin
+					(num "54")
+					(name "pad_53")
+					(type "unspecified")
+				)
+				(pin
+					(num "55")
+					(name "pad_54")
+					(type "unspecified")
+				)
+				(pin
+					(num "56")
+					(name "pad_55")
+					(type "unspecified")
+				)
+				(pin
+					(num "57")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "58")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "59")
+					(name "pad_58")
+					(type "unspecified")
+				)
+				(pin
+					(num "60")
+					(name "pad_59")
+					(type "unspecified")
+				)
+				(pin
+					(num "61")
+					(name "pad_60")
+					(type "unspecified")
+				)
+				(pin
+					(num "62")
+					(name "pad_61")
+					(type "unspecified")
+				)
+				(pin
+					(num "63")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "64")
+					(name "PWR_AUX")
+					(type "power_in")
+				)
+				(pin
+					(num "65")
+					(name "pad_64")
+					(type "unspecified")
+				)
+				(pin
+					(num "66")
+					(name "pad_65")
+					(type "unspecified")
+				)
+				(pin
+					(num "67")
+					(name "pad_66")
+					(type "unspecified")
+				)
+				(pin
+					(num "68")
+					(name "pad_67")
+					(type "unspecified")
+				)
+				(pin
+					(num "69")
+					(name "pad_68")
+					(type "unspecified")
+				)
+				(pin
+					(num "70")
+					(name "pad_69")
+					(type "unspecified")
+				)
+				(pin
+					(num "71")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "72")
+					(name "VDD_CORE")
+					(type "power_in")
+				)
+				(pin
+					(num "73")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "74")
+					(name "VDD_IO")
+					(type "power_in")
+				)
+				(pin
+					(num "75")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "76")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "77")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "78")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "79")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "80")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "81")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/pad_0")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "8")
+				(pinfunction "pad_0_8")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "1")
+				(pinfunction "pad_0_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "2")
+			(name "/pad_1")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "7")
+				(pinfunction "pad_1_7")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "2")
+				(pinfunction "pad_1_2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "3")
+			(name "/pad_2")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "6")
+				(pinfunction "pad_2_6")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "3")
+				(pinfunction "pad_2_3")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "4")
+			(name "/pad_3")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "5")
+				(pinfunction "pad_3_5")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "4")
+				(pinfunction "pad_3_4")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "5")
+			(name "/pad_4")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "4")
+				(pinfunction "pad_4_4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "5")
+				(pinfunction "pad_4_5")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "6")
+			(name "/pad_5")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "3")
+				(pinfunction "pad_5_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "6")
+				(pinfunction "pad_5_6")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "7")
+			(name "/pad_6")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "2")
+				(pinfunction "pad_6_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "7")
+				(pinfunction "pad_6_7")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "8")
+			(name "/pad_7")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "1")
+				(pinfunction "pad_7_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "8")
+				(pinfunction "pad_7_8")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "9")
+			(name "/pad_9")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "70")
+				(pinfunction "pad_9_70")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "10")
+				(pinfunction "pad_9_10")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "10")
+			(name "/pad_10")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "69")
+				(pinfunction "pad_10_69")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "11")
+				(pinfunction "pad_10_11")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "11")
+			(name "/pad_11")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "68")
+				(pinfunction "pad_11_68")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "12")
+				(pinfunction "pad_11_12")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "12")
+			(name "/pad_12")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "67")
+				(pinfunction "pad_12_67")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "13")
+				(pinfunction "pad_12_13")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "13")
+			(name "/pad_13")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "66")
+				(pinfunction "pad_13_66")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "14")
+				(pinfunction "pad_13_14")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "14")
+			(name "/pad_14")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "65")
+				(pinfunction "pad_14_65")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "15")
+				(pinfunction "pad_14_15")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "15")
+			(name "/pad_15")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "64")
+				(pinfunction "pad_15_64")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "16")
+				(pinfunction "pad_15_16")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "16")
+			(name "/pad_16")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "63")
+				(pinfunction "pad_16_63")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "17")
+				(pinfunction "pad_16_17")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "17")
+			(name "/pad_19")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "60")
+				(pinfunction "pad_19_60")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "20")
+				(pinfunction "pad_19_20")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "18")
+			(name "/pad_20")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "59")
+				(pinfunction "pad_20_59")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "21")
+				(pinfunction "pad_20_21")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "19")
+			(name "/pad_21")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "58")
+				(pinfunction "pad_21_58")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "22")
+				(pinfunction "pad_21_22")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "20")
+			(name "/pad_22")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "57")
+				(pinfunction "pad_22_57")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "23")
+				(pinfunction "pad_22_23")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "21")
+			(name "/pad_23")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "56")
+				(pinfunction "pad_23_56")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "24")
+				(pinfunction "pad_23_24")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "22")
+			(name "/pad_24")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "55")
+				(pinfunction "pad_24_55")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "25")
+				(pinfunction "pad_24_25")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "23")
+			(name "/pad_27")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "52")
+				(pinfunction "pad_27_52")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "28")
+				(pinfunction "pad_27_28")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "24")
+			(name "/pad_28")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "51")
+				(pinfunction "pad_28_51")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "29")
+				(pinfunction "pad_28_29")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "25")
+			(name "/pad_29")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "50")
+				(pinfunction "pad_29_50")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "30")
+				(pinfunction "pad_29_30")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "26")
+			(name "/pad_30")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "49")
+				(pinfunction "pad_30_49")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "31")
+				(pinfunction "pad_30_31")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "27")
+			(name "/pad_31")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "48")
+				(pinfunction "pad_31_48")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "32")
+				(pinfunction "pad_31_32")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "28")
+			(name "/pad_32")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "47")
+				(pinfunction "pad_32_47")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "33")
+				(pinfunction "pad_32_33")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "29")
+			(name "/pad_37")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "43")
+				(pinfunction "pad_37_43")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "38")
+				(pinfunction "pad_37_38")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "30")
+			(name "/pad_38")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "42")
+				(pinfunction "pad_38_42")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "39")
+				(pinfunction "pad_38_39")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "31")
+			(name "/pad_39")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "41")
+				(pinfunction "pad_39_41")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "40")
+				(pinfunction "pad_39_40")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "32")
+			(name "/pad_40")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "40")
+				(pinfunction "pad_40_40")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "41")
+				(pinfunction "pad_40_41")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "33")
+			(name "/pad_41")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "39")
+				(pinfunction "pad_41_39")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "42")
+				(pinfunction "pad_41_42")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "34")
+			(name "/pad_42")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "38")
+				(pinfunction "pad_42_38")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "43")
+				(pinfunction "pad_42_43")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "35")
+			(name "/pad_43")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "37")
+				(pinfunction "pad_43_37")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "44")
+				(pinfunction "pad_43_44")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "36")
+			(name "/pad_44")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "36")
+				(pinfunction "pad_44_36")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "45")
+				(pinfunction "pad_44_45")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "37")
+			(name "/pad_46")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "35")
+				(pinfunction "pad_46_35")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "47")
+				(pinfunction "pad_46_47")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "38")
+			(name "/pad_47")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "34")
+				(pinfunction "pad_47_34")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "48")
+				(pinfunction "pad_47_48")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "39")
+			(name "/pad_48")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "33")
+				(pinfunction "pad_48_33")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "49")
+				(pinfunction "pad_48_49")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "40")
+			(name "/pad_49")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "32")
+				(pinfunction "pad_49_32")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "50")
+				(pinfunction "pad_49_50")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "41")
+			(name "/pad_50")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "31")
+				(pinfunction "pad_50_31")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "51")
+				(pinfunction "pad_50_51")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "42")
+			(name "/pad_51")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "30")
+				(pinfunction "pad_51_30")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "52")
+				(pinfunction "pad_51_52")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "43")
+			(name "/pad_52")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "29")
+				(pinfunction "pad_52_29")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "53")
+				(pinfunction "pad_52_53")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "44")
+			(name "/pad_53")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "28")
+				(pinfunction "pad_53_28")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "54")
+				(pinfunction "pad_53_54")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "45")
+			(name "/pad_54")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "27")
+				(pinfunction "pad_54_27")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "55")
+				(pinfunction "pad_54_55")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "46")
+			(name "/pad_55")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "26")
+				(pinfunction "pad_55_26")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "56")
+				(pinfunction "pad_55_56")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "47")
+			(name "/pad_58")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "23")
+				(pinfunction "pad_58_23")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "59")
+				(pinfunction "pad_58_59")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "48")
+			(name "/pad_59")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "22")
+				(pinfunction "pad_59_22")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "60")
+				(pinfunction "pad_59_60")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "49")
+			(name "/pad_60")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "21")
+				(pinfunction "pad_60_21")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "61")
+				(pinfunction "pad_60_61")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "50")
+			(name "/pad_61")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "20")
+				(pinfunction "pad_61_20")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "62")
+				(pinfunction "pad_61_62")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "51")
+			(name "/pad_64")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "17")
+				(pinfunction "pad_64_17")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "65")
+				(pinfunction "pad_64_65")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "52")
+			(name "/pad_65")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "16")
+				(pinfunction "pad_65_16")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "66")
+				(pinfunction "pad_65_66")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "53")
+			(name "/pad_66")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "15")
+				(pinfunction "pad_66_15")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "67")
+				(pinfunction "pad_66_67")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "54")
+			(name "/pad_67")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "14")
+				(pinfunction "pad_67_14")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "68")
+				(pinfunction "pad_67_68")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "55")
+			(name "/pad_68")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "13")
+				(pinfunction "pad_68_13")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "69")
+				(pinfunction "pad_68_69")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "56")
+			(name "/pad_69")
+			(class "Default")
+			(node
+				(ref "U101")
+				(pin "12")
+				(pinfunction "pad_69_12")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U102")
+				(pin "70")
+				(pinfunction "pad_69_70")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "57")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C101")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C102")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C103")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C104")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C105")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C106")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C107")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C108")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U101")
+				(pin "10")
+				(pinfunction "GND_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U101")
+				(pin "18")
+				(pinfunction "GND_18")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U101")
+				(pin "25")
+				(pinfunction "GND_25")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U101")
+				(pin "45")
+				(pinfunction "GND_45")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U101")
+				(pin "53")
+				(pinfunction "GND_53")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U101")
+				(pin "61")
+				(pinfunction "GND_61")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U101")
+				(pin "MP")
+				(pinfunction "MP_MP")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "19")
+				(pinfunction "GND_19")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "27")
+				(pinfunction "GND_27")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "34")
+				(pinfunction "GND_34")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "36")
+				(pinfunction "GND_36")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "46")
+				(pinfunction "GND_46")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "57")
+				(pinfunction "GND_57")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "63")
+				(pinfunction "GND_63")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "71")
+				(pinfunction "GND_71")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "73")
+				(pinfunction "GND_73")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "75")
+				(pinfunction "GND_75")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "76")
+				(pinfunction "GND_76")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "77")
+				(pinfunction "GND_77")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "78")
+				(pinfunction "GND_78")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "79")
+				(pinfunction "GND_79")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "80")
+				(pinfunction "GND_80")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "81")
+				(pinfunction "GND_81")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "9")
+				(pinfunction "GND_9")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "58")
+			(name "Net-(U2-GND-Pad10)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "GND_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "18")
+				(pinfunction "GND_18")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "25")
+				(pinfunction "GND_25")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "45")
+				(pinfunction "GND_45")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "53")
+				(pinfunction "GND_53")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "61")
+				(pinfunction "GND_61")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "MP")
+				(pinfunction "GND_MP")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "59")
+			(name "PWR_AUX_0")
+			(class "Default")
+			(node
+				(ref "C105")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U101")
+				(pin "54")
+				(pinfunction "PWR_AUX_54")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "26")
+				(pinfunction "PWR_AUX_26")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "60")
+			(name "PWR_AUX_1")
+			(class "Default")
+			(node
+				(ref "C106")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U101")
+				(pin "19")
+				(pinfunction "PWR_AUX_19")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "64")
+				(pinfunction "PWR_AUX_64")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "61")
+			(name "VDD_CORE_0")
+			(class "Default")
+			(node
+				(ref "C103")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U101")
+				(pin "46")
+				(pinfunction "VDD_CORE_46")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "35")
+				(pinfunction "VDD_CORE_35")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "62")
+			(name "VDD_CORE_1")
+			(class "Default")
+			(node
+				(ref "C104")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U101")
+				(pin "11")
+				(pinfunction "VDD_CORE_11")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "72")
+				(pinfunction "VDD_CORE_72")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "63")
+			(name "VDD_IO_0")
+			(class "Default")
+			(node
+				(ref "C107")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U101")
+				(pin "62")
+				(pinfunction "VDD_IO_62")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "18")
+				(pinfunction "VDD_IO_18")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "64")
+			(name "VDD_IO_1")
+			(class "Default")
+			(node
+				(ref "C101")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U101")
+				(pin "44")
+				(pinfunction "VDD_IO_44")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "37")
+				(pinfunction "VDD_IO_37")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "65")
+			(name "VDD_IO_2")
+			(class "Default")
+			(node
+				(ref "C108")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U101")
+				(pin "24")
+				(pinfunction "VDD_IO_24")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "58")
+				(pinfunction "VDD_IO_58")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "66")
+			(name "VDD_IO_3")
+			(class "Default")
+			(node
+				(ref "C102")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U101")
+				(pin "9")
+				(pinfunction "VDD_IO_9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U102")
+				(pin "74")
+				(pinfunction "VDD_IO_74")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(U2-PWR_AUX-Pad19)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "19")
+				(pinfunction "PWR_AUX_19")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(U2-PWR_AUX-Pad54)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "54")
+				(pinfunction "PWR_AUX_54")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(U2-VDD_CORE-Pad11)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "VDD_CORE_11")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(U2-VDD_CORE-Pad46)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "46")
+				(pinfunction "VDD_CORE_46")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(U2-VDD_IO-Pad9)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "VDD_IO_9")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(U2-VDD_IO-Pad24)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "24")
+				(pinfunction "VDD_IO_24")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(U2-VDD_IO-Pad44)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "44")
+				(pinfunction "VDD_IO_44")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(U2-VDD_IO-Pad62)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "62")
+				(pinfunction "VDD_IO_62")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(U2-pad_0-Pad8)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "ctrl_ena_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(U2-pad_1-Pad7)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "ctrl_sel_inc_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "77")
+			(name "unconnected-(U2-pad_2-Pad6)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "ctrl_sel_rst_n_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "78")
+			(name "unconnected-(U2-pad_3-Pad5)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "rsvd_5")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "79")
+			(name "unconnected-(U2-pad_4-Pad4)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "rsvd_4")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "80")
+			(name "unconnected-(U2-pad_5-Pad3)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "rsvd_3")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "81")
+			(name "unconnected-(U2-pad_6-Pad2)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "rsvd_2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "82")
+			(name "unconnected-(U2-pad_7-Pad1)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "rsvd_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "83")
+			(name "unconnected-(U2-pad_9-Pad70)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "70")
+				(pinfunction "uo_0_70")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "84")
+			(name "unconnected-(U2-pad_10-Pad69)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "69")
+				(pinfunction "uo_1_69")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "85")
+			(name "unconnected-(U2-pad_11-Pad68)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "68")
+				(pinfunction "uo_2_68")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "86")
+			(name "unconnected-(U2-pad_12-Pad67)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "67")
+				(pinfunction "uo_3_67")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "87")
+			(name "unconnected-(U2-pad_13-Pad66)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "66")
+				(pinfunction "uo_4_66")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "88")
+			(name "unconnected-(U2-pad_14-Pad65)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "65")
+				(pinfunction "uo_5_65")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "89")
+			(name "unconnected-(U2-pad_15-Pad64)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "64")
+				(pinfunction "uo_6_64")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "90")
+			(name "unconnected-(U2-pad_16-Pad63)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "63")
+				(pinfunction "uo_7_63")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "91")
+			(name "unconnected-(U2-pad_19-Pad60)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "60")
+				(pinfunction "analog_0_60")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "92")
+			(name "unconnected-(U2-pad_20-Pad59)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "59")
+				(pinfunction "analog_1_59")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "93")
+			(name "unconnected-(U2-pad_21-Pad58)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "58")
+				(pinfunction "analog_2_58")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "94")
+			(name "unconnected-(U2-pad_22-Pad57)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "57")
+				(pinfunction "analog_3_57")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "95")
+			(name "unconnected-(U2-pad_23-Pad56)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "56")
+				(pinfunction "analog_4_56")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "96")
+			(name "unconnected-(U2-pad_24-Pad55)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "55")
+				(pinfunction "analog_5_55")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "97")
+			(name "unconnected-(U2-pad_27-Pad52)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "52")
+				(pinfunction "analog_6_52")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "98")
+			(name "unconnected-(U2-pad_28-Pad51)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "51")
+				(pinfunction "analog_7_51")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "99")
+			(name "unconnected-(U2-pad_29-Pad50)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "50")
+				(pinfunction "analog_8_50")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "100")
+			(name "unconnected-(U2-pad_30-Pad49)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "49")
+				(pinfunction "analog_9_49")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "101")
+			(name "unconnected-(U2-pad_31-Pad48)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "48")
+				(pinfunction "analog_10_48")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "102")
+			(name "unconnected-(U2-pad_32-Pad47)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "47")
+				(pinfunction "analog_11_47")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "103")
+			(name "unconnected-(U2-pad_37-Pad43)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "43")
+				(pinfunction "uio_0_43")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "104")
+			(name "unconnected-(U2-pad_38-Pad42)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "42")
+				(pinfunction "uio_1_42")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "105")
+			(name "unconnected-(U2-pad_39-Pad41)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "41")
+				(pinfunction "uio_2_41")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "106")
+			(name "unconnected-(U2-pad_40-Pad40)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "40")
+				(pinfunction "uio_3_40")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "107")
+			(name "unconnected-(U2-pad_41-Pad39)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "39")
+				(pinfunction "uio_4_39")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "108")
+			(name "unconnected-(U2-pad_42-Pad38)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "38")
+				(pinfunction "uio_5_38")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "109")
+			(name "unconnected-(U2-pad_43-Pad37)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "37")
+				(pinfunction "uio_6_37")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "110")
+			(name "unconnected-(U2-pad_44-Pad36)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "36")
+				(pinfunction "uio_7_36")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "111")
+			(name "unconnected-(U2-pad_46-Pad35)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "35")
+				(pinfunction "ui_0_35")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "112")
+			(name "unconnected-(U2-pad_47-Pad34)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "34")
+				(pinfunction "ui_1_34")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "113")
+			(name "unconnected-(U2-pad_48-Pad33)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "33")
+				(pinfunction "ui_2_33")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "114")
+			(name "unconnected-(U2-pad_49-Pad32)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "32")
+				(pinfunction "ui_3_32")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "115")
+			(name "unconnected-(U2-pad_50-Pad31)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "31")
+				(pinfunction "ui_4_31")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "116")
+			(name "unconnected-(U2-pad_51-Pad30)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "30")
+				(pinfunction "ui_5_30")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "117")
+			(name "unconnected-(U2-pad_52-Pad29)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "29")
+				(pinfunction "ui_6_29")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "118")
+			(name "unconnected-(U2-pad_53-Pad28)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "28")
+				(pinfunction "ui_7_28")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "119")
+			(name "unconnected-(U2-pad_54-Pad27)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "27")
+				(pinfunction "u_rst_n_27")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "120")
+			(name "unconnected-(U2-pad_55-Pad26)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "26")
+				(pinfunction "u_clk_26")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "121")
+			(name "unconnected-(U2-pad_58-Pad23)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "23")
+				(pinfunction "analog_12_23")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "122")
+			(name "unconnected-(U2-pad_59-Pad22)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "22")
+				(pinfunction "analog_13_22")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "123")
+			(name "unconnected-(U2-pad_60-Pad21)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "21")
+				(pinfunction "analog_14_21")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "124")
+			(name "unconnected-(U2-pad_61-Pad20)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "20")
+				(pinfunction "analog_15 _20")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "125")
+			(name "unconnected-(U2-pad_64-Pad17)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "17")
+				(pinfunction "analog_16_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "126")
+			(name "unconnected-(U2-pad_65-Pad16)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "analog_17_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "127")
+			(name "unconnected-(U2-pad_66-Pad15)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "analog_18_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "128")
+			(name "unconnected-(U2-pad_67-Pad14)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "analog_19_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "129")
+			(name "unconnected-(U2-pad_68-Pad13)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "analog_19_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "130")
+			(name "unconnected-(U2-pad_69-Pad12)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "analog_20_12")
+				(pintype "bidirectional")
+			)
+		)
+	)
+)

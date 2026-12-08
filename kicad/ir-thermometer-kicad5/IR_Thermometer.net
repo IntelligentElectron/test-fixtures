@@ -1,0 +1,2600 @@
+(export
+	(version "E")
+	(design
+		(source "IR_Thermometer.kicad_sch")
+		(date "")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Non-contact IR Thermometer")
+				(company "Karen A. Morrissey")
+				(rev "0.8")
+				(date "2022-02-28")
+				(source "IR_Thermometer.kicad_sch")
+				(comment
+					(number "1")
+					(value "A minimal part, low-power design for a non-contact IR thermometer.")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "BT1")
+			(value "3V")
+			(footprint "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.8mm_D0.9mm_OD2.3mm")
+			(fields
+				(field
+					(name "Footprint") "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.8mm_D0.9mm_OD2.3mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "Battery")
+				(description "Multiple-cell battery")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "batt voltage-source cell")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000607245d3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1")
+			(value "100n")
+			(footprint "Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006044c720")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060763c18")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "3V LED")
+			(footprint "LED_THT:LED_D3.0mm")
+			(fields
+				(field
+					(name "Footprint") "LED_THT:LED_D3.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060b47d41")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DS1")
+			(value "MLX90614ESF-BAA")
+			(footprint "1747:1747")
+			(datasheet "https://www.sparkfun.com/datasheets/Sensors/Temperature/MLX90614_rev001.pdf")
+			(description "ADAFRUIT - 1747 - Melexis Contact-less Infrared Sensor - MLX90614 3V")
+			(fields
+				(field
+					(name "Height") "4.1")
+				(field
+					(name "Manufacturer_Name") "Adafruit")
+				(field
+					(name "Manufacturer_Part_Number") "1747")
+				(field
+					(name "Mouser Part Number") "485-1747")
+				(field
+					(name "Mouser Price/Stock") "https://www.mouser.co.uk/ProductDetail/Adafruit/1747?qs=GURawfaeGuB8GD8iPSIOWQ%3D%3D")
+				(field
+					(name "Arrow Part Number")
+				)
+				(field
+					(name "Arrow Price/Stock")
+				)
+				(field
+					(name "Footprint") "1747:1747")
+				(field
+					(name "Datasheet") "https://www.sparkfun.com/datasheets/Sensors/Temperature/MLX90614_rev001.pdf")
+				(field
+					(name "Description") "ADAFRUIT - 1747 - Melexis Contact-less Infrared Sensor - MLX90614 3V")
+			)
+			(libsource
+				(lib "IR_Thermometer-rescue")
+				(part "1747-1747")
+				(description "ADAFRUIT - 1747 - Melexis Contact-less Infrared Sensor - MLX90614 3V")
+			)
+			(property
+				(name "Height")
+				(value "4.1")
+			)
+			(property
+				(name "Manufacturer_Name")
+				(value "Adafruit")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "1747")
+			)
+			(property
+				(name "Mouser Part Number")
+				(value "485-1747")
+			)
+			(property
+				(name "Mouser Price/Stock")
+				(value "https://www.mouser.co.uk/ProductDetail/Adafruit/1747?qs=GURawfaeGuB8GD8iPSIOWQ%3D%3D")
+			)
+			(property
+				(name "Arrow Part Number")
+				(value "")
+			)
+			(property
+				(name "Arrow Price/Stock")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006043f9f6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "IC1")
+			(value "PIC16LF19156-I_SP")
+			(footprint "PIC16LF19156-I_SP:DIP794W56P254L3486H508Q28N")
+			(datasheet "https://componentsearchengine.com/Datasheets/1/PIC16LF19156-I_SP.pdf")
+			(description "8-bit Microcontrollers - MCU 28KB Flash, 2KB RAM, 256KB EE, LCD, 12-bit ADC2, DAC, LP COMP, PWM, CCP, CWG, SMT, ZCD, PPS, RTCC, HLT, WWDT, PMD")
+			(fields
+				(field
+					(name "Height") "5.08")
+				(field
+					(name "Manufacturer_Name") "Microchip")
+				(field
+					(name "Manufacturer_Part_Number") "PIC16LF19156-I/SP")
+				(field
+					(name "Mouser Part Number") "579-PIC16LF19156-ISP")
+				(field
+					(name "Mouser Price/Stock") "https://www.mouser.com/Search/Refine.aspx?Keyword=579-PIC16LF19156-ISP")
+				(field
+					(name "Arrow Part Number") "PIC16LF19156-I/SP")
+				(field
+					(name "Arrow Price/Stock") "https://www.arrow.com/en/products/pic16lf19156-isp/microchip-technology")
+				(field
+					(name "Footprint") "PIC16LF19156-I_SP:DIP794W56P254L3486H508Q28N")
+				(field
+					(name "Datasheet") "https://componentsearchengine.com/Datasheets/1/PIC16LF19156-I_SP.pdf")
+				(field
+					(name "Description") "8-bit Microcontrollers - MCU 28KB Flash, 2KB RAM, 256KB EE, LCD, 12-bit ADC2, DAC, LP COMP, PWM, CCP, CWG, SMT, ZCD, PPS, RTCC, HLT, WWDT, PMD")
+			)
+			(libsource
+				(lib "IR_Thermometer-rescue")
+				(part "PIC16LF19156-I_SP-PIC16LF19156-I_SP-NC_Thermometer-rescue")
+				(description "8-bit Microcontrollers - MCU 28KB Flash, 2KB RAM, 256KB EE, LCD, 12-bit ADC2, DAC, LP COMP, PWM, CCP, CWG, SMT, ZCD, PPS, RTCC, HLT, WWDT, PMD")
+			)
+			(property
+				(name "Height")
+				(value "5.08")
+			)
+			(property
+				(name "Manufacturer_Name")
+				(value "Microchip")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "PIC16LF19156-I/SP")
+			)
+			(property
+				(name "Mouser Part Number")
+				(value "579-PIC16LF19156-ISP")
+			)
+			(property
+				(name "Mouser Price/Stock")
+				(value "https://www.mouser.com/Search/Refine.aspx?Keyword=579-PIC16LF19156-ISP")
+			)
+			(property
+				(name "Arrow Part Number")
+				(value "PIC16LF19156-I/SP")
+			)
+			(property
+				(name "Arrow Price/Stock")
+				(value "https://www.arrow.com/en/products/pic16lf19156-isp/microchip-technology")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006043eb4b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "ICSP Conn")
+			(footprint "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "Conn_01x06_Female")
+				(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060451e19")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "Sensor Conn")
+			(footprint "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical")
+			(fields
+				(field
+					(name "Footprint") "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "Conn_01x04_Male")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000607ebe8a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "Sensor Conn")
+			(footprint "Connector_Wire:SolderWire-0.1sqmm_1x04_P3.6mm_D0.4mm_OD1mm")
+			(fields
+				(field
+					(name "Footprint") "Connector_Wire:SolderWire-0.1sqmm_1x04_P3.6mm_D0.4mm_OD1mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "Conn_01x04_Female")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000607ee935")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "LCD1")
+			(value "LCD-S401M16KR")
+			(footprint "LCD-S401M16KR:LCD-S401M16KR")
+			(datasheet "https://www.lumex.com/datasheet/LCD-S401M16KR")
+			(fields
+				(field
+					(name "Footprint") "LCD-S401M16KR:LCD-S401M16KR")
+				(field
+					(name "Datasheet") "https://www.lumex.com/datasheet/LCD-S401M16KR")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IR_Thermometer-rescue")
+				(part "LCD-S401M16KR-LCD-S401M16KR")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060441bb1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "SI2323")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "Q_PMOS_GDS")
+				(description "P-MOSFET transistor, gate/drain/source")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "transistor PMOS P-MOS P-MOSFET")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060710c3a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "4.7K")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000604cf147")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "4.7K")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000604ce9f3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10K")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006083da43")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "10K")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006083cfa8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "220R")
+			(footprint "Resistors:0603")
+			(fields
+				(field
+					(name "Footprint") "Resistors:0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060b894b7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "100R")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000621e9958")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "Sample Button")
+			(footprint "Button_Switch_THT:SW_TH_Tactile_Omron_B3F-10xx")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_TH_Tactile_Omron_B3F-10xx")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006064e3c8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "Option Button")
+			(footprint "Button_Switch_THT:SW_TH_Tactile_Omron_B3F-10xx")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_TH_Tactile_Omron_B3F-10xx")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "IR_Thermometer")
+			)
+			(property
+				(name "Sheetfile")
+				(value "IR_Thermometer.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000604560f8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "Conn_01x04_Female")
+			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04_Female")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "Conn_01x04_Male")
+			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04_Male")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "Conn_01x06_Female")
+			(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x06_Female")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Battery")
+			(description "Multiple-cell battery")
+			(fields
+				(field
+					(name "Reference") "BT")
+				(field
+					(name "Value") "Battery")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Multiple-cell battery")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "+")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "-")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Q_PMOS_GDS")
+			(description "P-MOSFET transistor, gate/drain/source")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "Q_PMOS_GDS")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "P-MOSFET transistor, gate/drain/source")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "D")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "S")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IR_Thermometer-rescue")
+			(part "1747-1747")
+			(description "ADAFRUIT - 1747 - Melexis Contact-less Infrared Sensor - MLX90614 3V")
+			(docs "https://www.sparkfun.com/datasheets/Sensors/Temperature/MLX90614_rev001.pdf")
+			(fields
+				(field
+					(name "Reference") "DS")
+				(field
+					(name "Value") "1747-1747")
+				(field
+					(name "Footprint") "1747")
+				(field
+					(name "Datasheet") "https://www.sparkfun.com/datasheets/Sensors/Temperature/MLX90614_rev001.pdf")
+				(field
+					(name "Description") "ADAFRUIT - 1747 - Melexis Contact-less Infrared Sensor - MLX90614 3V")
+				(field
+					(name "Height") "4.1")
+				(field
+					(name "Manufacturer_Name") "Adafruit")
+				(field
+					(name "Manufacturer_Part_Number") "1747")
+				(field
+					(name "Mouser Part Number") "485-1747")
+				(field
+					(name "Mouser Price/Stock") "https://www.mouser.co.uk/ProductDetail/Adafruit/1747?qs=GURawfaeGuB8GD8iPSIOWQ%3D%3D")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "SCL/_VZ")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "PWM/_SDA")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "VDD")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "VSS")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IR_Thermometer-rescue")
+			(part "LCD-S401M16KR-LCD-S401M16KR")
+			(fields
+				(field
+					(name "Reference") "LCD")
+				(field
+					(name "Value") "LCD-S401M16KR-LCD-S401M16KR")
+				(field
+					(name "Footprint") "LCD-S401M16KR")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "")
+					(type "bidirectional")
+				)
+			)
+		)
+		(libpart
+			(lib "IR_Thermometer-rescue")
+			(part "PIC16LF19156-I_SP-PIC16LF19156-I_SP-NC_Thermometer-rescue")
+			(description "8-bit Microcontrollers - MCU 28KB Flash, 2KB RAM, 256KB EE, LCD, 12-bit ADC2, DAC, LP COMP, PWM, CCP, CWG, SMT, ZCD, PPS, RTCC, HLT, WWDT, PMD")
+			(docs "https://componentsearchengine.com/Datasheets/1/PIC16LF19156-I_SP.pdf")
+			(fields
+				(field
+					(name "Reference") "IC")
+				(field
+					(name "Value") "PIC16LF19156-I_SP-PIC16LF19156-I_SP-NC_Thermometer-rescue")
+				(field
+					(name "Footprint") "DIP794W56P254L3486H508Q28N")
+				(field
+					(name "Datasheet") "https://componentsearchengine.com/Datasheets/1/PIC16LF19156-I_SP.pdf")
+				(field
+					(name "Description") "8-bit Microcontrollers - MCU 28KB Flash, 2KB RAM, 256KB EE, LCD, 12-bit ADC2, DAC, LP COMP, PWM, CCP, CWG, SMT, ZCD, PPS, RTCC, HLT, WWDT, PMD")
+				(field
+					(name "Height") "5.08")
+				(field
+					(name "Manufacturer_Name") "Microchip")
+				(field
+					(name "Manufacturer_Part_Number") "PIC16LF19156-I/SP")
+				(field
+					(name "Mouser Part Number") "579-PIC16LF19156-ISP")
+				(field
+					(name "Mouser Price/Stock") "https://www.mouser.com/Search/Refine.aspx?Keyword=579-PIC16LF19156-ISP")
+				(field
+					(name "Arrow Part Number") "PIC16LF19156-I/SP")
+				(field
+					(name "Arrow Price/Stock") "https://www.arrow.com/en/products/pic16lf19156-isp/microchip-technology")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VPP/~{MCLR}/RE3")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "SEG0/RA0")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "SEG1/RA1")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "SEG2/RA2")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "SEG3/RA3")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "COM0/SEG4/RA4")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "VBAT/RA5")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "VSS_1")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "SEG7/RA7")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "SEG6/RA6")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "RC0")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "RC1")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "COM2/SEG18/RC2")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "SEG19/RC3")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "RC4/SEG20")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "VLCD3")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "RC6/VLCD2/COM5/SEG22")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "RC7/VLCD1/COM4/SEG23")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "VSS_2")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "VDD")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "RB0/SEG8")
+					(type "passive")
+				)
+				(pin
+					(num "22")
+					(name "RB1/SEG9")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "RB2/CFLY1/COM7/SEG10")
+					(type "passive")
+				)
+				(pin
+					(num "24")
+					(name "RB3/CFLY2/COM6/SEG11")
+					(type "passive")
+				)
+				(pin
+					(num "25")
+					(name "RB4/COM0")
+					(type "passive")
+				)
+				(pin
+					(num "26")
+					(name "RB5/COM1/SEG13")
+					(type "passive")
+				)
+				(pin
+					(num "27")
+					(name "RB6/ICSPCLK/SEG14")
+					(type "passive")
+				)
+				(pin
+					(num "28")
+					(name "RB7/ICSPDAT/SEG15")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_Push")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "IR_Thermometer-rescue")
+			(uri "${KIPRJMOD}/IR_Thermometer-rescue.lib")
+		)
+		(library
+			(logical "Switch")
+			(uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/I2C_SCL")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "14")
+				(pinfunction "SEG19/RC3_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "/I2C_SDA")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "15")
+				(pinfunction "RC4/SEG20_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/ICSP_CLK")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "27")
+				(pinfunction "RB6/ICSPCLK/SEG14_27")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/ICSP_DAT")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "28")
+				(pinfunction "RB7/ICSPDAT/SEG15_28")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/ICSP_VPP")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "1")
+				(pinfunction "VPP/~{MCLR}/RE3_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/LCD_C0")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "25")
+				(pinfunction "RB4/COM0_25")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "1")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "/LCD_C1")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "26")
+				(pinfunction "RB5/COM1/SEG13_26")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "2")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "/LCD_C2")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "13")
+				(pinfunction "COM2/SEG18/RC2_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "/LCD_C3")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "6")
+				(pinfunction "COM0/SEG4/RA4_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "/LCD_S0")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "10")
+				(pinfunction "SEG6/RA6_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "/LCD_S1")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "9")
+				(pinfunction "SEG7/RA7_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "/LCD_S2")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "5")
+				(pinfunction "SEG3/RA3_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "/LCD_S3")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "4")
+				(pinfunction "SEG2/RA2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "/LCD_S4")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "3")
+				(pinfunction "SEG1/RA1_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "15")
+			(name "/LCD_S5")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "2")
+				(pinfunction "SEG0/RA0_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "16")
+			(name "/LCD_S6")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "22")
+				(pinfunction "RB1/SEG9_22")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "17")
+			(name "/LCD_S7")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "21")
+				(pinfunction "RB0/SEG8_21")
+				(pintype "passive")
+			)
+			(node
+				(ref "LCD1")
+				(pin "12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "18")
+			(name "/LED")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "IC1")
+				(pin "17")
+				(pinfunction "RC6/VLCD2/COM5/SEG22_17")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "/SW1")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "7")
+				(pinfunction "VBAT/RA5_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "/SW2")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "11")
+				(pinfunction "RC0_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "BT1")
+				(pin "2")
+				(pinfunction "-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "IC1")
+				(pin "19")
+				(pinfunction "VSS_2_19")
+				(pintype "passive")
+			)
+			(node
+				(ref "IC1")
+				(pin "8")
+				(pinfunction "VSS_1_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(BT1-+)")
+			(class "Default")
+			(node
+				(ref "BT1")
+				(pin "1")
+				(pinfunction "+_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "D_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(D1-K)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(DS1-PWM{slash}_SDA)")
+			(class "Default")
+			(node
+				(ref "DS1")
+				(pin "2")
+				(pinfunction "PWM/_SDA_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "Net-(DS1-SCL{slash}_VZ)")
+			(class "Default")
+			(node
+				(ref "DS1")
+				(pin "1")
+				(pinfunction "SCL/_VZ_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "Net-(DS1-VDD)")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DS1")
+				(pin "3")
+				(pinfunction "VDD_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "Net-(DS1-VSS)")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "DS1")
+				(pin "4")
+				(pinfunction "VSS_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "Net-(IC1-RC1)")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "12")
+				(pinfunction "RC1_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "Net-(J2-Pin_2)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "VDD")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "IC1")
+				(pin "20")
+				(pinfunction "VDD_20")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "S_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "unconnected-(IC1-RB2{slash}CFLY1{slash}COM7{slash}SEG10-Pad23)")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "23")
+				(pinfunction "RB2/CFLY1/COM7/SEG10_23")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "32")
+			(name "unconnected-(IC1-RB3{slash}CFLY2{slash}COM6{slash}SEG11-Pad24)")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "24")
+				(pinfunction "RB3/CFLY2/COM6/SEG11_24")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "33")
+			(name "unconnected-(IC1-RC7{slash}VLCD1{slash}COM4{slash}SEG23-Pad18)")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "18")
+				(pinfunction "RC7/VLCD1/COM4/SEG23_18")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "34")
+			(name "unconnected-(IC1-VLCD3-Pad16)")
+			(class "Default")
+			(node
+				(ref "IC1")
+				(pin "16")
+				(pinfunction "VLCD3_16")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "35")
+			(name "unconnected-(J1-Pin_6-Pad6)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)
