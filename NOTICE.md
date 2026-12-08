@@ -50,6 +50,7 @@ within each directory where available.
 | parallella-meta-carrier | [parallella/parallella-hw](https://github.com/parallella/parallella-hw/tree/master/meta_carrier) | CC BY-SA 3.0 US | Parallella Foundation |
 | pintowin-sensor-board | [4lc0n/PinToWin](https://github.com/4lc0n/PinToWin) | MIT | 4lc0n |
 | scr-236 | [janghe11/Allegro_OrCAD_PCB_Design](https://github.com/janghe11/Allegro_OrCAD_PCB_Design/tree/master/1004) | No license file | janghe11 |
+| dune-gps-interface-board | [uob-hep-cad/upenn-dune-gib](https://github.com/uob-hep-cad/upenn-dune-gib/tree/main/allegro) (`gps_interface_boardv49dc_downrev.brd`, last changed in commit d661b0a; a fork of DavidCussans/upenn-dune-gib) | No license file | David Cussans and the DUNE GPS Interface Board contributors |
 
 ## KiCad Fixtures
 
