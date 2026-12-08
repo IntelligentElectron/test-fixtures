@@ -86,6 +86,7 @@ ODB++ jobs, each beside the native board of the same design where upstream commi
 | allegro-parallella-meta-carrier | [parallella/parallella-hw](https://github.com/parallella/parallella-hw/tree/a6bcdf8/meta_carrier) (commit a6bcdf8) | CC BY-SA 3.0 US | Parallella Foundation |
 | allegro-pc069c | [uob-hep-cad/uob-hep-pc069](https://github.com/uob-hep-cad/uob-hep-pc069/tree/d86f9c0/hardware/Cadence/worklib/pc069c_toplevel/physical) (commit d86f9c0) | CERN-OHL-S-2.0 | University of Bristol (uob-hep-cad) |
 | altium-infinity-esc | [raphaelchang/infinity-hardware](https://github.com/raphaelchang/infinity-hardware/tree/2fde236/OldVersions/V4.1) (commit 2fde236) | LGPL-3.0 | Raphael Chang |
+| altium-nfc-wisp | [wisp/nfc-wisp-hw](https://github.com/wisp/nfc-wisp-hw/tree/81bfd88/rev%201.0) (commit 81bfd88) | BSD 2-Clause (`license.txt`) | University of Washington |
 | altium-amds-daisy-chain | [Severson-Group/AMDS](https://github.com/Severson-Group/AMDS/tree/3d00371/Accessories/DaisyChainAdapter) (commit 3d00371) | BSD 3-Clause | Eric Severson |
 | diptrace-drv2667 | [FyberLabs/FlexModule](https://github.com/FyberLabs/FlexModule/tree/dcc38e9/haptic/Piezo/DRV2667) (commit dcc38e9) | MIT | Fyber Labs Inc., Chris Hamilton |
 | fusion-koshiro-esc | [KoshiroRobot/Robotic-Actuator-and-ESC](https://github.com/KoshiroRobot/Robotic-Actuator-and-ESC/tree/4cc69d9/ESC/PCB/CAMOutputs/ODBFiles) (commit 4cc69d9) | MIT | Koshiro Robot Creator |
