@@ -17,7 +17,7 @@ submoduled by other repos' CI.
 
 | Dir | Contents |
 |-----|----------|
-| `kicad/` | 19 KiCad projects, deliberately spanning **flat → deep hierarchy**, simple → complex, with **buses / global & hierarchical labels / power symbols** — chosen to exercise a KiCad parser. |
+| `kicad/` | 21 KiCad projects, deliberately spanning **flat → deep hierarchy**, simple → complex, with **buses / global & hierarchical labels / power symbols** — chosen to exercise a KiCad parser. |
 | `altium/` | Altium `.PrjPcb` / `.SchDoc` designs. |
 | `cadence/` | Cadence Allegro / CIS designs (incl. exported `.dat` netlists). |
 | `odbpp/` | ODB++ jobs from Allegro (v7, v8.1), Altium, DipTrace, Fusion, Xpedition, flux.ai and KiCad, as directories, `.zip` and `.tgz`, each beside its native board where upstream commits one. See `odbpp/README.md`. |
