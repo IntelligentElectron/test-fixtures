@@ -11,3 +11,22 @@ kicad-cli pcb export pos --format csv --units mm --side both --output kicad/open
 Every enabled layer is plotted. Zones are plotted as the board file stores them: `--check-zones` is not given, so nothing is refilled. Defaults apply to the options not given.
 
 kicad-cli writes a `.kicad_prl` file beside the board when it runs; delete it rather than commit it.
+
+## Rules
+
+`OpenMD-drc.json` is KiCad's own design rule check of the board, and `OpenMD-netclasses.json` the net class KiCad resolves each net to. They are the reference a reader's rules are compared with: the report states the constraint behind each violation it finds, with its value.
+
+```sh
+kicad-cli pcb drc --format json --severity-all --all-track-errors --output kicad/openmd-motordriver/plots/OpenMD-drc.json kicad/openmd-motordriver/OpenMD.kicad_pcb
+```
+
+The net classes come from KiCad's Python (`pcbnew`, the interpreter KiCad ships), which loads the board with its project:
+
+```python
+import json, pcbnew
+board = pcbnew.LoadBoard("kicad/openmd-motordriver/OpenMD.kicad_pcb")
+nets = {str(name): net.GetNetClassName() for name, net in board.GetNetsByName().items() if str(name)}
+json.dump({"kicad": pcbnew.GetBuildVersion(), "nets": nets}, open("kicad/openmd-motordriver/plots/OpenMD-netclasses.json", "w"), indent=1, sort_keys=True)
+```
+
+A net in several classes is named with all of them, joined by commas. Zones are checked as the board file stores them: nothing is refilled. The run date is removed from the report.

@@ -1,0 +1,2744 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "USB Switch.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/GND] on F.Cu, length 1.7845 mm",
+                    "pos": {
+                        "x": 138.827,
+                        "y": 97.0
+                    },
+                    "uuid": "2e325649-d659-4bc8-a340-ded14cea91c8"
+                },
+                {
+                    "description": "Track [/GND] on F.Cu, length 9.8800 mm",
+                    "pos": {
+                        "x": 127.6125,
+                        "y": 108.94
+                    },
+                    "uuid": "113e052b-2cd0-4f7a-b6d5-3f01231a0f01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 80.0
+                    },
+                    "uuid": "ff564978-54cf-44d7-a0ea-ccd800f22226"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 0.5389 mm",
+                    "pos": {
+                        "x": 59.381087,
+                        "y": 80.381087
+                    },
+                    "uuid": "7ad366b8-895a-45a4-90de-1cfe3ea85a99"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 1.7139 mm",
+                    "pos": {
+                        "x": 59.381087,
+                        "y": 82.095
+                    },
+                    "uuid": "cec5437e-0ede-485c-9e61-66992aafafd3"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 2.2861 mm",
+                    "pos": {
+                        "x": 62.881087,
+                        "y": 83.595
+                    },
+                    "uuid": "c30c09b9-b8ce-417a-8d3d-61a84c5ef39d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 62.881087,
+                        "y": 85.881087
+                    },
+                    "uuid": "3209cf4b-74e6-4588-8414-32f30f3f1480"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 2.2861 mm",
+                    "pos": {
+                        "x": 62.881087,
+                        "y": 83.595
+                    },
+                    "uuid": "c30c09b9-b8ce-417a-8d3d-61a84c5ef39d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 62.881087,
+                        "y": 85.881087
+                    },
+                    "uuid": "3209cf4b-74e6-4588-8414-32f30f3f1480"
+                },
+                {
+                    "description": "Pad 52 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 77.883,
+                        "y": 111.76
+                    },
+                    "uuid": "af3627d3-4b66-480f-b97d-7572d0febaae"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 75.198,
+                        "y": 113.945
+                    },
+                    "uuid": "cedd690d-5b98-45c3-94ec-34f502ee6249"
+                },
+                {
+                    "description": "Pad 52 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 77.883,
+                        "y": 111.76
+                    },
+                    "uuid": "af3627d3-4b66-480f-b97d-7572d0febaae"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 75.198,
+                        "y": 115.445
+                    },
+                    "uuid": "4649b1a0-f5f1-484c-a82f-11632a046a99"
+                },
+                {
+                    "description": "Pad 4 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 75.198,
+                        "y": 113.945
+                    },
+                    "uuid": "cedd690d-5b98-45c3-94ec-34f502ee6249"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 10 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 75.198,
+                        "y": 116.945
+                    },
+                    "uuid": "7c402729-6db2-48e3-8b84-69acebb64b9c"
+                },
+                {
+                    "description": "Pad 7 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 75.198,
+                        "y": 115.445
+                    },
+                    "uuid": "4649b1a0-f5f1-484c-a82f-11632a046a99"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 57 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 79.133,
+                        "y": 115.695
+                    },
+                    "uuid": "f06b85a3-6624-4e53-b2df-4811191afb6c"
+                },
+                {
+                    "description": "Pad 7 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 75.198,
+                        "y": 115.445
+                    },
+                    "uuid": "4649b1a0-f5f1-484c-a82f-11632a046a99"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 49 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 79.383,
+                        "y": 111.76
+                    },
+                    "uuid": "0eae6103-bd00-4f9f-8e38-5adcc5899a25"
+                },
+                {
+                    "description": "Pad 52 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 77.883,
+                        "y": 111.76
+                    },
+                    "uuid": "af3627d3-4b66-480f-b97d-7572d0febaae"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 46 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 80.883,
+                        "y": 111.76
+                    },
+                    "uuid": "b28b37b4-b468-4473-a77f-b1631ae77595"
+                },
+                {
+                    "description": "Pad 49 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 79.383,
+                        "y": 111.76
+                    },
+                    "uuid": "0eae6103-bd00-4f9f-8e38-5adcc5899a25"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 39 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 83.068,
+                        "y": 113.945
+                    },
+                    "uuid": "636eb85f-490b-47bd-b146-765e508d7c12"
+                },
+                {
+                    "description": "Pad 46 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 80.883,
+                        "y": 111.76
+                    },
+                    "uuid": "b28b37b4-b468-4473-a77f-b1631ae77595"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 36 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 83.068,
+                        "y": 115.445
+                    },
+                    "uuid": "4f038c0e-b2ab-4068-bdf5-158170f3f9cf"
+                },
+                {
+                    "description": "Pad 39 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 83.068,
+                        "y": 113.945
+                    },
+                    "uuid": "636eb85f-490b-47bd-b146-765e508d7c12"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 33 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 83.068,
+                        "y": 116.945
+                    },
+                    "uuid": "462b7f65-5aa2-4030-8538-37183e6f91e4"
+                },
+                {
+                    "description": "Pad 36 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 83.068,
+                        "y": 115.445
+                    },
+                    "uuid": "4f038c0e-b2ab-4068-bdf5-158170f3f9cf"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 98.058,
+                        "y": 101.245
+                    },
+                    "uuid": "7c7d281a-a0c7-4f4a-a7f8-47bbbb2bc713"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.9000 mm",
+                    "pos": {
+                        "x": 97.158,
+                        "y": 102.745
+                    },
+                    "uuid": "c53b967e-4f55-4437-b927-7d5fbe072a7a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 10 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 98.058,
+                        "y": 104.245
+                    },
+                    "uuid": "2fc1d235-d51c-4373-89d3-2d2feb8c567e"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.9000 mm",
+                    "pos": {
+                        "x": 97.158,
+                        "y": 102.745
+                    },
+                    "uuid": "c53b967e-4f55-4437-b927-7d5fbe072a7a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 10 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 98.058,
+                        "y": 104.245
+                    },
+                    "uuid": "2fc1d235-d51c-4373-89d3-2d2feb8c567e"
+                },
+                {
+                    "description": "Pad 39 [GND] of S1 on F.Cu",
+                    "pos": {
+                        "x": 83.068,
+                        "y": 113.945
+                    },
+                    "uuid": "636eb85f-490b-47bd-b146-765e508d7c12"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 52 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 100.743,
+                        "y": 99.06
+                    },
+                    "uuid": "70d9f79b-2ba5-420f-ac01-515d3923e2de"
+                },
+                {
+                    "description": "Pad 4 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 98.058,
+                        "y": 101.245
+                    },
+                    "uuid": "7c7d281a-a0c7-4f4a-a7f8-47bbbb2bc713"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 57 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 101.993,
+                        "y": 102.995
+                    },
+                    "uuid": "52b60ba7-aab7-45d0-bd90-d2f8ff876a5c"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.9000 mm",
+                    "pos": {
+                        "x": 97.158,
+                        "y": 102.745
+                    },
+                    "uuid": "c53b967e-4f55-4437-b927-7d5fbe072a7a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 49 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 102.243,
+                        "y": 99.06
+                    },
+                    "uuid": "82dc75d8-fe45-4090-881e-3a5fbd0a0bf0"
+                },
+                {
+                    "description": "Pad 52 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 100.743,
+                        "y": 99.06
+                    },
+                    "uuid": "70d9f79b-2ba5-420f-ac01-515d3923e2de"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 46 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 103.743,
+                        "y": 99.06
+                    },
+                    "uuid": "e92d35ab-693d-4bf9-b5f1-b9dd011b7e27"
+                },
+                {
+                    "description": "Pad 49 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 102.243,
+                        "y": 99.06
+                    },
+                    "uuid": "82dc75d8-fe45-4090-881e-3a5fbd0a0bf0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 39 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.928,
+                        "y": 101.245
+                    },
+                    "uuid": "f265eb5c-dae1-46ce-adf1-80af40248bc1"
+                },
+                {
+                    "description": "Pad 46 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 103.743,
+                        "y": 99.06
+                    },
+                    "uuid": "e92d35ab-693d-4bf9-b5f1-b9dd011b7e27"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 36 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.928,
+                        "y": 102.745
+                    },
+                    "uuid": "eed30bb1-ba2c-4fb4-acde-dd5d2e683ada"
+                },
+                {
+                    "description": "Pad 39 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.928,
+                        "y": 101.245
+                    },
+                    "uuid": "f265eb5c-dae1-46ce-adf1-80af40248bc1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 33 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.928,
+                        "y": 104.245
+                    },
+                    "uuid": "167d3a7b-8fe9-4018-811c-e2496a370ab5"
+                },
+                {
+                    "description": "Pad 36 [GND] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.928,
+                        "y": 102.745
+                    },
+                    "uuid": "eed30bb1-ba2c-4fb4-acde-dd5d2e683ada"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Blind via [/Switch/+5V] on F.Cu - In2.Cu",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 80.0
+                    },
+                    "uuid": "34e162a8-e7fe-4cf2-999b-39bfb9b3aef5"
+                },
+                {
+                    "description": "Track [/Switch/+5V] on B.Cu, length 0.8753 mm",
+                    "pos": {
+                        "x": 66.381087,
+                        "y": 80.618913
+                    },
+                    "uuid": "670171ba-2031-4c16-8af5-05df640b1265"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 55 [/Switch/+5V] of S1 on F.Cu",
+                    "pos": {
+                        "x": 76.383,
+                        "y": 111.76
+                    },
+                    "uuid": "59cf9ba5-e99a-4bf6-b2bf-8eccbe2bfc87"
+                },
+                {
+                    "description": "Pad 19 [/Switch/+5V] of S1 on F.Cu",
+                    "pos": {
+                        "x": 77.883,
+                        "y": 119.63
+                    },
+                    "uuid": "a8ecbc37-9596-42ab-85b7-0d48210d7ad1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 55 [/Switch/+5V] of S1 on F.Cu",
+                    "pos": {
+                        "x": 76.383,
+                        "y": 111.76
+                    },
+                    "uuid": "59cf9ba5-e99a-4bf6-b2bf-8eccbe2bfc87"
+                },
+                {
+                    "description": "Track [/Switch/+5V] on B.Cu, length 1.4761 mm",
+                    "pos": {
+                        "x": 66.381087,
+                        "y": 82.095
+                    },
+                    "uuid": "de113e29-f685-4d60-9c01-ed398b7a4e70"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 43 [/Switch/+5V] of S1 on F.Cu",
+                    "pos": {
+                        "x": 82.383,
+                        "y": 111.76
+                    },
+                    "uuid": "5301b7b4-6d96-48f3-839b-1c1e17bb3334"
+                },
+                {
+                    "description": "Pad 55 [/Switch/+5V] of S1 on F.Cu",
+                    "pos": {
+                        "x": 76.383,
+                        "y": 111.76
+                    },
+                    "uuid": "59cf9ba5-e99a-4bf6-b2bf-8eccbe2bfc87"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 55 [/Switch/+5V] of S2 on F.Cu",
+                    "pos": {
+                        "x": 99.243,
+                        "y": 99.06
+                    },
+                    "uuid": "a51e6ff5-df36-486d-bb8d-3268f292640d"
+                },
+                {
+                    "description": "Pad 19 [/Switch/+5V] of S2 on F.Cu",
+                    "pos": {
+                        "x": 100.743,
+                        "y": 106.93
+                    },
+                    "uuid": "33aa3eef-7742-487c-b061-53a235f815f0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 19 [/Switch/+5V] of S2 on F.Cu",
+                    "pos": {
+                        "x": 100.743,
+                        "y": 106.93
+                    },
+                    "uuid": "33aa3eef-7742-487c-b061-53a235f815f0"
+                },
+                {
+                    "description": "Pad 43 [/Switch/+5V] of S1 on F.Cu",
+                    "pos": {
+                        "x": 82.383,
+                        "y": 111.76
+                    },
+                    "uuid": "5301b7b4-6d96-48f3-839b-1c1e17bb3334"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 43 [/Switch/+5V] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.243,
+                        "y": 99.06
+                    },
+                    "uuid": "b8daa94e-2191-4227-8055-eb3b39c54141"
+                },
+                {
+                    "description": "Pad 55 [/Switch/+5V] of S2 on F.Cu",
+                    "pos": {
+                        "x": 99.243,
+                        "y": 99.06
+                    },
+                    "uuid": "a51e6ff5-df36-486d-bb8d-3268f292640d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_B_D1-] on B.Cu, length 1.2788 mm",
+                    "pos": {
+                        "x": 112.113096,
+                        "y": 107.6
+                    },
+                    "uuid": "40e213d7-94c7-4ed5-9bf4-4a06caf3364f"
+                },
+                {
+                    "description": "Pad 37 [/Switch/USB_B_D1-] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.928,
+                        "y": 102.245
+                    },
+                    "uuid": "5843332c-78a1-4b97-bbcc-9f390fa51c96"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 38 [/Switch/USB_B_D1+] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.928,
+                        "y": 101.745
+                    },
+                    "uuid": "b86ff707-97bd-4c56-b0d4-b4714e657154"
+                },
+                {
+                    "description": "Track [/Switch/USB_B_D1+] on B.Cu, length 1.3182 mm",
+                    "pos": {
+                        "x": 112.3182,
+                        "y": 108.0
+                    },
+                    "uuid": "9538eb29-d524-4808-ba7b-153e4e4dc00e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_B_D0-] on B.Cu, length 2.5077 mm",
+                    "pos": {
+                        "x": 109.6348,
+                        "y": 95.094
+                    },
+                    "uuid": "25555464-669b-4ec1-8623-952f941f191a"
+                },
+                {
+                    "description": "Track [/Switch/USB_B_D0-] on F.Cu, length 0.6916 mm",
+                    "pos": {
+                        "x": 109.900001,
+                        "y": 99.225001
+                    },
+                    "uuid": "a55f9eaf-3513-4032-ac62-15c826741a5c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_B_D0+] on F.Cu, length 0.1414 mm",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 98.675
+                    },
+                    "uuid": "ce538ee9-86b9-45a1-8b48-659db7c09e71"
+                },
+                {
+                    "description": "Track [/Switch/USB_B_D0+] on B.Cu, length 2.8805 mm",
+                    "pos": {
+                        "x": 109.8212,
+                        "y": 94.644
+                    },
+                    "uuid": "66632bd8-543c-4bf8-984e-6881b4006a24"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D1-] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 93.0
+                    },
+                    "uuid": "0129d242-0e5f-41a9-b496-e34a8c0c7c82"
+                },
+                {
+                    "description": "Track [/Switch/USB_A_D1-] on F.Cu, length 0.9932 mm",
+                    "pos": {
+                        "x": 97.093199,
+                        "y": 89.774999
+                    },
+                    "uuid": "b62cca05-e908-43a6-aa35-e648093cfe19"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D1+] on F.Cu, length 0.8068 mm",
+                    "pos": {
+                        "x": 96.906801,
+                        "y": 90.225001
+                    },
+                    "uuid": "f9630842-d354-4d24-b22c-c108b2fc54f3"
+                },
+                {
+                    "description": "Track [/Switch/USB_A_D1+] on F.Cu, length 1.7206 mm",
+                    "pos": {
+                        "x": 101.4995,
+                        "y": 92.933814
+                    },
+                    "uuid": "e5baa056-1d60-411d-b899-916a77fef44d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/+5V] on B.Cu, length 2.5885 mm",
+                    "pos": {
+                        "x": 137.4925,
+                        "y": 104.14
+                    },
+                    "uuid": "501e32a5-dfd0-4c76-bab9-84f049c4f2ee"
+                },
+                {
+                    "description": "Track [/+5V] on F.Cu, length 1.7780 mm",
+                    "pos": {
+                        "x": 129.175,
+                        "y": 97.0
+                    },
+                    "uuid": "65f9b9ef-0d41-49fc-810e-31f7f8c2585e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/S0] of S2 on F.Cu",
+                    "pos": {
+                        "x": 98.058,
+                        "y": 99.745
+                    },
+                    "uuid": "97b27e1f-59cc-4ec4-ac22-4328607f65fb"
+                },
+                {
+                    "description": "Pad 56 [/S0] of S2 on F.Cu",
+                    "pos": {
+                        "x": 98.743,
+                        "y": 99.06
+                    },
+                    "uuid": "625f9029-8ecc-4ab9-9b9b-ec4685b0f51c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/S0] of S2 on F.Cu",
+                    "pos": {
+                        "x": 98.058,
+                        "y": 99.745
+                    },
+                    "uuid": "97b27e1f-59cc-4ec4-ac22-4328607f65fb"
+                },
+                {
+                    "description": "Track [/S0] on In1.Cu, length 19.6505 mm",
+                    "pos": {
+                        "x": 114.427,
+                        "y": 127.635
+                    },
+                    "uuid": "11cff809-a43a-47a0-9b18-7a9a877f52fa"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/S1] on In1.Cu, length 53.7210 mm",
+                    "pos": {
+                        "x": 63.246,
+                        "y": 130.81
+                    },
+                    "uuid": "38f5535a-1681-4f6e-9ac5-ac9197a5d60d"
+                },
+                {
+                    "description": "Pad 1 [/S1] of S1 on F.Cu",
+                    "pos": {
+                        "x": 75.198,
+                        "y": 112.445
+                    },
+                    "uuid": "cae8d0c6-2381-447e-aad7-8e24e24247d3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 56 [/S1] of S1 on F.Cu",
+                    "pos": {
+                        "x": 75.883,
+                        "y": 111.76
+                    },
+                    "uuid": "2111c742-4257-4e13-8bca-028af5272970"
+                },
+                {
+                    "description": "Pad 1 [/S1] of S1 on F.Cu",
+                    "pos": {
+                        "x": 75.198,
+                        "y": 112.445
+                    },
+                    "uuid": "cae8d0c6-2381-447e-aad7-8e24e24247d3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1764 mm)",
+            "items": [
+                {
+                    "description": "Pad 15 [unconnected-(S1-HPD_C-Pad15)] of S1 on F.Cu",
+                    "pos": {
+                        "x": 75.883,
+                        "y": 119.63
+                    },
+                    "uuid": "1477a466-d55b-4481-aaa4-673b6903a346"
+                },
+                {
+                    "description": "Pad 14 [unconnected-(S1-AUX_C--Pad14)] of S1 on F.Cu",
+                    "pos": {
+                        "x": 75.198,
+                        "y": 118.945
+                    },
+                    "uuid": "8ce8d2b7-11a5-4d35-ad98-318396d3a498"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1764 mm)",
+            "items": [
+                {
+                    "description": "Pad 14 [unconnected-(S2-AUX_C--Pad14)] of S2 on F.Cu",
+                    "pos": {
+                        "x": 98.058,
+                        "y": 106.245
+                    },
+                    "uuid": "d20a4bb8-6a16-442d-afef-a63c4c86a079"
+                },
+                {
+                    "description": "Pad 15 [unconnected-(S2-HPD_C-Pad15)] of S2 on F.Cu",
+                    "pos": {
+                        "x": 98.743,
+                        "y": 106.93
+                    },
+                    "uuid": "e546f117-0f90-4540-a9d6-d2ba584cb148"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1764 mm)",
+            "items": [
+                {
+                    "description": "Pad 28 [unconnected-(S1-DDC_DAT_A-Pad28)] of S1 on F.Cu",
+                    "pos": {
+                        "x": 82.383,
+                        "y": 119.63
+                    },
+                    "uuid": "10db2b5e-e776-4e79-857f-f8597347f510"
+                },
+                {
+                    "description": "Pad 29 [unconnected-(S1-AUX_A--Pad29)] of S1 on F.Cu",
+                    "pos": {
+                        "x": 83.068,
+                        "y": 118.945
+                    },
+                    "uuid": "de14c89a-c224-4b8d-a220-4e3e6a6b6d81"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1764 mm)",
+            "items": [
+                {
+                    "description": "Pad 28 [unconnected-(S2-DDC_DAT_A-Pad28)] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.243,
+                        "y": 106.93
+                    },
+                    "uuid": "6a99eaa8-8bfc-4bd6-9496-f30799bfa2c9"
+                },
+                {
+                    "description": "Pad 29 [unconnected-(S2-AUX_A--Pad29)] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.928,
+                        "y": 106.245
+                    },
+                    "uuid": "9fdbd09a-378c-4fa1-8383-2ff1b9ec34ad"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1764 mm)",
+            "items": [
+                {
+                    "description": "Pad 43 [/Switch/+5V] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.243,
+                        "y": 99.06
+                    },
+                    "uuid": "b8daa94e-2191-4227-8055-eb3b39c54141"
+                },
+                {
+                    "description": "Pad 42 [unconnected-(S2-NC2-Pad42)] of S2 on F.Cu",
+                    "pos": {
+                        "x": 105.928,
+                        "y": 99.745
+                    },
+                    "uuid": "c2b792d3-7a45-4cac-b5ab-912351963ff9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1764 mm)",
+            "items": [
+                {
+                    "description": "Pad 43 [/Switch/+5V] of S1 on F.Cu",
+                    "pos": {
+                        "x": 82.383,
+                        "y": 111.76
+                    },
+                    "uuid": "5301b7b4-6d96-48f3-839b-1c1e17bb3334"
+                },
+                {
+                    "description": "Pad 42 [unconnected-(S1-NC2-Pad42)] of S1 on F.Cu",
+                    "pos": {
+                        "x": 83.068,
+                        "y": 112.445
+                    },
+                    "uuid": "7a4880a8-ef05-4d88-937d-bb25f335f52c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [/GND] on In1.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 110.363
+                    },
+                    "uuid": "a1b1be21-67fa-4bdd-b78d-14f27d8024e2"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 62.881087,
+                        "y": 85.881087
+                    },
+                    "uuid": "3209cf4b-74e6-4588-8414-32f30f3f1480"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 97.153,
+                        "y": 102.75
+                    },
+                    "uuid": "af5abae0-19c8-416c-9f60-160c41d74c72"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 80.0
+                    },
+                    "uuid": "ff564978-54cf-44d7-a0ea-ccd800f22226"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 71.22981,
+                        "y": 113.77019
+                    },
+                    "uuid": "4cdc46f7-fa64-48ff-9de8-244753b89362"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/D1-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 70.77019,
+                        "y": 114.22981
+                    },
+                    "uuid": "6cfcc67e-e5c7-4bec-a5e0-58d7f17b44d2"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [/Switch/+5V] on F.Cu - In2.Cu",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 80.0
+                    },
+                    "uuid": "34e162a8-e7fe-4cf2-999b-39bfb9b3aef5"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_C_D1-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 121.22981,
+                        "y": 87.77019
+                    },
+                    "uuid": "110bfe79-06c4-462c-97db-0d8d0e4e472d"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_C_D1-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.22981,
+                        "y": 113.22981
+                    },
+                    "uuid": "ba02dd15-3cd1-4bd9-a850-9e46d21074b6"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_C_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 120.77019,
+                        "y": 88.22981
+                    },
+                    "uuid": "09b61a88-66ab-4beb-a31e-7dc7a3788cb5"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_C_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.77019,
+                        "y": 112.77019
+                    },
+                    "uuid": "6d824074-b67a-4a44-8b18-325888690f8a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D2-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.156651,
+                        "y": 95.478851
+                    },
+                    "uuid": "2cbb6c91-b308-4c44-8ed0-977a7e818c77"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D2+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 102.545
+                    },
+                    "uuid": "142c22e6-b7da-4ee0-a172-49768fd096f5"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D2+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 96.0
+                    },
+                    "uuid": "bfea3114-72fe-4fbe-99cd-ab400c5559f3"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D0-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 99.325
+                    },
+                    "uuid": "1aa0c1a8-e0e9-48ba-9c29-69a9c28818dd"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D0+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 98.675
+                    },
+                    "uuid": "ca194fea-f730-4bd4-90ec-aaea4139071b"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D2+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.7435,
+                        "y": 97.0
+                    },
+                    "uuid": "380820d5-fe83-45e6-9d5b-30b96dc8d081"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D2+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.274499,
+                        "y": 95.0
+                    },
+                    "uuid": "fc48b970-f87a-4c9d-bbe3-dd7ad35ea1c0"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.22981,
+                        "y": 86.77019
+                    },
+                    "uuid": "2f7f5f8d-4538-4b18-afdb-5a5ab8526053"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 89.675
+                    },
+                    "uuid": "41e6c8eb-674d-417c-97b1-c7734ee7763d"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.4995,
+                        "y": 95.0
+                    },
+                    "uuid": "0e208dd3-059b-4527-8c74-67bcfe1f0067"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.243,
+                        "y": 97.0
+                    },
+                    "uuid": "77537b57-3b6f-41e6-a346-8616731305ed"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.77019,
+                        "y": 87.22981
+                    },
+                    "uuid": "d0033ada-15d1-4841-9de5-fa037122bfd9"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 90.325
+                    },
+                    "uuid": "deedf624-4503-45a5-a3f1-cdb4b48d95df"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [/+5V] on F.Cu - In2.Cu",
+                    "pos": {
+                        "x": 127.397,
+                        "y": 97.0
+                    },
+                    "uuid": "5f33395d-9d7e-453e-919e-44efcbe71060"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [/+5V] on In2.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.986,
+                        "y": 106.045
+                    },
+                    "uuid": "600b1ad1-a74d-4a30-a004-45c01c7ac08f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [/GND] on In1.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 110.363
+                    },
+                    "uuid": "a1b1be21-67fa-4bdd-b78d-14f27d8024e2"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 62.881087,
+                        "y": 85.881087
+                    },
+                    "uuid": "3209cf4b-74e6-4588-8414-32f30f3f1480"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 97.153,
+                        "y": 102.75
+                    },
+                    "uuid": "af5abae0-19c8-416c-9f60-160c41d74c72"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 80.0
+                    },
+                    "uuid": "ff564978-54cf-44d7-a0ea-ccd800f22226"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 71.22981,
+                        "y": 113.77019
+                    },
+                    "uuid": "4cdc46f7-fa64-48ff-9de8-244753b89362"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/D1-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 70.77019,
+                        "y": 114.22981
+                    },
+                    "uuid": "6cfcc67e-e5c7-4bec-a5e0-58d7f17b44d2"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [/Switch/+5V] on F.Cu - In2.Cu",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 80.0
+                    },
+                    "uuid": "34e162a8-e7fe-4cf2-999b-39bfb9b3aef5"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_C_D1-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 121.22981,
+                        "y": 87.77019
+                    },
+                    "uuid": "110bfe79-06c4-462c-97db-0d8d0e4e472d"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_C_D1-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.22981,
+                        "y": 113.22981
+                    },
+                    "uuid": "ba02dd15-3cd1-4bd9-a850-9e46d21074b6"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_C_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 120.77019,
+                        "y": 88.22981
+                    },
+                    "uuid": "09b61a88-66ab-4beb-a31e-7dc7a3788cb5"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_C_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.77019,
+                        "y": 112.77019
+                    },
+                    "uuid": "6d824074-b67a-4a44-8b18-325888690f8a"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D2-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.156651,
+                        "y": 95.478851
+                    },
+                    "uuid": "2cbb6c91-b308-4c44-8ed0-977a7e818c77"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D2+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 102.545
+                    },
+                    "uuid": "142c22e6-b7da-4ee0-a172-49768fd096f5"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D2+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 96.0
+                    },
+                    "uuid": "bfea3114-72fe-4fbe-99cd-ab400c5559f3"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D0-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 99.325
+                    },
+                    "uuid": "1aa0c1a8-e0e9-48ba-9c29-69a9c28818dd"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D0+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 98.675
+                    },
+                    "uuid": "ca194fea-f730-4bd4-90ec-aaea4139071b"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D2+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.7435,
+                        "y": 97.0
+                    },
+                    "uuid": "380820d5-fe83-45e6-9d5b-30b96dc8d081"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D2+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.274499,
+                        "y": 95.0
+                    },
+                    "uuid": "fc48b970-f87a-4c9d-bbe3-dd7ad35ea1c0"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.22981,
+                        "y": 86.77019
+                    },
+                    "uuid": "2f7f5f8d-4538-4b18-afdb-5a5ab8526053"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 89.675
+                    },
+                    "uuid": "41e6c8eb-674d-417c-97b1-c7734ee7763d"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.4995,
+                        "y": 95.0
+                    },
+                    "uuid": "0e208dd3-059b-4527-8c74-67bcfe1f0067"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.243,
+                        "y": 97.0
+                    },
+                    "uuid": "77537b57-3b6f-41e6-a346-8616731305ed"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.77019,
+                        "y": 87.22981
+                    },
+                    "uuid": "d0033ada-15d1-4841-9de5-fa037122bfd9"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_A_D1+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 90.325
+                    },
+                    "uuid": "deedf624-4503-45a5-a3f1-cdb4b48d95df"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [/+5V] on F.Cu - In2.Cu",
+                    "pos": {
+                        "x": 127.397,
+                        "y": 97.0
+                    },
+                    "uuid": "5f33395d-9d7e-453e-919e-44efcbe71060"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Blind via [/+5V] on In2.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.986,
+                        "y": 106.045
+                    },
+                    "uuid": "600b1ad1-a74d-4a30-a004-45c01c7ac08f"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/GND] on F.Cu, length 5.7125 mm",
+                    "pos": {
+                        "x": 131.78,
+                        "y": 108.94
+                    },
+                    "uuid": "c61b6d49-a6e5-43f3-b635-aa4aea1a7be5"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Micro via [/GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 138.827,
+                        "y": 97.0
+                    },
+                    "uuid": "b9ad3ff6-e1fb-4285-9155-53fc0c336427"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Blind via [/GND] on In1.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 110.363
+                    },
+                    "uuid": "a1b1be21-67fa-4bdd-b78d-14f27d8024e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 62.881087,
+                        "y": 85.881087
+                    },
+                    "uuid": "3209cf4b-74e6-4588-8414-32f30f3f1480"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 97.153,
+                        "y": 102.75
+                    },
+                    "uuid": "af5abae0-19c8-416c-9f60-160c41d74c72"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Blind via [GND] on F.Cu - In1.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 80.0
+                    },
+                    "uuid": "ff564978-54cf-44d7-a0ea-ccd800f22226"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.5389 mm",
+                    "pos": {
+                        "x": 59.381087,
+                        "y": 80.381087
+                    },
+                    "uuid": "7ad366b8-895a-45a4-90de-1cfe3ea85a99"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 2.2861 mm",
+                    "pos": {
+                        "x": 62.881087,
+                        "y": 83.595
+                    },
+                    "uuid": "c30c09b9-b8ce-417a-8d3d-61a84c5ef39d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Blind via [/Switch/+5V] on F.Cu - In2.Cu",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 80.0
+                    },
+                    "uuid": "34e162a8-e7fe-4cf2-999b-39bfb9b3aef5"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/+5V] on B.Cu, length 0.8753 mm",
+                    "pos": {
+                        "x": 66.381087,
+                        "y": 80.618913
+                    },
+                    "uuid": "670171ba-2031-4c16-8af5-05df640b1265"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_B_D1-] on B.Cu, length 2.7005 mm",
+                    "pos": {
+                        "x": 113.70053,
+                        "y": 108.4
+                    },
+                    "uuid": "30ddbd9e-e3e1-40f0-8414-e08b1019aca3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_B_D1+] on B.Cu, length 1.3182 mm",
+                    "pos": {
+                        "x": 112.3182,
+                        "y": 108.0
+                    },
+                    "uuid": "9538eb29-d524-4808-ba7b-153e4e4dc00e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D0-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 99.325
+                    },
+                    "uuid": "1aa0c1a8-e0e9-48ba-9c29-69a9c28818dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_B_D0-] on B.Cu, length 2.5077 mm",
+                    "pos": {
+                        "x": 109.6348,
+                        "y": 95.094
+                    },
+                    "uuid": "25555464-669b-4ec1-8623-952f941f191a"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/Switch/USB_B_D0+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 98.675
+                    },
+                    "uuid": "ca194fea-f730-4bd4-90ec-aaea4139071b"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_B_D0+] on B.Cu, length 2.8805 mm",
+                    "pos": {
+                        "x": 109.8212,
+                        "y": 94.644
+                    },
+                    "uuid": "66632bd8-543c-4bf8-984e-6881b4006a24"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D2-] on F.Cu, length 3.0932 mm",
+                    "pos": {
+                        "x": 100.225,
+                        "y": 80.9068
+                    },
+                    "uuid": "ce3a6453-752e-4a8d-9fba-70862d7b755b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D2+] on F.Cu, length 2.9068 mm",
+                    "pos": {
+                        "x": 99.775,
+                        "y": 81.0932
+                    },
+                    "uuid": "6303450c-8cbd-407b-9b01-f3b7a119e7d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D1-] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 93.0
+                    },
+                    "uuid": "0129d242-0e5f-41a9-b496-e34a8c0c7c82"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D1-] on F.Cu, length 0.9932 mm",
+                    "pos": {
+                        "x": 97.093199,
+                        "y": 89.774999
+                    },
+                    "uuid": "b62cca05-e908-43a6-aa35-e648093cfe19"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D1-] on F.Cu, length 2.4343 mm",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 87.0
+                    },
+                    "uuid": "ec784b2c-3c49-4181-a8bf-68343b944ac8"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D1+] on F.Cu, length 2.6000 mm",
+                    "pos": {
+                        "x": 79.400001,
+                        "y": 87.4
+                    },
+                    "uuid": "b3b6f0df-4ef8-42d0-b6a4-2abec4f3177d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D1+] on F.Cu, length 1.7206 mm",
+                    "pos": {
+                        "x": 101.4995,
+                        "y": 92.933814
+                    },
+                    "uuid": "e5baa056-1d60-411d-b899-916a77fef44d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D1+] on F.Cu, length 0.8068 mm",
+                    "pos": {
+                        "x": 96.906801,
+                        "y": 90.225001
+                    },
+                    "uuid": "f9630842-d354-4d24-b22c-c108b2fc54f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D0-] on F.Cu, length 5.5637 mm",
+                    "pos": {
+                        "x": 92.9068,
+                        "y": 93.225
+                    },
+                    "uuid": "3b22f03b-da44-464c-a6b7-f87c47e0a15e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Switch/USB_A_D0+] on F.Cu, length 5.7501 mm",
+                    "pos": {
+                        "x": 93.0932,
+                        "y": 92.775
+                    },
+                    "uuid": "6ddbc3a0-fd6c-401f-8888-e693c05cfb5e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Blind via [/+5V] on F.Cu - In2.Cu",
+                    "pos": {
+                        "x": 127.397,
+                        "y": 97.0
+                    },
+                    "uuid": "5f33395d-9d7e-453e-919e-44efcbe71060"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Blind via [/+5V] on In2.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.986,
+                        "y": 106.045
+                    },
+                    "uuid": "600b1ad1-a74d-4a30-a004-45c01c7ac08f"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/S0] on In1.Cu, length 21.0863 mm",
+                    "pos": {
+                        "x": 54.864,
+                        "y": 97.155
+                    },
+                    "uuid": "d75c549d-409f-4fda-a9b8-569f5b9c30fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/S1] on In1.Cu, length 20.1930 mm",
+                    "pos": {
+                        "x": 51.562,
+                        "y": 98.933
+                    },
+                    "uuid": "42ff21ed-bd81-471a-b98c-744d643f6d09"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.873416,
+                        "y": 71.121567
+                    },
+                    "uuid": "4cd8a4b5-8bf7-4b21-9b91-84e2ccb03f81"
+                },
+                {
+                    "description": "Segment of USB1 on F.Silkscreen",
+                    "pos": {
+                        "x": 69.781087,
+                        "y": 72.095
+                    },
+                    "uuid": "2ab9a85d-a450-4a9e-b23a-979ddf02edfc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.873416,
+                        "y": 71.121567
+                    },
+                    "uuid": "4cd8a4b5-8bf7-4b21-9b91-84e2ccb03f81"
+                },
+                {
+                    "description": "Segment of USB1 on F.Silkscreen",
+                    "pos": {
+                        "x": 55.981087,
+                        "y": 70.345
+                    },
+                    "uuid": "8c90e997-fc2d-442c-bf3d-c6db8d1737c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.873416,
+                        "y": 71.121567
+                    },
+                    "uuid": "4cd8a4b5-8bf7-4b21-9b91-84e2ccb03f81"
+                },
+                {
+                    "description": "Segment of USB4 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.681087,
+                        "y": 72.095
+                    },
+                    "uuid": "3c92e019-bc83-4ae2-bc44-8112e63051d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.873416,
+                        "y": 71.121567
+                    },
+                    "uuid": "4cd8a4b5-8bf7-4b21-9b91-84e2ccb03f81"
+                },
+                {
+                    "description": "Segment of USB4 on F.Silkscreen",
+                    "pos": {
+                        "x": 125.881087,
+                        "y": 70.345
+                    },
+                    "uuid": "783d294c-8934-4dec-85d6-eebc2d11a00f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.873416,
+                        "y": 71.121567
+                    },
+                    "uuid": "4cd8a4b5-8bf7-4b21-9b91-84e2ccb03f81"
+                },
+                {
+                    "description": "Segment of USB3 on F.Silkscreen",
+                    "pos": {
+                        "x": 117.456087,
+                        "y": 72.095
+                    },
+                    "uuid": "b94eebeb-3127-4f5f-a18d-f30e0cd29862"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.873416,
+                        "y": 71.121567
+                    },
+                    "uuid": "4cd8a4b5-8bf7-4b21-9b91-84e2ccb03f81"
+                },
+                {
+                    "description": "Segment of USB3 on F.Silkscreen",
+                    "pos": {
+                        "x": 103.656087,
+                        "y": 70.345
+                    },
+                    "uuid": "9cd566c6-fcf7-4f54-a448-7ee20bf7d9de"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.873416,
+                        "y": 71.121567
+                    },
+                    "uuid": "4cd8a4b5-8bf7-4b21-9b91-84e2ccb03f81"
+                },
+                {
+                    "description": "Segment of USB2 on F.Silkscreen",
+                    "pos": {
+                        "x": 95.231087,
+                        "y": 72.095
+                    },
+                    "uuid": "5eed7aa9-8d96-4d37-8e1e-93aeed52c565"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.873416,
+                        "y": 71.121567
+                    },
+                    "uuid": "4cd8a4b5-8bf7-4b21-9b91-84e2ccb03f81"
+                },
+                {
+                    "description": "Segment of USB2 on F.Silkscreen",
+                    "pos": {
+                        "x": 81.431087,
+                        "y": 70.345
+                    },
+                    "uuid": "6ed97900-b365-49d5-8743-0d91b8a29f0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom_Footprints'",
+            "items": [
+                {
+                    "description": "Footprint USB1",
+                    "pos": {
+                        "x": 66.381087,
+                        "y": 82.095
+                    },
+                    "uuid": "090bac92-d2dd-482f-9bc3-2b7a7cc7bf4a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 127.3325,
+                        "y": 119.38
+                    },
+                    "uuid": "0a4e410f-ef54-4f84-9a1a-2b2f26df84d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom_Footprints'",
+            "items": [
+                {
+                    "description": "Footprint USB4",
+                    "pos": {
+                        "x": 136.281087,
+                        "y": 82.095
+                    },
+                    "uuid": "3f4cecb2-1549-4b5a-b1df-972b3696eff3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 130.0875,
+                        "y": 97.0
+                    },
+                    "uuid": "46aef6a0-f57e-4f6d-ba0d-49048c374404"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom_Footprints'",
+            "items": [
+                {
+                    "description": "Footprint USB3",
+                    "pos": {
+                        "x": 114.056087,
+                        "y": 82.095
+                    },
+                    "uuid": "52d6e48b-d065-49f0-a003-44a55cd70976"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom_Footprints'",
+            "items": [
+                {
+                    "description": "Footprint S1",
+                    "pos": {
+                        "x": 79.133,
+                        "y": 115.695
+                    },
+                    "uuid": "5a3af331-a836-43b1-9620-534b53c4e130"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'SolderWire-0.5sqmm_1x05_P4.8mm_D0.9mm_OD2.3mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 137.4925,
+                        "y": 104.14
+                    },
+                    "uuid": "69592b11-b525-48de-9e50-c38a2c42d433"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 127.3325,
+                        "y": 124.46
+                    },
+                    "uuid": "9980eaaf-7e1c-43ae-ade4-6ac2a0adc867"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom_Footprints'",
+            "items": [
+                {
+                    "description": "Footprint S2",
+                    "pos": {
+                        "x": 101.993,
+                        "y": 102.995
+                    },
+                    "uuid": "9ddfa42b-1674-4157-b7e9-2fca6acba02a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'LED_0805_2012Metric' does not match copy in library 'LED_SMD'",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 136.105,
+                        "y": 97.0
+                    },
+                    "uuid": "c54cbbd7-d4e9-4cac-8a1e-2382532a8bb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom_Footprints'",
+            "items": [
+                {
+                    "description": "Footprint USB2",
+                    "pos": {
+                        "x": 91.831087,
+                        "y": 82.095
+                    },
+                    "uuid": "e3f775aa-dc9d-42a5-afd1-d76e0b7e3eca"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 127.3325,
+                        "y": 114.3
+                    },
+                    "uuid": "f23d08c9-0c78-4173-bc78-006057763e36"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

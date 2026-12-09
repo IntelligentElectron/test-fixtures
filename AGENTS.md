@@ -30,7 +30,9 @@ tooling. Consumed by **universal-netlist** and **pcb-lens** (as a git submodule 
 - Prune 3D models and production outputs a test does not read from KiCad fixtures.
 - A KiCad board fixture keeps KiCad's own plots of its board in `plots/` (Gerber, drill and position
   files from `kicad-cli`, with the commands and the KiCad version in `plots/README.md`): they are the
-  reference a board reader is compared with. Films the upstream project published are kept in
+  reference a board reader is compared with. Beside them are KiCad's design rule check report of the
+  board and the net class KiCad resolves each net to, the reference for a reader's rules, with the run
+  date removed from the report. Films the upstream project published are kept in
   `upstream-gerbers/` only where they draw the same board as the fixture's file.
 - universal-netlist/pcb-lens pull this via submodule; after changing fixtures, those repos'
   submodule pointers must be bumped (`git submodule update --remote`) to pick up the change.

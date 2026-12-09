@@ -1,0 +1,3994 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "yddraig.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1914 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [+5V] of J602",
+                    "pos": {
+                        "x": 154.559,
+                        "y": 189.611
+                    },
+                    "uuid": "d2963af2-40ca-4dbc-9265-52c3ea0d41ed"
+                },
+                {
+                    "description": "Track [/Peripherals/D7] on B.Cu, length 11.6840 mm",
+                    "pos": {
+                        "x": 155.702,
+                        "y": 191.643
+                    },
+                    "uuid": "d7821259-5cd1-4d4f-bfc1-ce1936c45e82"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Track [/Peripherals/~{DTACK_68K}] on B.Cu, length 21.4418 mm",
+                    "pos": {
+                        "x": 257.566601,
+                        "y": 83.703601
+                    },
+                    "uuid": "32d2e997-2c15-4e81-86b0-226a83378c54"
+                },
+                {
+                    "description": "PTH pad 39 [/Expansion Bus/~{EXT_PD3}] of U501",
+                    "pos": {
+                        "x": 256.54,
+                        "y": 92.456
+                    },
+                    "uuid": "5a303b29-c158-42de-9fdc-3065c086c6f2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1914 mm)",
+            "items": [
+                {
+                    "description": "Track [/Expansion Bus/Expansion Buffers/~{CS_EXTREG1}] on B.Cu, length 8.0010 mm",
+                    "pos": {
+                        "x": 261.493,
+                        "y": 106.299
+                    },
+                    "uuid": "8e7569e6-06a7-479b-b2fa-dda44924f561"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(J403-Pin_3)] of J403",
+                    "pos": {
+                        "x": 262.636,
+                        "y": 111.252
+                    },
+                    "uuid": "ee7ffbe8-e0b3-463f-a08e-bcff2b58262e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J201",
+                    "pos": {
+                        "x": 71.374,
+                        "y": 187.870007
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605df705"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J201",
+                    "pos": {
+                        "x": 71.374,
+                        "y": 187.870007
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605df705"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint BT601",
+                    "pos": {
+                        "x": 369.781,
+                        "y": 138.303
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3655d"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 0.7620 mm",
+                    "pos": {
+                        "x": 71.374,
+                        "y": 145.288
+                    },
+                    "uuid": "0fd8a877-7794-40db-a4f3-437eccf23fd2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/Expansion Bus/~{EXT_PD1}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 190.5,
+                        "y": 90.297
+                    },
+                    "uuid": "3cec1242-fefd-45f9-be37-dfaa3b57a7d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Expansion Bus/~{BRESET}] on F.Cu, length 0.1270 mm",
+                    "pos": {
+                        "x": 209.423,
+                        "y": 128.651
+                    },
+                    "uuid": "fa48682e-ac14-45c4-b852-8356d5bfcd0a"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Expansion Bus/~{EXT_BERR1}] on F.Cu, length 1.3970 mm",
+                    "pos": {
+                        "x": 70.739,
+                        "y": 133.096
+                    },
+                    "uuid": "48c756f9-b436-4485-b9b7-375bf5cd288b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Expansion Bus/BRD~{WR}] on F.Cu, length 0.5080 mm",
+                    "pos": {
+                        "x": 190.119,
+                        "y": 124.079
+                    },
+                    "uuid": "1b7877ba-23ae-43c8-8c4e-b5dee3843c04"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Expansion Bus/BRD~{WR}] on F.Cu, length 0.2540 mm",
+                    "pos": {
+                        "x": 209.042,
+                        "y": 124.079
+                    },
+                    "uuid": "a56e12a7-7d64-4bb4-8b8f-d09ae7164eca"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/Expansion Bus/~{DTACK_EXT3}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 132.08,
+                        "y": 87.122
+                    },
+                    "uuid": "fb6024fd-feed-4ca0-8f24-194a24f2fd0d"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Expansion Bus/~{DTACK_EXT3}] on B.Cu, length 0.3810 mm",
+                    "pos": {
+                        "x": 71.247,
+                        "y": 89.408
+                    },
+                    "uuid": "79948c6a-b69f-4c52-bb4a-60cac85b6809"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Decode and Logic/~{EXTINT3}] on F.Cu, length 0.2540 mm",
+                    "pos": {
+                        "x": 311.531,
+                        "y": 131.699
+                    },
+                    "uuid": "975354fe-8c32-44ac-8139-97f01f3c2fb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Expansion Bus/~{EXTVPA}] on F.Cu, length 0.1270 mm",
+                    "pos": {
+                        "x": 324.993,
+                        "y": 153.67
+                    },
+                    "uuid": "78f8f72d-0681-4234-8577-7640393d8f43"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Expansion Bus/~{EXTVPA}] on F.Cu, length 0.5388 mm",
+                    "pos": {
+                        "x": 236.855,
+                        "y": 103.124
+                    },
+                    "uuid": "9c9d9195-e36f-4e93-9b54-b095a4912ff1"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/Expansion Bus/~{EXTVPA}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 242.316,
+                        "y": 103.124
+                    },
+                    "uuid": "6d5d840a-c887-4e7a-9904-f7c34b1e04c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Peripherals/D0] on B.Cu, length 0.3810 mm",
+                    "pos": {
+                        "x": 187.198,
+                        "y": 222.631
+                    },
+                    "uuid": "06f29d0c-b9af-4cbf-8546-26a0c8840a45"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Peripherals/D3] on B.Cu, length 0.2540 mm",
+                    "pos": {
+                        "x": 319.278,
+                        "y": 245.618
+                    },
+                    "uuid": "29067410-98d1-4bfb-8713-b25770843fad"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [Net-(J603-~{DIOW})] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 125.476,
+                        "y": 203.708
+                    },
+                    "uuid": "e0787df4-3c35-4814-8136-5034672c639c"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [Net-(J603-A2)] on B.Cu, length 0.5080 mm",
+                    "pos": {
+                        "x": 177.419,
+                        "y": 193.675
+                    },
+                    "uuid": "6928b21e-2cf1-44b8-b5c8-be68c3e55645"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Peripherals/D15] on F.Cu, length 0.1270 mm",
+                    "pos": {
+                        "x": 341.249,
+                        "y": 195.707
+                    },
+                    "uuid": "d4e8a996-fd74-46d6-9ec3-ff7f7784bd58"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Decode and Logic/~{INT_IDE}] on F.Cu, length 0.7620 mm",
+                    "pos": {
+                        "x": 230.632,
+                        "y": 209.169
+                    },
+                    "uuid": "85243a41-5cba-41ad-b776-4e6018c3bbfa"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Decode and Logic/~{INT_IDE}] on F.Cu, length 0.2540 mm",
+                    "pos": {
+                        "x": 320.675,
+                        "y": 143.002
+                    },
+                    "uuid": "a7fd956d-91ba-4c52-87f7-c942015852be"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/Decode and Logic/~{INT_IDE}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 251.46,
+                        "y": 206.629
+                    },
+                    "uuid": "116aee16-be98-47bc-b2b8-0c6fa862bfd7"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/CPU, RAM and ROM/~{VPA}] on B.Cu, length 0.1270 mm",
+                    "pos": {
+                        "x": 320.548,
+                        "y": 159.258
+                    },
+                    "uuid": "e4e31b89-2a75-4783-8d52-0e52f19b0728"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Decode and Logic/~{IDE_RD}] on F.Cu, length 0.6350 mm",
+                    "pos": {
+                        "x": 247.523,
+                        "y": 143.256
+                    },
+                    "uuid": "97735b38-bd69-464e-bce5-ead9becc82d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/CPU, RAM and ROM/A1] on F.Cu, length 0.3810 mm",
+                    "pos": {
+                        "x": 254.762,
+                        "y": 205.74
+                    },
+                    "uuid": "7805908d-6fdb-40f0-bd93-d1ff5301ba33"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/DRAM Interface/~{CAS0}] on B.Cu, length 0.1796 mm",
+                    "pos": {
+                        "x": 257.175,
+                        "y": 170.688
+                    },
+                    "uuid": "08137aa7-e242-4165-b5b6-9501e9910277"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [Net-(RN401-R4)] on B.Cu, length 0.2540 mm",
+                    "pos": {
+                        "x": 328.93,
+                        "y": 119.507
+                    },
+                    "uuid": "1da50044-f4e0-45f5-bf3a-20fa39252bbf"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/CPU, RAM and ROM/A4] on B.Cu, length 0.1102 mm",
+                    "pos": {
+                        "x": 295.266601,
+                        "y": 104.893601
+                    },
+                    "uuid": "2cb4e1d3-86ee-4a19-95e5-84d879d2f330"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/CPU, RAM and ROM/A17] on B.Cu, length 0.1270 mm",
+                    "pos": {
+                        "x": 138.049,
+                        "y": 167.894
+                    },
+                    "uuid": "7e47cd69-2e15-47ff-93ae-2c07c10a737b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/CPU, RAM and ROM/A10] on F.Cu, length 0.5080 mm",
+                    "pos": {
+                        "x": 122.555,
+                        "y": 181.737
+                    },
+                    "uuid": "959049d5-8131-4d90-90cb-f74b567fc392"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Decode and Logic/~{CPLD_VPA}] on F.Cu, length 0.6350 mm",
+                    "pos": {
+                        "x": 327.406,
+                        "y": 129.667
+                    },
+                    "uuid": "8770c33d-8988-4980-a1d7-71b8259e6385"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/Decode and Logic/~{CPLD_VPA}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 296.545,
+                        "y": 128.27
+                    },
+                    "uuid": "a804fac0-4ed4-4284-83e7-8cabdcff8461"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/Decode and Logic/~{CPLD_VPA}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 296.545,
+                        "y": 128.27
+                    },
+                    "uuid": "ee937060-82eb-440e-b1b2-8f728a567fde"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/Decode and Logic/~{CPLD_VPA}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 296.545,
+                        "y": 128.27
+                    },
+                    "uuid": "a804fac0-4ed4-4284-83e7-8cabdcff8461"
+                },
+                {
+                    "description": "Via [/Decode and Logic/~{CPLD_VPA}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 296.545,
+                        "y": 128.27
+                    },
+                    "uuid": "ee937060-82eb-440e-b1b2-8f728a567fde"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C205",
+                    "pos": {
+                        "x": 104.18,
+                        "y": 236.728
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d1d2b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C206",
+                    "pos": {
+                        "x": 126.746,
+                        "y": 194.056
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d1d40"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C207",
+                    "pos": {
+                        "x": 97.536,
+                        "y": 234.442
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d1dc4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C304",
+                    "pos": {
+                        "x": 284.139,
+                        "y": 113.919
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d1fe9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C305",
+                    "pos": {
+                        "x": 319.064,
+                        "y": 145.288
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d1ffe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C306",
+                    "pos": {
+                        "x": 261.66,
+                        "y": 201.676
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2013"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C310",
+                    "pos": {
+                        "x": 287.06,
+                        "y": 190.754
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2067"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C311",
+                    "pos": {
+                        "x": 374.436,
+                        "y": 168.148
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d207c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C402",
+                    "pos": {
+                        "x": 189.738,
+                        "y": 162.687
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d20a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C403",
+                    "pos": {
+                        "x": 335.828,
+                        "y": 115.316
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d20bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C405",
+                    "pos": {
+                        "x": 381.889,
+                        "y": 246.38
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d20e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C406",
+                    "pos": {
+                        "x": 282.448,
+                        "y": 246.888
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d20fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C407",
+                    "pos": {
+                        "x": 283.377,
+                        "y": 220.472
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d210f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C501",
+                    "pos": {
+                        "x": 248.92,
+                        "y": 97.195
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2124"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C502",
+                    "pos": {
+                        "x": 233.553,
+                        "y": 99.822
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2139"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C503",
+                    "pos": {
+                        "x": 206.248,
+                        "y": 67.016
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d214e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C504",
+                    "pos": {
+                        "x": 391.5664,
+                        "y": 90.6672
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2163"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C505",
+                    "pos": {
+                        "x": 385.104,
+                        "y": 73.025
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2178"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C506",
+                    "pos": {
+                        "x": 206.248,
+                        "y": 79.716
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d218d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C507",
+                    "pos": {
+                        "x": 308.777,
+                        "y": 61.849
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d21a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C508",
+                    "pos": {
+                        "x": 276.479,
+                        "y": 96.774
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d21b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C601",
+                    "pos": {
+                        "x": 110.276,
+                        "y": 201.676
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d22f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C602",
+                    "pos": {
+                        "x": 348.274,
+                        "y": 105.41
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d230d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C604",
+                    "pos": {
+                        "x": 371.5404,
+                        "y": 101.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2337"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C701",
+                    "pos": {
+                        "x": 273.812,
+                        "y": 246.888
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d23bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C703",
+                    "pos": {
+                        "x": 248.452,
+                        "y": 212.852
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2454"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C707",
+                    "pos": {
+                        "x": 273.812,
+                        "y": 232.156
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d25f5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C708",
+                    "pos": {
+                        "x": 163.068,
+                        "y": 225.044
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d260a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C710",
+                    "pos": {
+                        "x": 163.068,
+                        "y": 219.964
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d26a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C711",
+                    "pos": {
+                        "x": 166.156,
+                        "y": 225.044
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d26b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C901",
+                    "pos": {
+                        "x": 276.479,
+                        "y": 113.919
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d26f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C907",
+                    "pos": {
+                        "x": 262.422,
+                        "y": 92.456
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2775"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D201",
+                    "pos": {
+                        "x": 79.121,
+                        "y": 189.865
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2787"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D202",
+                    "pos": {
+                        "x": 113.03,
+                        "y": 226.441
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d27a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D203",
+                    "pos": {
+                        "x": 86.106,
+                        "y": 189.865
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d27b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D204",
+                    "pos": {
+                        "x": 93.091,
+                        "y": 189.865
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d27ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D206",
+                    "pos": {
+                        "x": 100.076,
+                        "y": 189.865
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d27fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D207",
+                    "pos": {
+                        "x": 107.061,
+                        "y": 189.865
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d280d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D208",
+                    "pos": {
+                        "x": 114.046,
+                        "y": 189.865
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d281f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D401",
+                    "pos": {
+                        "x": 388.747,
+                        "y": 157.48
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2831"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D402",
+                    "pos": {
+                        "x": 388.747,
+                        "y": 165.608
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2843"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D403",
+                    "pos": {
+                        "x": 388.747,
+                        "y": 173.736
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2855"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D502",
+                    "pos": {
+                        "x": 273.685,
+                        "y": 69.85
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2879"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D602",
+                    "pos": {
+                        "x": 384.937,
+                        "y": 102.997
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d28aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J403",
+                    "pos": {
+                        "x": 267.716,
+                        "y": 111.252
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2b02"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Ddraig'",
+            "items": [
+                {
+                    "description": "Footprint J501",
+                    "pos": {
+                        "x": 288.769,
+                        "y": 42.848
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2b17"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Ddraig'",
+            "items": [
+                {
+                    "description": "Footprint J502",
+                    "pos": {
+                        "x": 309.656,
+                        "y": 42.848
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2b2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'DSUB-25_Female_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm' not found in library 'Connector_Dsub'",
+            "items": [
+                {
+                    "description": "Footprint J505",
+                    "pos": {
+                        "x": 338.369,
+                        "y": 55.245
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2bd8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Ddraig'",
+            "items": [
+                {
+                    "description": "Footprint J701",
+                    "pos": {
+                        "x": 220.218,
+                        "y": 246.888
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2c7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Ddraig'",
+            "items": [
+                {
+                    "description": "Footprint J702",
+                    "pos": {
+                        "x": 220.218,
+                        "y": 232.156
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2cad"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R202",
+                    "pos": {
+                        "x": 105.156,
+                        "y": 240.792
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2d6b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R203",
+                    "pos": {
+                        "x": 82.296,
+                        "y": 197.104
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2d82"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R204",
+                    "pos": {
+                        "x": 82.296,
+                        "y": 201.676
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2d99"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R205",
+                    "pos": {
+                        "x": 82.296,
+                        "y": 206.248
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2db0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R206",
+                    "pos": {
+                        "x": 96.012,
+                        "y": 197.104
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2dc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R207",
+                    "pos": {
+                        "x": 96.139,
+                        "y": 201.676
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2dde"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R208",
+                    "pos": {
+                        "x": 106.299,
+                        "y": 206.248
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2df5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R209",
+                    "pos": {
+                        "x": 109.728,
+                        "y": 197.104
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2e0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R210",
+                    "pos": {
+                        "x": 100.584,
+                        "y": 250.952
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2e23"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R301",
+                    "pos": {
+                        "x": 351.028,
+                        "y": 140.716
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2e3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R302",
+                    "pos": {
+                        "x": 335.28,
+                        "y": 140.716
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2e51"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R307",
+                    "pos": {
+                        "x": 376.428,
+                        "y": 161.544
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2ec4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R401",
+                    "pos": {
+                        "x": 334.645,
+                        "y": 105.41
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2f09"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R403",
+                    "pos": {
+                        "x": 382.524,
+                        "y": 204.724
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2f37"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R404",
+                    "pos": {
+                        "x": 382.524,
+                        "y": 213.868
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2f4e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R405",
+                    "pos": {
+                        "x": 382.524,
+                        "y": 209.296
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2f65"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R406",
+                    "pos": {
+                        "x": 382.524,
+                        "y": 227.584
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2f7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R407",
+                    "pos": {
+                        "x": 382.524,
+                        "y": 223.012
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2f93"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R409",
+                    "pos": {
+                        "x": 310.388,
+                        "y": 112.903
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2fc1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R501",
+                    "pos": {
+                        "x": 263.906,
+                        "y": 97.282
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2fd8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R502",
+                    "pos": {
+                        "x": 328.422,
+                        "y": 67.818
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d2fef"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R503",
+                    "pos": {
+                        "x": 328.422,
+                        "y": 72.263
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3006"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R504",
+                    "pos": {
+                        "x": 269.494,
+                        "y": 65.024
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d301d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R505",
+                    "pos": {
+                        "x": 269.494,
+                        "y": 73.406
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3034"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R506",
+                    "pos": {
+                        "x": 269.494,
+                        "y": 60.706
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d304b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R507",
+                    "pos": {
+                        "x": 269.494,
+                        "y": 69.596
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3062"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R508",
+                    "pos": {
+                        "x": 328.422,
+                        "y": 63.373
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3079"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R601",
+                    "pos": {
+                        "x": 383.667,
+                        "y": 112.522
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3090"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R602",
+                    "pos": {
+                        "x": 383.667,
+                        "y": 108.077
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d30a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R603",
+                    "pos": {
+                        "x": 383.667,
+                        "y": 116.967
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d30be"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R702",
+                    "pos": {
+                        "x": 263.525,
+                        "y": 225.171
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3131"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Array_SIP9' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN401",
+                    "pos": {
+                        "x": 347.98,
+                        "y": 121.412
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d314d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-14_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U201",
+                    "pos": {
+                        "x": 80.01,
+                        "y": 211.328
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3333"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-14_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U301",
+                    "pos": {
+                        "x": 130.048,
+                        "y": 235.712
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3387"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-14_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U304",
+                    "pos": {
+                        "x": 267.716,
+                        "y": 201.676
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3429"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-32_W15.24mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U305",
+                    "pos": {
+                        "x": 376.428,
+                        "y": 232.156
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d348f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-32_W15.24mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U307",
+                    "pos": {
+                        "x": 376.428,
+                        "y": 205.105
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3507"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-14_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U401",
+                    "pos": {
+                        "x": 356.108,
+                        "y": 128.016
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d356d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U403",
+                    "pos": {
+                        "x": 335.28,
+                        "y": 128.016
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3599"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-14_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U503",
+                    "pos": {
+                        "x": 305.308,
+                        "y": 64.643
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3761"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U506",
+                    "pos": {
+                        "x": 251.333,
+                        "y": 64.516
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3805"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U701",
+                    "pos": {
+                        "x": 191.008,
+                        "y": 212.852
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d388b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U702",
+                    "pos": {
+                        "x": 216.408,
+                        "y": 212.852
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d38b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U703",
+                    "pos": {
+                        "x": 244.348,
+                        "y": 213.106
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d38e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-20_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U904",
+                    "pos": {
+                        "x": 210.82,
+                        "y": 102.489
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d39cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Crystal_HC18-U_Vertical' does not match copy in library 'Crystal'",
+            "items": [
+                {
+                    "description": "Footprint Y501",
+                    "pos": {
+                        "x": 243.66,
+                        "y": 98.552
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d3ab6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-14_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U801",
+                    "pos": {
+                        "x": 193.04,
+                        "y": 131.572
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605d8973"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-32_W15.24mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U306",
+                    "pos": {
+                        "x": 328.168,
+                        "y": 205.105
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605da3ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-48_W15.24mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U505",
+                    "pos": {
+                        "x": 387.985,
+                        "y": 77.216
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605dcc46"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U504",
+                    "pos": {
+                        "x": 228.6,
+                        "y": 64.516
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605dcd07"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-40_W15.24mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U501",
+                    "pos": {
+                        "x": 259.08,
+                        "y": 77.216
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605dcda0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-64_W22.86mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U303",
+                    "pos": {
+                        "x": 371.348,
+                        "y": 168.148
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605ddbd9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Ddraig'",
+            "items": [
+                {
+                    "description": "Footprint J201",
+                    "pos": {
+                        "x": 71.374,
+                        "y": 187.870007
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605df705"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C510",
+                    "pos": {
+                        "x": 215.86,
+                        "y": 59.69
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605dffb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C511",
+                    "pos": {
+                        "x": 220.94,
+                        "y": 59.69
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605dfff4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C512",
+                    "pos": {
+                        "x": 231.1,
+                        "y": 59.69
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605e0030"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C509",
+                    "pos": {
+                        "x": 226.02,
+                        "y": 59.69
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605e006c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-14_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U202",
+                    "pos": {
+                        "x": 93.726,
+                        "y": 211.328
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605e71c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'IDC-Header_2x20_P2.54mm_Vertical' does not match copy in library 'Connector_IDC'",
+            "items": [
+                {
+                    "description": "Footprint J603",
+                    "pos": {
+                        "x": 134.239,
+                        "y": 198.12
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605e7d29"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J402",
+                    "pos": {
+                        "x": 383.54,
+                        "y": 236.728
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605ff07a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R304",
+                    "pos": {
+                        "x": 325.12,
+                        "y": 145.288
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605ff0ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R305",
+                    "pos": {
+                        "x": 376.428,
+                        "y": 156.972
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605ff0fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R408",
+                    "pos": {
+                        "x": 382.524,
+                        "y": 218.44
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605ff13e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R303",
+                    "pos": {
+                        "x": 351.028,
+                        "y": 145.288
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605ff180"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D501",
+                    "pos": {
+                        "x": 280.416,
+                        "y": 69.85
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000608041ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C605",
+                    "pos": {
+                        "x": 366.776,
+                        "y": 120.396
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000608050d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C202",
+                    "pos": {
+                        "x": 104.942,
+                        "y": 211.836
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060805c19"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C307",
+                    "pos": {
+                        "x": 366.816,
+                        "y": 127.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060806b83"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-18_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U601",
+                    "pos": {
+                        "x": 374.015,
+                        "y": 105.283
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060806ce6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C404",
+                    "pos": {
+                        "x": 200.7,
+                        "y": 98.679
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060828ae2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C401",
+                    "pos": {
+                        "x": 249.809,
+                        "y": 151.979
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060829277"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J202",
+                    "pos": {
+                        "x": 90.424,
+                        "y": 245.872
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006082a5d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J203",
+                    "pos": {
+                        "x": 95.504,
+                        "y": 245.872
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006082a66b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C309",
+                    "pos": {
+                        "x": 287.187,
+                        "y": 164.846
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000609da6c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R701",
+                    "pos": {
+                        "x": 263.525,
+                        "y": 220.218
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000609dd6dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J601",
+                    "pos": {
+                        "x": 151.638,
+                        "y": 219.202
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2cbd2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C308",
+                    "pos": {
+                        "x": 374.055,
+                        "y": 201.295
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2dc31"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C513",
+                    "pos": {
+                        "x": 253.833,
+                        "y": 59.69
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2e7a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C514",
+                    "pos": {
+                        "x": 238.593,
+                        "y": 59.69
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2e7e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C515",
+                    "pos": {
+                        "x": 243.673,
+                        "y": 59.69
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2e820"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C516",
+                    "pos": {
+                        "x": 248.793,
+                        "y": 59.69
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2e85c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DSUB-9_Male_Horizontal_P2.77x2.84mm_EdgePinOffset4.94mm_Housed_MountingHolesOffset7.48mm' not found in library 'Connector_Dsub'",
+            "items": [
+                {
+                    "description": "Footprint J504",
+                    "pos": {
+                        "x": 253.063,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2e96e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R309",
+                    "pos": {
+                        "x": 116.332,
+                        "y": 216.916
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2ea1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R607",
+                    "pos": {
+                        "x": 159.639,
+                        "y": 205.74
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2f3b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R608",
+                    "pos": {
+                        "x": 173.228,
+                        "y": 205.74
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2f3c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-14_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U402",
+                    "pos": {
+                        "x": 320.548,
+                        "y": 99.06
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2fbe3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-14_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U405",
+                    "pos": {
+                        "x": 334.518,
+                        "y": 149.86
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2fd3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-14_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U406",
+                    "pos": {
+                        "x": 356.108,
+                        "y": 149.86
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a2fd67"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R402",
+                    "pos": {
+                        "x": 382.524,
+                        "y": 200.152
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a30f01"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'BatteryHolder_Keystone_103_1x20mm' does not match copy in library 'Battery'",
+            "items": [
+                {
+                    "description": "Footprint BT601",
+                    "pos": {
+                        "x": 369.781,
+                        "y": 138.303
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3655d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J401",
+                    "pos": {
+                        "x": 330.327,
+                        "y": 115.316
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a36672"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D205",
+                    "pos": {
+                        "x": 113.03,
+                        "y": 222.504
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a387c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Array_SIP9' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN801",
+                    "pos": {
+                        "x": 68.072,
+                        "y": 121.666
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3a787"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-20_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U907",
+                    "pos": {
+                        "x": 193.04,
+                        "y": 102.489
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3a9e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DSUB-9_Male_Horizontal_P2.77x2.84mm_EdgePinOffset4.94mm_Housed_MountingHolesOffset7.48mm' not found in library 'Connector_Dsub'",
+            "items": [
+                {
+                    "description": "Footprint J503",
+                    "pos": {
+                        "x": 217.745,
+                        "y": 53.132
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3af88"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_Array_SIP9' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN802",
+                    "pos": {
+                        "x": 176.276,
+                        "y": 120.269
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3b308"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C801",
+                    "pos": {
+                        "x": 115.7732,
+                        "y": 57.2516
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3b3a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C802",
+                    "pos": {
+                        "x": 85.2316,
+                        "y": 57.404
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3b3df"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Ddraig'",
+            "items": [
+                {
+                    "description": "Footprint EXP804",
+                    "pos": {
+                        "x": 164.338,
+                        "y": 61.976
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3b5a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Ddraig'",
+            "items": [
+                {
+                    "description": "Footprint EXP803",
+                    "pos": {
+                        "x": 134.62,
+                        "y": 61.976
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3b6d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Ddraig'",
+            "items": [
+                {
+                    "description": "Footprint EXP802",
+                    "pos": {
+                        "x": 105.156,
+                        "y": 61.976
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3bc5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_Array_SIP9' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN907",
+                    "pos": {
+                        "x": 68.58,
+                        "y": 71.12
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3c8a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Ddraig'",
+            "items": [
+                {
+                    "description": "Footprint EXP801",
+                    "pos": {
+                        "x": 75.438,
+                        "y": 61.976
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3ca9e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_Array_SIP9' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN906",
+                    "pos": {
+                        "x": 178.308,
+                        "y": 56.896
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3cbdb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-40_W15.24mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U502",
+                    "pos": {
+                        "x": 320.548,
+                        "y": 77.216
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3d0be"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-32_W15.24mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U308",
+                    "pos": {
+                        "x": 328.168,
+                        "y": 232.156
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3d752"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U602",
+                    "pos": {
+                        "x": 130.048,
+                        "y": 211.836
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3da37"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-8_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U302",
+                    "pos": {
+                        "x": 117.348,
+                        "y": 221.996
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3daa8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R605",
+                    "pos": {
+                        "x": 141.986,
+                        "y": 235.712
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3daf4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R606",
+                    "pos": {
+                        "x": 142.24,
+                        "y": 240.284
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3db36"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R604",
+                    "pos": {
+                        "x": 141.986,
+                        "y": 231.521
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3dbb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R308",
+                    "pos": {
+                        "x": 126.492,
+                        "y": 212.344
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3dc6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R201",
+                    "pos": {
+                        "x": 86.868,
+                        "y": 240.284
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3dcb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R306",
+                    "pos": {
+                        "x": 110.236,
+                        "y": 240.792
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3dcf2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C603",
+                    "pos": {
+                        "x": 110.53,
+                        "y": 216.916
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3dd32"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C705",
+                    "pos": {
+                        "x": 156.972,
+                        "y": 232.156
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3dddd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C704",
+                    "pos": {
+                        "x": 164.124,
+                        "y": 232.156
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3df66"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C709",
+                    "pos": {
+                        "x": 164.084,
+                        "y": 246.888
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3e0ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint D601",
+                    "pos": {
+                        "x": 143.764,
+                        "y": 220.472
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3e38f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J301",
+                    "pos": {
+                        "x": 145.796,
+                        "y": 246.38
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3e3c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C203",
+                    "pos": {
+                        "x": 84.582,
+                        "y": 234.442
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3e4b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C303",
+                    "pos": {
+                        "x": 122.428,
+                        "y": 237.744
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3e63b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C208",
+                    "pos": {
+                        "x": 90.932,
+                        "y": 234.442
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3e800"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Array_SIP8' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN702",
+                    "pos": {
+                        "x": 196.088,
+                        "y": 225.552
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3e853"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C302",
+                    "pos": {
+                        "x": 109.728,
+                        "y": 236.728
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3e989"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C706",
+                    "pos": {
+                        "x": 167.767,
+                        "y": 212.852
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3e9d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C301",
+                    "pos": {
+                        "x": 115.316,
+                        "y": 237.744
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3eb12"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-20_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U901",
+                    "pos": {
+                        "x": 75.819,
+                        "y": 175.514
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3f552"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-20_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U903",
+                    "pos": {
+                        "x": 134.239,
+                        "y": 175.514
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3f5df"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-20_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U905",
+                    "pos": {
+                        "x": 163.449,
+                        "y": 175.514
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3f66c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-20_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U902",
+                    "pos": {
+                        "x": 105.029,
+                        "y": 175.514
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3f6f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint RN903",
+                    "pos": {
+                        "x": 139.319,
+                        "y": 162.814
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3f77a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint RN904",
+                    "pos": {
+                        "x": 168.529,
+                        "y": 162.814
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3f7e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint RN901",
+                    "pos": {
+                        "x": 80.899,
+                        "y": 162.814
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3f84c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint RN905",
+                    "pos": {
+                        "x": 197.739,
+                        "y": 162.814
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3f8b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-16_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint RN902",
+                    "pos": {
+                        "x": 110.109,
+                        "y": 162.814
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3f91e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C902",
+                    "pos": {
+                        "x": 75.224,
+                        "y": 163.449
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3f978"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-20_W7.62mm_Socket' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U906",
+                    "pos": {
+                        "x": 192.659,
+                        "y": 175.514
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3f9cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C906",
+                    "pos": {
+                        "x": 189.738,
+                        "y": 155.067
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3fa41"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C903",
+                    "pos": {
+                        "x": 132.247,
+                        "y": 162.814
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3fa7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C904",
+                    "pos": {
+                        "x": 103.672,
+                        "y": 161.417
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3fab9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C905",
+                    "pos": {
+                        "x": 161.33,
+                        "y": 155.321
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a3faf5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J602",
+                    "pos": {
+                        "x": 157.099,
+                        "y": 189.611
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a437e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Array_SIP8' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN601",
+                    "pos": {
+                        "x": 164.719,
+                        "y": 189.484
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a4c209"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Array_SIP8' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN602",
+                    "pos": {
+                        "x": 128.016,
+                        "y": 206.248
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a4c224"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Array_SIP8' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN701",
+                    "pos": {
+                        "x": 218.948,
+                        "y": 225.552
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a4c23f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Array_SIP8' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN703",
+                    "pos": {
+                        "x": 240.538,
+                        "y": 225.552
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a4c275"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Array_SIP8' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN704",
+                    "pos": {
+                        "x": 173.228,
+                        "y": 225.552
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a4c290"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C702",
+                    "pos": {
+                        "x": 156.972,
+                        "y": 246.888
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a4da35"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C408",
+                    "pos": {
+                        "x": 367.284,
+                        "y": 151.384
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a5d102"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C409",
+                    "pos": {
+                        "x": 372.934,
+                        "y": 151.384
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060a5d117"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Ddraig'",
+            "items": [
+                {
+                    "description": "Footprint G***",
+                    "pos": {
+                        "x": 225.298,
+                        "y": 194.056
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060ef2334"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R609",
+                    "pos": {
+                        "x": 146.6,
+                        "y": 205.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061288f89"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Disc_D3.8mm_W2.6mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C204",
+                    "pos": {
+                        "x": 110.53,
+                        "y": 211.836
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000617b6d27"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D5.0mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C201",
+                    "pos": {
+                        "x": 78.232,
+                        "y": 234.442
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000617bc5f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of U404",
+                    "pos": {
+                        "x": 289.266,
+                        "y": 134.239
+                    },
+                    "uuid": "7ffef293-f337-4075-8b6e-6b29f6386324"
+                },
+                {
+                    "description": "Segment of X401 on F.Silkscreen",
+                    "pos": {
+                        "x": 289.841,
+                        "y": 121.999
+                    },
+                    "uuid": "8d89657e-6c8d-4389-8fae-6faf85c00cf2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of X501",
+                    "pos": {
+                        "x": 319.278,
+                        "y": 75.903
+                    },
+                    "uuid": "5f643873-5077-4abc-9590-db119a86a94a"
+                },
+                {
+                    "description": "Segment of U502 on F.Silkscreen",
+                    "pos": {
+                        "x": 321.938,
+                        "y": 75.886
+                    },
+                    "uuid": "78956773-3d59-42a4-a28a-004974a91e53"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R304",
+                    "pos": {
+                        "x": 330.2,
+                        "y": 142.918
+                    },
+                    "uuid": "1caef7f6-c314-4dab-9611-810c936a8f09"
+                },
+                {
+                    "description": "Reference field of R302",
+                    "pos": {
+                        "x": 330.2,
+                        "y": 143.086
+                    },
+                    "uuid": "e0cec368-bd76-4464-88f1-8ce553715b0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R505",
+                    "pos": {
+                        "x": 264.287,
+                        "y": 75.184
+                    },
+                    "uuid": "1f089357-1896-433c-a123-889e0013a8ae"
+                },
+                {
+                    "description": "Segment of R505 on F.Silkscreen",
+                    "pos": {
+                        "x": 261.144,
+                        "y": 74.776
+                    },
+                    "uuid": "e586797b-96b4-4f03-9866-9f8d67c53792"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C902",
+                    "pos": {
+                        "x": 76.474,
+                        "y": 160.899
+                    },
+                    "uuid": "388cf743-2722-4441-88fc-20a4fe9a3f66"
+                },
+                {
+                    "description": "Reference field of RN901",
+                    "pos": {
+                        "x": 78.569,
+                        "y": 159.004
+                    },
+                    "uuid": "f0c11bcd-5b69-4b18-bbac-ea5ed7d1b9c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Value field of J201 (ATX-24)",
+                    "pos": {
+                        "x": 68.624,
+                        "y": 210.970005
+                    },
+                    "uuid": "2c61451f-ee87-44d6-affe-567317ccadd4"
+                },
+                {
+                    "description": "Reference field of J201",
+                    "pos": {
+                        "x": 68.624,
+                        "y": 210.970005
+                    },
+                    "uuid": "d5812768-1d36-4423-9c0e-c22e0aa32a93"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of J702",
+                    "pos": {
+                        "x": 171.593,
+                        "y": 227.076
+                    },
+                    "uuid": "733ef4dc-b125-4d0d-aced-9fcc635339ec"
+                },
+                {
+                    "description": "Segment of RN704 on F.Silkscreen",
+                    "pos": {
+                        "x": 171.788,
+                        "y": 226.952
+                    },
+                    "uuid": "ede295bb-3f94-4cf8-aba0-e54054d61f07"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of J702",
+                    "pos": {
+                        "x": 171.593,
+                        "y": 227.076
+                    },
+                    "uuid": "733ef4dc-b125-4d0d-aced-9fcc635339ec"
+                },
+                {
+                    "description": "Segment of RN704 on F.Silkscreen",
+                    "pos": {
+                        "x": 171.788,
+                        "y": 224.152
+                    },
+                    "uuid": "c46b1173-0946-4d4a-bf26-2ba82f3b439b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C206 on F.Silkscreen",
+                    "pos": {
+                        "x": 127.516,
+                        "y": 195.476
+                    },
+                    "uuid": "3180e3f0-8a07-458d-87a0-2994968f60df"
+                },
+                {
+                    "description": "Reference field of J603",
+                    "pos": {
+                        "x": 128.139,
+                        "y": 196.85
+                    },
+                    "uuid": "556f8c71-1d9d-4f13-8382-ee5348998128"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C206 on F.Silkscreen",
+                    "pos": {
+                        "x": 127.516,
+                        "y": 195.476
+                    },
+                    "uuid": "2745af75-8e29-4b4d-bcd9-f9616a5dc860"
+                },
+                {
+                    "description": "Reference field of J603",
+                    "pos": {
+                        "x": 128.139,
+                        "y": 196.85
+                    },
+                    "uuid": "556f8c71-1d9d-4f13-8382-ee5348998128"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R605",
+                    "pos": {
+                        "x": 147.066,
+                        "y": 233.342
+                    },
+                    "uuid": "eaa45e24-ca48-404a-92a9-31cfd5b343bc"
+                },
+                {
+                    "description": "Segment of R604 on F.Silkscreen",
+                    "pos": {
+                        "x": 143.796,
+                        "y": 232.891
+                    },
+                    "uuid": "fbb2d6f6-7eb6-41e7-830d-3968c74b1bdc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of X501",
+                    "pos": {
+                        "x": 319.278,
+                        "y": 75.903
+                    },
+                    "uuid": "5f643873-5077-4abc-9590-db119a86a94a"
+                },
+                {
+                    "description": "PTH pad 1 [Net-(U502-KBCI)] of U502",
+                    "pos": {
+                        "x": 320.548,
+                        "y": 77.216
+                    },
+                    "uuid": "bebb9477-1aa4-430a-8fc1-59fb0ed03fb2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

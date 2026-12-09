@@ -1,0 +1,5044 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "CM5_MINIMA_3.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0750 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of J101",
+                    "pos": {
+                        "x": 89.73,
+                        "y": 50.7
+                    },
+                    "uuid": "a3531b3d-1120-403e-8831-8b27b1653ecc"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0750 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of J101",
+                    "pos": {
+                        "x": 82.57,
+                        "y": 50.7
+                    },
+                    "uuid": "e499f109-d5b1-4b40-8af6-ca1b9fa749e1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0750 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of USB701",
+                    "pos": {
+                        "x": 89.73,
+                        "y": 62.25
+                    },
+                    "uuid": "da707ad9-e803-410d-818b-b3b4b777a004"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0750 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of USB701",
+                    "pos": {
+                        "x": 82.57,
+                        "y": 62.25
+                    },
+                    "uuid": "ded579ba-9fe4-4977-a8f4-20dbe5aef015"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0750 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of SW101",
+                    "pos": {
+                        "x": 130.74,
+                        "y": 71.38
+                    },
+                    "uuid": "37154f15-5603-438c-87e6-02d6521da221"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.0750 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of SW101",
+                    "pos": {
+                        "x": 130.74,
+                        "y": 74.38
+                    },
+                    "uuid": "cf9d8c22-0019-4bfa-a425-aed23294e7d9"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [M2_3V3] on F.Cu and In3.Cu, priority 10",
+                    "pos": {
+                        "x": 117.35,
+                        "y": 51.35
+                    },
+                    "uuid": "6982730d-f914-45c3-b1d8-d359d85cdfb5"
+                },
+                {
+                    "description": "Zone [M2_3V3] on In3.Cu, priority 10",
+                    "pos": {
+                        "x": 117.35,
+                        "y": 50.05
+                    },
+                    "uuid": "4810d3be-36a9-41a0-9a74-17b9774b9ebd"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 88.9,
+                        "y": 36.15
+                    },
+                    "uuid": "11659109-eea0-488c-af3a-a134aa53be7b"
+                },
+                {
+                    "description": "Footprint J601",
+                    "pos": {
+                        "x": 99.65,
+                        "y": 49.85
+                    },
+                    "uuid": "86b7aa3e-5fae-4956-9584-486046f4c3e7"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 88.9,
+                        "y": 36.15
+                    },
+                    "uuid": "11659109-eea0-488c-af3a-a134aa53be7b"
+                },
+                {
+                    "description": "Footprint H102",
+                    "pos": {
+                        "x": 78.15,
+                        "y": 23.35
+                    },
+                    "uuid": "e230c5a8-92bf-4d40-a3da-f37e567e2181"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.3720 mm; actual 0.2164 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 78.37,
+                        "y": 44.033579
+                    },
+                    "uuid": "97061889-34eb-4492-a094-75af3bfc63fc"
+                },
+                {
+                    "description": "Pad 15 [Net-(J1-MP1)] of J1 on F.Cu",
+                    "pos": {
+                        "x": 83.996,
+                        "y": 45.3
+                    },
+                    "uuid": "9b661cca-75f2-462e-a561-17af220ffeac"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.3720 mm; actual 0.1914 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 89.283579,
+                        "y": 28.241421
+                    },
+                    "uuid": "7452d5d8-f08d-4d64-aee4-6d1b2950fa98"
+                },
+                {
+                    "description": "Pad 16 [Net-(J1-MP1)] of J1 on F.Cu",
+                    "pos": {
+                        "x": 83.996,
+                        "y": 27.0
+                    },
+                    "uuid": "49b75ad8-fc3a-49c8-924c-33c13f64f61a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/CM5/PWR_BUT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 130.959409,
+                        "y": 65.559501
+                    },
+                    "uuid": "438e11bc-6c89-48ba-9c13-e6b8852c4413"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/USB_C.D_P] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 85.848,
+                        "y": 48.520413
+                    },
+                    "uuid": "237baf31-d867-4bb4-bbc6-6406c5ca0a47"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [+BATT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 81.45,
+                        "y": 72.5
+                    },
+                    "uuid": "e2e5b0e8-52ad-4f61-a2a4-78efb39d4983"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and 3 more, priority 0",
+                    "pos": {
+                        "x": 74.99,
+                        "y": 20.22
+                    },
+                    "uuid": "6639aad9-23df-4a45-9cb9-f9efd7cc4ef0"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 89.483579,
+                        "y": 28.441421
+                    },
+                    "uuid": "34ca15aa-c78e-40f4-831e-3592c20f8bae"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 86.156,
+                        "y": 28.4
+                    },
+                    "uuid": "62e7d28e-e92c-422a-b6e7-3302ac4fa6f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 89.483579,
+                        "y": 28.441421
+                    },
+                    "uuid": "34ca15aa-c78e-40f4-831e-3592c20f8bae"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 97.497,
+                        "y": 43.9
+                    },
+                    "uuid": "eee6648d-5e5f-44ca-bcfe-9a3ed0f173ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 78.360637,
+                        "y": 74.706167
+                    },
+                    "uuid": "cb5b11fd-e331-4f68-bea4-3f757e3d4c65"
+                },
+                {
+                    "description": "Segment of J101 on F.Silkscreen",
+                    "pos": {
+                        "x": 76.1,
+                        "y": 49.1
+                    },
+                    "uuid": "fde80f87-eaa4-4e44-94eb-376746aea591"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 78.360637,
+                        "y": 74.706167
+                    },
+                    "uuid": "cb5b11fd-e331-4f68-bea4-3f757e3d4c65"
+                },
+                {
+                    "description": "Segment of J101 on F.Silkscreen",
+                    "pos": {
+                        "x": 76.1,
+                        "y": 52.3
+                    },
+                    "uuid": "edfbf8a0-b390-496b-9c0f-749ae6896737"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 85.141566,
+                        "y": 23.93
+                    },
+                    "uuid": "d45d9307-6208-49e5-b514-f1fefec85348"
+                },
+                {
+                    "description": "Circle of J701 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.35,
+                        "y": 23.929
+                    },
+                    "uuid": "392b0154-e4bc-4417-86b4-5432d98f09df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 126.424817,
+                        "y": 81.07
+                    },
+                    "uuid": "1dc07690-6e29-4100-b2c1-5bb983a3b7ca"
+                },
+                {
+                    "description": "Segment of J501 on F.Silkscreen",
+                    "pos": {
+                        "x": 90.99,
+                        "y": 81.62
+                    },
+                    "uuid": "2e6b6ea8-9e35-4c56-a0aa-41f1c3494cc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 126.424817,
+                        "y": 81.07
+                    },
+                    "uuid": "1dc07690-6e29-4100-b2c1-5bb983a3b7ca"
+                },
+                {
+                    "description": "Segment of J501 on F.Silkscreen",
+                    "pos": {
+                        "x": 107.19,
+                        "y": 79.17
+                    },
+                    "uuid": "d6b63a15-7cfe-45ef-8b31-26d00b51f6a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 78.360637,
+                        "y": 74.706167
+                    },
+                    "uuid": "cb5b11fd-e331-4f68-bea4-3f757e3d4c65"
+                },
+                {
+                    "description": "Segment of USB701 on F.Silkscreen",
+                    "pos": {
+                        "x": 76.1,
+                        "y": 60.65
+                    },
+                    "uuid": "6440f80b-127f-4851-97d9-39e4342d1fd5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 78.360637,
+                        "y": 74.706167
+                    },
+                    "uuid": "cb5b11fd-e331-4f68-bea4-3f757e3d4c65"
+                },
+                {
+                    "description": "Segment of USB701 on F.Silkscreen",
+                    "pos": {
+                        "x": 76.1,
+                        "y": 63.85
+                    },
+                    "uuid": "d2314e5e-f670-400d-8f8c-df32c19db4b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 132.901934,
+                        "y": 30.038716
+                    },
+                    "uuid": "5a0417c7-12c3-4f9d-9f41-50fb78807fd9"
+                },
+                {
+                    "description": "Segment of SW501 on F.Silkscreen",
+                    "pos": {
+                        "x": 133.27,
+                        "y": 65.27
+                    },
+                    "uuid": "db4ae400-0dba-4039-b33a-3b894dc7d60f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 132.901934,
+                        "y": 30.038716
+                    },
+                    "uuid": "5a0417c7-12c3-4f9d-9f41-50fb78807fd9"
+                },
+                {
+                    "description": "Segment of SW501 on F.Silkscreen",
+                    "pos": {
+                        "x": 133.27,
+                        "y": 67.27
+                    },
+                    "uuid": "8b821ae3-9466-4fc7-b28b-0b88b94479c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 126.424817,
+                        "y": 81.07
+                    },
+                    "uuid": "1dc07690-6e29-4100-b2c1-5bb983a3b7ca"
+                },
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 81.1
+                    },
+                    "uuid": "ebb8637f-b0b8-4a7d-9b75-8a58d9fe8847"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 126.424817,
+                        "y": 81.07
+                    },
+                    "uuid": "1dc07690-6e29-4100-b2c1-5bb983a3b7ca"
+                },
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 77.6
+                    },
+                    "uuid": "9609ed45-62e9-4f0b-b223-5c451d881185"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 132.901934,
+                        "y": 30.038716
+                    },
+                    "uuid": "5a0417c7-12c3-4f9d-9f41-50fb78807fd9"
+                },
+                {
+                    "description": "Segment of SW101 on B.Silkscreen",
+                    "pos": {
+                        "x": 132.06,
+                        "y": 74.13
+                    },
+                    "uuid": "cb564750-5173-4872-a343-94f19366dc30"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 132.901934,
+                        "y": 30.038716
+                    },
+                    "uuid": "5a0417c7-12c3-4f9d-9f41-50fb78807fd9"
+                },
+                {
+                    "description": "Segment of SW101 on B.Silkscreen",
+                    "pos": {
+                        "x": 133.36,
+                        "y": 72.93
+                    },
+                    "uuid": "63bac2e4-826e-439e-b894-236c3e01065e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 126.424817,
+                        "y": 81.07
+                    },
+                    "uuid": "1dc07690-6e29-4100-b2c1-5bb983a3b7ca"
+                },
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 81.1
+                    },
+                    "uuid": "d5cac4ec-7553-456d-87b5-2c2091b77ddb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 126.424817,
+                        "y": 81.07
+                    },
+                    "uuid": "1dc07690-6e29-4100-b2c1-5bb983a3b7ca"
+                },
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 77.6
+                    },
+                    "uuid": "23b44f45-07c2-43e8-97cc-863774f59ab5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Padstack is questionable (PTH pad hole leaves no copper)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of J101",
+                    "pos": {
+                        "x": 89.73,
+                        "y": 50.7
+                    },
+                    "uuid": "a3531b3d-1120-403e-8831-8b27b1653ecc"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (PTH pad hole leaves no copper)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of J101",
+                    "pos": {
+                        "x": 82.57,
+                        "y": 50.7
+                    },
+                    "uuid": "e499f109-d5b1-4b40-8af6-ca1b9fa749e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (PTH pad hole leaves no copper)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of USB701",
+                    "pos": {
+                        "x": 89.73,
+                        "y": 62.25
+                    },
+                    "uuid": "da707ad9-e803-410d-818b-b3b4b777a004"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (PTH pad hole leaves no copper)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of USB701",
+                    "pos": {
+                        "x": 82.57,
+                        "y": 62.25
+                    },
+                    "uuid": "ded579ba-9fe4-4977-a8f4-20dbe5aef015"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (PTH pad hole leaves no copper)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of SW101",
+                    "pos": {
+                        "x": 130.74,
+                        "y": 71.38
+                    },
+                    "uuid": "37154f15-5603-438c-87e6-02d6521da221"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (PTH pad hole leaves no copper)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of SW101",
+                    "pos": {
+                        "x": 130.74,
+                        "y": 74.38
+                    },
+                    "uuid": "cf9d8c22-0019-4bfa-a425-aed23294e7d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "NPTH pad of Module301",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 77.6
+                    },
+                    "uuid": "64acb3a9-c169-4664-b336-dea3b55de041"
+                },
+                {
+                    "description": "NPTH pad of Module302",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 77.6
+                    },
+                    "uuid": "79e4ed43-b7a2-4b37-82e9-812fd8bdff79"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "NPTH pad of Module301",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 29.6
+                    },
+                    "uuid": "a383eb73-e2ad-442f-8c34-914bf5a449ca"
+                },
+                {
+                    "description": "NPTH pad of Module302",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 29.6
+                    },
+                    "uuid": "ac1d12a2-a341-469d-823f-b3bd5cb99bcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Footprint 'SOT-23-5' does not match copy in library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint U405",
+                    "pos": {
+                        "x": 92.59,
+                        "y": 67.24
+                    },
+                    "uuid": "000a2094-3032-4626-9f20-f25c4ee64046"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R704",
+                    "pos": {
+                        "x": 118.35,
+                        "y": 72.45
+                    },
+                    "uuid": "030cb1a2-cec8-47fe-a78c-51881652e37d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical' does not match copy in library 'Connector_JST'",
+            "items": [
+                {
+                    "description": "Footprint J502",
+                    "pos": {
+                        "x": 84.75,
+                        "y": 76.05
+                    },
+                    "uuid": "064c00bf-666a-4da8-9044-7a986aca3f96"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C705",
+                    "pos": {
+                        "x": 127.24,
+                        "y": 68.54
+                    },
+                    "uuid": "0c647306-4a5c-4419-a4bc-cf399bd051ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Samacsys'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 88.9,
+                        "y": 36.15
+                    },
+                    "uuid": "11659109-eea0-488c-af3a-a134aa53be7b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R606",
+                    "pos": {
+                        "x": 130.44,
+                        "y": 56.7
+                    },
+                    "uuid": "228d9540-64e8-4b43-a817-da540e3eacd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C708",
+                    "pos": {
+                        "x": 122.46,
+                        "y": 67.8
+                    },
+                    "uuid": "24f137ef-f9a2-4d81-b541-79332281a94f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C502",
+                    "pos": {
+                        "x": 95.1,
+                        "y": 67.9
+                    },
+                    "uuid": "27532cd9-4a6d-43a2-833a-80a336d1cb63"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'EasyEDA'",
+            "items": [
+                {
+                    "description": "Footprint D401",
+                    "pos": {
+                        "x": 99.35,
+                        "y": 67.34
+                    },
+                    "uuid": "27f236a5-3ef2-423c-bf4e-40a018e5c909"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'SOT-23-6' does not match copy in library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint U701",
+                    "pos": {
+                        "x": 86.52,
+                        "y": 67.25
+                    },
+                    "uuid": "38e1357d-53a5-40c5-b3ab-66d490832034"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library '_pico'",
+            "items": [
+                {
+                    "description": "Footprint M701",
+                    "pos": {
+                        "x": 113.6,
+                        "y": 58.975
+                    },
+                    "uuid": "3c2e2b94-af38-45a6-90e9-a338b999b165"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R101",
+                    "pos": {
+                        "x": 89.25,
+                        "y": 69.95
+                    },
+                    "uuid": "3d7abecc-6d80-41a4-bacc-8d2177afc70e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R402",
+                    "pos": {
+                        "x": 101.15,
+                        "y": 30.525
+                    },
+                    "uuid": "49684c8a-e173-48c5-bed2-51adbe01a83a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library '_pico'",
+            "items": [
+                {
+                    "description": "Footprint M702",
+                    "pos": {
+                        "x": 113.6,
+                        "y": 70.85
+                    },
+                    "uuid": "545ccce8-afe6-4e62-ad5b-d4cdd125cfc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R401",
+                    "pos": {
+                        "x": 101.15,
+                        "y": 42.3
+                    },
+                    "uuid": "57c59b6e-c13f-4cb5-9ca3-1018367508b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'EasyEDA'",
+            "items": [
+                {
+                    "description": "Footprint D702",
+                    "pos": {
+                        "x": 98.76,
+                        "y": 24.9
+                    },
+                    "uuid": "5a318327-44eb-4d13-8d6a-3158418948de"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'L_Coilcraft_XAL5030-XXX' does not match copy in library 'Inductor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint L701",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 71.81
+                    },
+                    "uuid": "67816be2-741e-4e30-9fa8-3caaa0aebdb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Crystal_SMD_3225-4Pin_3.2x2.5mm' does not match copy in library 'Crystal'",
+            "items": [
+                {
+                    "description": "Footprint U703",
+                    "pos": {
+                        "x": 122.4,
+                        "y": 36.125
+                    },
+                    "uuid": "68e9a995-100f-4c13-8e22-9f3f1e3a5e0f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C704",
+                    "pos": {
+                        "x": 127.24,
+                        "y": 66.565
+                    },
+                    "uuid": "6f3b53c1-7347-4079-9e63-159eb9a0f4a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R707",
+                    "pos": {
+                        "x": 101.76,
+                        "y": 25.63
+                    },
+                    "uuid": "707e0b19-a7c3-4705-92ef-e0a3ee0725ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C709",
+                    "pos": {
+                        "x": 119.05,
+                        "y": 67.8
+                    },
+                    "uuid": "767a1a92-c891-4634-bbf5-2ff8f3a851d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C701",
+                    "pos": {
+                        "x": 89.55,
+                        "y": 67.25
+                    },
+                    "uuid": "777e02b2-2a09-4476-b3ad-e13097bf58a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R706",
+                    "pos": {
+                        "x": 128.3,
+                        "y": 71.425
+                    },
+                    "uuid": "7c3a3de3-52b4-4f08-86da-c0ffb8ef2b5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical' does not match copy in library 'Connector_JST'",
+            "items": [
+                {
+                    "description": "Footprint J601",
+                    "pos": {
+                        "x": 99.65,
+                        "y": 49.85
+                    },
+                    "uuid": "86b7aa3e-5fae-4956-9584-486046f4c3e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C703",
+                    "pos": {
+                        "x": 86.08,
+                        "y": 70.22
+                    },
+                    "uuid": "89921a1f-7ed3-4574-9012-958adefb866a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOT-353_SC-70-5' does not match copy in library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint U602",
+                    "pos": {
+                        "x": 129.46,
+                        "y": 59.98
+                    },
+                    "uuid": "8d63be87-d0fc-4bd5-9288-7a98f394f27e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'JST_SUR_BM10B-SURS-TF_1x10-1MP_P0.80mm_Vertical' does not match copy in library 'Connector_JST'",
+            "items": [
+                {
+                    "description": "Footprint J503",
+                    "pos": {
+                        "x": 92.43,
+                        "y": 55.19
+                    },
+                    "uuid": "9048f7bd-5ee4-49c8-b954-0e451dae5e75"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C401",
+                    "pos": {
+                        "x": 101.15,
+                        "y": 40.575
+                    },
+                    "uuid": "9396317d-d2d9-4446-8932-42f18e5304ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_EIA-3528-21_Kemet-B' does not match copy in library 'Capacitor_Tantalum_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C702",
+                    "pos": {
+                        "x": 82.55,
+                        "y": 68.8025
+                    },
+                    "uuid": "94a35395-7d6c-40e0-8490-3c20960c5688"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R702",
+                    "pos": {
+                        "x": 84.5,
+                        "y": 57.99
+                    },
+                    "uuid": "988c5960-e602-4741-a59b-8bc21a952d15"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R705",
+                    "pos": {
+                        "x": 128.3,
+                        "y": 73.305
+                    },
+                    "uuid": "9f7d0a0b-bab5-445f-93c2-37ed6d8233fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'EasyEDA'",
+            "items": [
+                {
+                    "description": "Footprint J101",
+                    "pos": {
+                        "x": 86.15,
+                        "y": 50.7
+                    },
+                    "uuid": "af8e405e-8b4a-4e51-b224-4d9f36cdb412"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R501",
+                    "pos": {
+                        "x": 88.3,
+                        "y": 78.9
+                    },
+                    "uuid": "b2d707a6-3c75-489f-ae0d-84494b81d640"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'CM5IO'",
+            "items": [
+                {
+                    "description": "Footprint J701",
+                    "pos": {
+                        "x": 113.6,
+                        "y": 30.725
+                    },
+                    "uuid": "b3bc06af-fe6d-4b37-b1ac-76fe905a2f2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C711",
+                    "pos": {
+                        "x": 105.85,
+                        "y": 35.0
+                    },
+                    "uuid": "b8b12501-5d52-403f-b152-c7907666795f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C712",
+                    "pos": {
+                        "x": 124.6,
+                        "y": 35.88
+                    },
+                    "uuid": "c050d9cf-0fab-47b2-bd6c-55eae1085b09"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C501",
+                    "pos": {
+                        "x": 90.2,
+                        "y": 69.95
+                    },
+                    "uuid": "c09bdef1-9108-45a1-a964-c48ecd1f0cd0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'CM5IO'",
+            "items": [
+                {
+                    "description": "Footprint J501",
+                    "pos": {
+                        "x": 99.09,
+                        "y": 72.07
+                    },
+                    "uuid": "c365eee1-26db-4c5a-8ca2-57fcb8282a89"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C710",
+                    "pos": {
+                        "x": 126.95,
+                        "y": 34.225
+                    },
+                    "uuid": "cb14402f-bdc6-428b-9b4a-093d74c4af97"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'EasyEDA'",
+            "items": [
+                {
+                    "description": "Footprint D402",
+                    "pos": {
+                        "x": 102.35,
+                        "y": 67.34
+                    },
+                    "uuid": "ccc6cb15-1f9c-4bec-85f6-242447363353"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R701",
+                    "pos": {
+                        "x": 88.25,
+                        "y": 69.95
+                    },
+                    "uuid": "cf33276f-afd6-4086-aa82-595ca935ce7a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C706",
+                    "pos": {
+                        "x": 126.04,
+                        "y": 70.465
+                    },
+                    "uuid": "d1df59df-9d42-443c-87ad-0630c023c9ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C102",
+                    "pos": {
+                        "x": 88.275,
+                        "y": 54.2
+                    },
+                    "uuid": "d56c8db4-0d0f-4f5c-9d4a-ad7ab84147fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C101",
+                    "pos": {
+                        "x": 84.025,
+                        "y": 54.35
+                    },
+                    "uuid": "d855e19e-a30d-49af-a149-96a1e3c0290f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'EasyEDA'",
+            "items": [
+                {
+                    "description": "Footprint USB701",
+                    "pos": {
+                        "x": 86.15,
+                        "y": 62.25
+                    },
+                    "uuid": "dd903bd7-834b-433c-9ff0-5ec84c784152"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C601",
+                    "pos": {
+                        "x": 88.35,
+                        "y": 73.4
+                    },
+                    "uuid": "e37b8785-1ccf-463b-91ee-8222411ece2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'EasyEDA'",
+            "items": [
+                {
+                    "description": "Footprint SW501",
+                    "pos": {
+                        "x": 130.57,
+                        "y": 66.27
+                    },
+                    "uuid": "e3f1cfd3-3dfa-4d9c-90a7-4e7fba830922"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R703",
+                    "pos": {
+                        "x": 87.78,
+                        "y": 57.98
+                    },
+                    "uuid": "e9257ac8-fec6-445c-b56e-f1b064b345ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C707",
+                    "pos": {
+                        "x": 127.89,
+                        "y": 69.995
+                    },
+                    "uuid": "ea4b9998-3752-4118-9018-4a7ab926a61f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'EasyEDA'",
+            "items": [
+                {
+                    "description": "Footprint D605",
+                    "pos": {
+                        "x": 131.94,
+                        "y": 59.62
+                    },
+                    "uuid": "ecca96b9-3346-4fc9-93b6-82bc3368c519"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'CM5IO'",
+            "items": [
+                {
+                    "description": "Footprint J802",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 46.625
+                    },
+                    "uuid": "f37c7291-ba68-4d34-b1ba-ae0d733d6968"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R502",
+                    "pos": {
+                        "x": 88.3,
+                        "y": 75.6
+                    },
+                    "uuid": "f9194cbd-1041-4fe1-a06f-706a83c54f79"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'EasyEDA'",
+            "items": [
+                {
+                    "description": "Footprint D606",
+                    "pos": {
+                        "x": 131.94,
+                        "y": 56.68
+                    },
+                    "uuid": "fd47e8b4-8ffa-45fb-8d7d-343417f57182"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R605",
+                    "pos": {
+                        "x": 128.79,
+                        "y": 58.09
+                    },
+                    "uuid": "fe05313b-4f64-479a-9c56-d377234849b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'CM5IO'",
+            "items": [
+                {
+                    "description": "Footprint Module301",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 77.6
+                    },
+                    "uuid": "1ee16fbb-01bc-42e2-aef3-b7cb040bb05f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R103",
+                    "pos": {
+                        "x": 124.39,
+                        "y": 63.88
+                    },
+                    "uuid": "249b438b-b6a2-45b3-a91a-27dc9c4f7558"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R108",
+                    "pos": {
+                        "x": 82.87,
+                        "y": 78.19
+                    },
+                    "uuid": "32829375-1b47-4749-9e90-7c57c835f050"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R102",
+                    "pos": {
+                        "x": 123.93,
+                        "y": 62.47
+                    },
+                    "uuid": "4d85b94c-67b9-4c00-b3c7-616fd651efa4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y' does not match copy in library 'Package_LGA'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 82.385,
+                        "y": 75.97
+                    },
+                    "uuid": "53b8db84-5b8a-4946-817b-789565a75bb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R403",
+                    "pos": {
+                        "x": 87.425,
+                        "y": 27.05
+                    },
+                    "uuid": "65201966-700c-4630-91ba-345304f53baf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'EasyEDA'",
+            "items": [
+                {
+                    "description": "Footprint CN1",
+                    "pos": {
+                        "x": 83.25,
+                        "y": 69.49
+                    },
+                    "uuid": "6eb9d223-16fd-438a-8e76-0c2a58f3365f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'EasyEDA'",
+            "items": [
+                {
+                    "description": "Footprint D403",
+                    "pos": {
+                        "x": 95.97,
+                        "y": 75.24
+                    },
+                    "uuid": "72b398b1-4242-46b5-96f4-4f8b9df0ece5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'EasyEDA'",
+            "items": [
+                {
+                    "description": "Footprint SW101",
+                    "pos": {
+                        "x": 130.18,
+                        "y": 72.88
+                    },
+                    "uuid": "9b7807e8-56eb-42d9-8c05-73eb2d0db808"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R107",
+                    "pos": {
+                        "x": 81.57,
+                        "y": 73.74
+                    },
+                    "uuid": "bb0ad193-98bd-4c9d-9692-93e7822c9ce3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C503",
+                    "pos": {
+                        "x": 84.61,
+                        "y": 74.47
+                    },
+                    "uuid": "d71fb1a1-a3f1-42ec-8eef-1e068f525c02"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R104",
+                    "pos": {
+                        "x": 131.69,
+                        "y": 48.54
+                    },
+                    "uuid": "dadafa2a-6464-433e-ae6e-ca4f729a39fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'CM5IO'",
+            "items": [
+                {
+                    "description": "Footprint Module302",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 77.6
+                    },
+                    "uuid": "e5d2cc0f-2639-414d-b37b-0ae6c3017092"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773BA89",
+                    "pos": {
+                        "x": 128.16,
+                        "y": 53.085615
+                    },
+                    "uuid": "77f3afe6-e0bc-4cb1-be9e-3c1340721862"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773BA89",
+                    "pos": {
+                        "x": 128.16,
+                        "y": 53.085615
+                    },
+                    "uuid": "77f3afe6-e0bc-4cb1-be9e-3c1340721862"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773C222",
+                    "pos": {
+                        "x": 92.56,
+                        "y": 58.190054
+                    },
+                    "uuid": "b94ff43e-eba0-4836-a3c3-eb03134d9628"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773C222",
+                    "pos": {
+                        "x": 92.56,
+                        "y": 58.190054
+                    },
+                    "uuid": "b94ff43e-eba0-4836-a3c3-eb03134d9628"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67CC6BD3",
+                    "pos": {
+                        "x": 128.05,
+                        "y": 32.040603
+                    },
+                    "uuid": "d111a9e2-3c47-45bf-a7e1-23d4c6af02ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67CC6BD3",
+                    "pos": {
+                        "x": 128.05,
+                        "y": 32.040603
+                    },
+                    "uuid": "d111a9e2-3c47-45bf-a7e1-23d4c6af02ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-675DA866",
+                    "pos": {
+                        "x": 99.85,
+                        "y": 41.301285
+                    },
+                    "uuid": "feba2559-380e-46d3-9981-aa489972507b"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-675DA866",
+                    "pos": {
+                        "x": 99.85,
+                        "y": 41.301285
+                    },
+                    "uuid": "feba2559-380e-46d3-9981-aa489972507b"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773C2D7",
+                    "pos": {
+                        "x": 86.91,
+                        "y": 52.561747
+                    },
+                    "uuid": "0af89fc8-2609-4c03-bb41-5f0103dee549"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773C2D7",
+                    "pos": {
+                        "x": 86.91,
+                        "y": 52.561747
+                    },
+                    "uuid": "0af89fc8-2609-4c03-bb41-5f0103dee549"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-675EDCA4",
+                    "pos": {
+                        "x": 81.5,
+                        "y": 61.845681
+                    },
+                    "uuid": "1529f42b-b37f-476e-92ed-7e1c42c77394"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-675EDCA4",
+                    "pos": {
+                        "x": 81.5,
+                        "y": 61.845681
+                    },
+                    "uuid": "1529f42b-b37f-476e-92ed-7e1c42c77394"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6772DA33",
+                    "pos": {
+                        "x": 129.1,
+                        "y": 33.315376
+                    },
+                    "uuid": "9ebffc53-0a8c-4a5f-906b-6a8a36313b0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6772DA33",
+                    "pos": {
+                        "x": 129.1,
+                        "y": 33.315376
+                    },
+                    "uuid": "9ebffc53-0a8c-4a5f-906b-6a8a36313b0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67CC6BA6",
+                    "pos": {
+                        "x": 85.293303,
+                        "y": 76.05
+                    },
+                    "uuid": "f5e9823f-aa94-4d83-894c-7c71fe4aae63"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67CC6BA6",
+                    "pos": {
+                        "x": 85.293303,
+                        "y": 76.05
+                    },
+                    "uuid": "f5e9823f-aa94-4d83-894c-7c71fe4aae63"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773B9CA",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 55.881175
+                    },
+                    "uuid": "9efdeba1-3b2d-4bec-b187-17b67ff238ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773B9CA",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 55.881175
+                    },
+                    "uuid": "9efdeba1-3b2d-4bec-b187-17b67ff238ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBEF55",
+                    "pos": {
+                        "x": 121.45,
+                        "y": 55.839983
+                    },
+                    "uuid": "0b51fd8e-2d7a-4602-9a80-85fb5d7385dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBEF55",
+                    "pos": {
+                        "x": 121.45,
+                        "y": 55.839983
+                    },
+                    "uuid": "0b51fd8e-2d7a-4602-9a80-85fb5d7385dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBB9C1",
+                    "pos": {
+                        "x": 95.85,
+                        "y": 46.542677
+                    },
+                    "uuid": "0770c6f5-e6c5-4a59-92ad-86081908f511"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBB9C1",
+                    "pos": {
+                        "x": 95.85,
+                        "y": 46.542677
+                    },
+                    "uuid": "0770c6f5-e6c5-4a59-92ad-86081908f511"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-675DA850",
+                    "pos": {
+                        "x": 100.57,
+                        "y": 60.195019
+                    },
+                    "uuid": "2a03c8e0-cd31-4582-9928-067b647fcf26"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-675DA850",
+                    "pos": {
+                        "x": 100.57,
+                        "y": 60.195019
+                    },
+                    "uuid": "2a03c8e0-cd31-4582-9928-067b647fcf26"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773C376",
+                    "pos": {
+                        "x": 94.51,
+                        "y": 21.157045
+                    },
+                    "uuid": "ad3d0616-b1b5-4de8-bd9b-31b9ebdcae03"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773C376",
+                    "pos": {
+                        "x": 94.51,
+                        "y": 21.157045
+                    },
+                    "uuid": "ad3d0616-b1b5-4de8-bd9b-31b9ebdcae03"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-675EDCB9",
+                    "pos": {
+                        "x": 81.65,
+                        "y": 43.472112
+                    },
+                    "uuid": "420670ce-76ef-412d-87b2-75c1ea31d87d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-675EDCB9",
+                    "pos": {
+                        "x": 81.65,
+                        "y": 43.472112
+                    },
+                    "uuid": "420670ce-76ef-412d-87b2-75c1ea31d87d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6772D327",
+                    "pos": {
+                        "x": 99.181351,
+                        "y": 49.85
+                    },
+                    "uuid": "4ca87f0a-e1e1-4ffe-8c72-7dcb017fd94e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6772D327",
+                    "pos": {
+                        "x": 99.181351,
+                        "y": 49.85
+                    },
+                    "uuid": "4ca87f0a-e1e1-4ffe-8c72-7dcb017fd94e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-675DA838",
+                    "pos": {
+                        "x": 90.45,
+                        "y": 41.358152
+                    },
+                    "uuid": "1852b1a8-5abd-4a48-bb70-ca1d1da8f1db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-675DA838",
+                    "pos": {
+                        "x": 90.45,
+                        "y": 41.358152
+                    },
+                    "uuid": "1852b1a8-5abd-4a48-bb70-ca1d1da8f1db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773B9F7",
+                    "pos": {
+                        "x": 128.22,
+                        "y": 58.358476
+                    },
+                    "uuid": "212eb26c-d0c7-44e5-b8bb-8686e5e3de9d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773B9F7",
+                    "pos": {
+                        "x": 128.22,
+                        "y": 58.358476
+                    },
+                    "uuid": "212eb26c-d0c7-44e5-b8bb-8686e5e3de9d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67CC6D9E",
+                    "pos": {
+                        "x": 122.15,
+                        "y": 67.409397
+                    },
+                    "uuid": "2be5959e-9da7-48e2-b931-b145efc8f862"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67CC6D9E",
+                    "pos": {
+                        "x": 122.15,
+                        "y": 67.409397
+                    },
+                    "uuid": "2be5959e-9da7-48e2-b931-b145efc8f862"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBF14E",
+                    "pos": {
+                        "x": 81.65,
+                        "y": 75.88665
+                    },
+                    "uuid": "9ae94624-649e-4cb3-9bd6-b2326e001bd2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBF14E",
+                    "pos": {
+                        "x": 81.65,
+                        "y": 75.88665
+                    },
+                    "uuid": "9ae94624-649e-4cb3-9bd6-b2326e001bd2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67CC7445",
+                    "pos": {
+                        "x": 116.82992,
+                        "y": 82.537871
+                    },
+                    "uuid": "ba9c18b7-2acd-4bdb-ae42-8d7aba9b02b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67CC7445",
+                    "pos": {
+                        "x": 116.82992,
+                        "y": 82.537871
+                    },
+                    "uuid": "ba9c18b7-2acd-4bdb-ae42-8d7aba9b02b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67CC6D94",
+                    "pos": {
+                        "x": 122.25,
+                        "y": 66.056536
+                    },
+                    "uuid": "fec06da1-df94-4506-b4e2-e7c0047c7d13"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67CC6D94",
+                    "pos": {
+                        "x": 122.25,
+                        "y": 66.056536
+                    },
+                    "uuid": "fec06da1-df94-4506-b4e2-e7c0047c7d13"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBD221",
+                    "pos": {
+                        "x": 78.826325,
+                        "y": 79.7
+                    },
+                    "uuid": "e77d3529-2ff1-4cf9-84b8-358373f23ec3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBD221",
+                    "pos": {
+                        "x": 78.826325,
+                        "y": 79.7
+                    },
+                    "uuid": "e77d3529-2ff1-4cf9-84b8-358373f23ec3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBAC4C",
+                    "pos": {
+                        "x": 126.35,
+                        "y": 78.052888
+                    },
+                    "uuid": "32defa47-b857-4b81-8e8d-a68fb8dd3341"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBAC4C",
+                    "pos": {
+                        "x": 126.35,
+                        "y": 78.052888
+                    },
+                    "uuid": "32defa47-b857-4b81-8e8d-a68fb8dd3341"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBF015",
+                    "pos": {
+                        "x": 84.185268,
+                        "y": 62.4
+                    },
+                    "uuid": "16f5aaf7-83b0-480c-bc6c-18e7db8397c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBF015",
+                    "pos": {
+                        "x": 84.185268,
+                        "y": 62.4
+                    },
+                    "uuid": "16f5aaf7-83b0-480c-bc6c-18e7db8397c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67795592",
+                    "pos": {
+                        "x": 125.35,
+                        "y": 74.700742
+                    },
+                    "uuid": "81af470a-276f-4ca2-a8b1-3fcbef9f4bc2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67795592",
+                    "pos": {
+                        "x": 125.35,
+                        "y": 74.700742
+                    },
+                    "uuid": "81af470a-276f-4ca2-a8b1-3fcbef9f4bc2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBD21C",
+                    "pos": {
+                        "x": 86.64,
+                        "y": 79.528253
+                    },
+                    "uuid": "b59da7da-931f-4737-9eef-d172de5f747d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBD21C",
+                    "pos": {
+                        "x": 86.64,
+                        "y": 79.528253
+                    },
+                    "uuid": "b59da7da-931f-4737-9eef-d172de5f747d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0003 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBF0A0",
+                    "pos": {
+                        "x": 88.1,
+                        "y": 74.40284
+                    },
+                    "uuid": "bfe41a69-be1d-458d-8fbd-d620d1dde2ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.0010 mm)",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBF0A0",
+                    "pos": {
+                        "x": 88.1,
+                        "y": 74.40284
+                    },
+                    "uuid": "bfe41a69-be1d-458d-8fbd-d620d1dde2ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 3 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 104.85,
+                        "y": 25.45
+                    },
+                    "uuid": "86116ceb-dbaf-44c5-bbb1-312b8f19f894"
+                },
+                {
+                    "description": "Pad 5 [unconnected-(J701-PETn3-Pad5)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 105.35,
+                        "y": 25.45
+                    },
+                    "uuid": "77179646-4d37-40c7-bd17-735b4be831ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 4 [M2_3V3] of J701 on F.Cu",
+                    "pos": {
+                        "x": 105.1,
+                        "y": 33.0
+                    },
+                    "uuid": "6437c667-237e-4be3-9fde-54c8ddf62cdc"
+                },
+                {
+                    "description": "Pad 6 [unconnected-(J701-NC-Pad6)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 105.6,
+                        "y": 33.0
+                    },
+                    "uuid": "325dee3a-d42e-4e1e-9fc1-2876ff687a4e"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 5 [unconnected-(J701-PETn3-Pad5)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 105.35,
+                        "y": 25.45
+                    },
+                    "uuid": "77179646-4d37-40c7-bd17-735b4be831ed"
+                },
+                {
+                    "description": "Pad 7 [unconnected-(J701-PETp3-Pad7)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 105.85,
+                        "y": 25.45
+                    },
+                    "uuid": "3e5a607e-d1b9-4844-be03-7faf364155db"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 6 [unconnected-(J701-NC-Pad6)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 105.6,
+                        "y": 33.0
+                    },
+                    "uuid": "325dee3a-d42e-4e1e-9fc1-2876ff687a4e"
+                },
+                {
+                    "description": "Pad 8 [unconnected-(J701-NC-Pad8)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 106.1,
+                        "y": 33.0
+                    },
+                    "uuid": "8bf01879-7cb1-44a2-841c-ec1b19c7d7b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 7 [unconnected-(J701-PETp3-Pad7)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 105.85,
+                        "y": 25.45
+                    },
+                    "uuid": "3e5a607e-d1b9-4844-be03-7faf364155db"
+                },
+                {
+                    "description": "Pad 9 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 106.35,
+                        "y": 25.45
+                    },
+                    "uuid": "32a3c066-a620-4110-83ba-9533ac531e54"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 8 [unconnected-(J701-NC-Pad8)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 106.1,
+                        "y": 33.0
+                    },
+                    "uuid": "8bf01879-7cb1-44a2-841c-ec1b19c7d7b5"
+                },
+                {
+                    "description": "Pad 10 [Net-(J701-DAS/~{DSS}/~{LED1})] of J701 on F.Cu",
+                    "pos": {
+                        "x": 106.6,
+                        "y": 33.0
+                    },
+                    "uuid": "5f7bfcf0-f432-41fd-b82d-e8c04705a567"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 9 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 106.35,
+                        "y": 25.45
+                    },
+                    "uuid": "32a3c066-a620-4110-83ba-9533ac531e54"
+                },
+                {
+                    "description": "Pad 11 [unconnected-(J701-PERn3-Pad11)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 106.85,
+                        "y": 25.45
+                    },
+                    "uuid": "d908b88c-50da-4931-87f5-faebdcd64bd0"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 10 [Net-(J701-DAS/~{DSS}/~{LED1})] of J701 on F.Cu",
+                    "pos": {
+                        "x": 106.6,
+                        "y": 33.0
+                    },
+                    "uuid": "5f7bfcf0-f432-41fd-b82d-e8c04705a567"
+                },
+                {
+                    "description": "Pad 12 [M2_3V3] of J701 on F.Cu",
+                    "pos": {
+                        "x": 107.1,
+                        "y": 33.0
+                    },
+                    "uuid": "6e579659-dfb2-421c-a929-df30ec713c91"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 11 [unconnected-(J701-PERn3-Pad11)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 106.85,
+                        "y": 25.45
+                    },
+                    "uuid": "d908b88c-50da-4931-87f5-faebdcd64bd0"
+                },
+                {
+                    "description": "Pad 13 [unconnected-(J701-PERp3-Pad13)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 107.35,
+                        "y": 25.45
+                    },
+                    "uuid": "bd7f0fd5-aa3d-4f6f-b651-cc20f80d69d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 13 [unconnected-(J701-PERp3-Pad13)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 107.35,
+                        "y": 25.45
+                    },
+                    "uuid": "bd7f0fd5-aa3d-4f6f-b651-cc20f80d69d1"
+                },
+                {
+                    "description": "Pad 15 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 107.85,
+                        "y": 25.45
+                    },
+                    "uuid": "a125eea6-db66-4514-a914-a2d566f34988"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 15 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 107.85,
+                        "y": 25.45
+                    },
+                    "uuid": "a125eea6-db66-4514-a914-a2d566f34988"
+                },
+                {
+                    "description": "Pad 17 [unconnected-(J701-PETn2-Pad17)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 108.35,
+                        "y": 25.45
+                    },
+                    "uuid": "bccb7ee1-76d1-48a2-bb29-cd37a38116f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 17 [unconnected-(J701-PETn2-Pad17)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 108.35,
+                        "y": 25.45
+                    },
+                    "uuid": "bccb7ee1-76d1-48a2-bb29-cd37a38116f8"
+                },
+                {
+                    "description": "Pad 19 [unconnected-(J701-PETp2-Pad19)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 108.85,
+                        "y": 25.45
+                    },
+                    "uuid": "558bd10e-086f-4b32-9a46-368eabb1985e"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 18 [M2_3V3] of J701 on F.Cu",
+                    "pos": {
+                        "x": 108.6,
+                        "y": 33.0
+                    },
+                    "uuid": "05681120-e240-4ecf-85f5-a18450a5749e"
+                },
+                {
+                    "description": "Pad 20 [unconnected-(J701-NC-Pad20)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 109.1,
+                        "y": 33.0
+                    },
+                    "uuid": "bf8abed2-d251-457e-8f9a-a5eae16ebf76"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 19 [unconnected-(J701-PETp2-Pad19)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 108.85,
+                        "y": 25.45
+                    },
+                    "uuid": "558bd10e-086f-4b32-9a46-368eabb1985e"
+                },
+                {
+                    "description": "Pad 21 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 109.35,
+                        "y": 25.45
+                    },
+                    "uuid": "c9753c72-862d-41da-949d-314f4ce4171d"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 20 [unconnected-(J701-NC-Pad20)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 109.1,
+                        "y": 33.0
+                    },
+                    "uuid": "bf8abed2-d251-457e-8f9a-a5eae16ebf76"
+                },
+                {
+                    "description": "Pad 22 [unconnected-(J701-NC-Pad22)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 109.6,
+                        "y": 33.0
+                    },
+                    "uuid": "a18cfe0f-a54d-4a8e-a606-a2f210136592"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 21 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 109.35,
+                        "y": 25.45
+                    },
+                    "uuid": "c9753c72-862d-41da-949d-314f4ce4171d"
+                },
+                {
+                    "description": "Pad 23 [unconnected-(J701-PERn2-Pad23)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 109.85,
+                        "y": 25.45
+                    },
+                    "uuid": "61655d22-612d-4f83-b94a-fae3149a3a74"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 22 [unconnected-(J701-NC-Pad22)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 109.6,
+                        "y": 33.0
+                    },
+                    "uuid": "a18cfe0f-a54d-4a8e-a606-a2f210136592"
+                },
+                {
+                    "description": "Pad 24 [unconnected-(J701-NC-Pad24)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 110.1,
+                        "y": 33.0
+                    },
+                    "uuid": "106f8463-83c9-4e77-b170-e90a646b6abf"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 23 [unconnected-(J701-PERn2-Pad23)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 109.85,
+                        "y": 25.45
+                    },
+                    "uuid": "61655d22-612d-4f83-b94a-fae3149a3a74"
+                },
+                {
+                    "description": "Pad 25 [unconnected-(J701-PERp2-Pad25)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 25.45
+                    },
+                    "uuid": "71d335f1-c492-43c4-9a15-120cdad5ef56"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 24 [unconnected-(J701-NC-Pad24)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 110.1,
+                        "y": 33.0
+                    },
+                    "uuid": "106f8463-83c9-4e77-b170-e90a646b6abf"
+                },
+                {
+                    "description": "Pad 26 [unconnected-(J701-NC-Pad26)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 110.6,
+                        "y": 33.0
+                    },
+                    "uuid": "efbbe058-55de-4e46-8919-5eb1a4a0c5c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 25 [unconnected-(J701-PERp2-Pad25)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 25.45
+                    },
+                    "uuid": "71d335f1-c492-43c4-9a15-120cdad5ef56"
+                },
+                {
+                    "description": "Pad 27 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 110.85,
+                        "y": 25.45
+                    },
+                    "uuid": "cf899698-e246-471e-b176-3b91715ce53f"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 26 [unconnected-(J701-NC-Pad26)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 110.6,
+                        "y": 33.0
+                    },
+                    "uuid": "efbbe058-55de-4e46-8919-5eb1a4a0c5c8"
+                },
+                {
+                    "description": "Pad 28 [unconnected-(J701-NC-Pad28)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 111.1,
+                        "y": 33.0
+                    },
+                    "uuid": "aa56f701-8ebe-4349-a92c-6c62d95358af"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 27 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 110.85,
+                        "y": 25.45
+                    },
+                    "uuid": "cf899698-e246-471e-b176-3b91715ce53f"
+                },
+                {
+                    "description": "Pad 29 [unconnected-(J701-PETn1-Pad29)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 111.35,
+                        "y": 25.45
+                    },
+                    "uuid": "db2c6dc0-0871-4de6-b5fb-528911a344b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 28 [unconnected-(J701-NC-Pad28)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 111.1,
+                        "y": 33.0
+                    },
+                    "uuid": "aa56f701-8ebe-4349-a92c-6c62d95358af"
+                },
+                {
+                    "description": "Pad 30 [unconnected-(J701-NC-Pad30)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 111.6,
+                        "y": 33.0
+                    },
+                    "uuid": "fda3f9fb-97f8-4c72-8a8d-98304f4e57aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 29 [unconnected-(J701-PETn1-Pad29)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 111.35,
+                        "y": 25.45
+                    },
+                    "uuid": "db2c6dc0-0871-4de6-b5fb-528911a344b7"
+                },
+                {
+                    "description": "Pad 31 [unconnected-(J701-PETp1-Pad31)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 111.85,
+                        "y": 25.45
+                    },
+                    "uuid": "ea0b437f-6b77-40f8-9f17-110bfdcdbc1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 30 [unconnected-(J701-NC-Pad30)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 111.6,
+                        "y": 33.0
+                    },
+                    "uuid": "fda3f9fb-97f8-4c72-8a8d-98304f4e57aa"
+                },
+                {
+                    "description": "Pad 32 [unconnected-(J701-NC-Pad32)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 112.1,
+                        "y": 33.0
+                    },
+                    "uuid": "f43c2db8-a102-4500-ac87-b45fb1c720c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 31 [unconnected-(J701-PETp1-Pad31)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 111.85,
+                        "y": 25.45
+                    },
+                    "uuid": "ea0b437f-6b77-40f8-9f17-110bfdcdbc1a"
+                },
+                {
+                    "description": "Pad 33 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 112.35,
+                        "y": 25.45
+                    },
+                    "uuid": "6cc560b8-19f9-4fa7-979f-07e602ee661b"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 32 [unconnected-(J701-NC-Pad32)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 112.1,
+                        "y": 33.0
+                    },
+                    "uuid": "f43c2db8-a102-4500-ac87-b45fb1c720c0"
+                },
+                {
+                    "description": "Pad 34 [unconnected-(J701-NC-Pad34)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 112.6,
+                        "y": 33.0
+                    },
+                    "uuid": "b4220986-f9de-479a-811b-40f277eacf28"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 33 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 112.35,
+                        "y": 25.45
+                    },
+                    "uuid": "6cc560b8-19f9-4fa7-979f-07e602ee661b"
+                },
+                {
+                    "description": "Pad 35 [unconnected-(J701-PERn1-Pad35)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 112.85,
+                        "y": 25.45
+                    },
+                    "uuid": "311e61f1-4a52-44d5-a2e9-8837c424714f"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 34 [unconnected-(J701-NC-Pad34)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 112.6,
+                        "y": 33.0
+                    },
+                    "uuid": "b4220986-f9de-479a-811b-40f277eacf28"
+                },
+                {
+                    "description": "Pad 36 [unconnected-(J701-NC-Pad36)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 113.1,
+                        "y": 33.0
+                    },
+                    "uuid": "afdde55f-08ba-4a4e-bf21-ced3728fcaf1"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 35 [unconnected-(J701-PERn1-Pad35)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 112.85,
+                        "y": 25.45
+                    },
+                    "uuid": "311e61f1-4a52-44d5-a2e9-8837c424714f"
+                },
+                {
+                    "description": "Pad 37 [unconnected-(J701-PERp1-Pad37)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 113.35,
+                        "y": 25.45
+                    },
+                    "uuid": "7df02fc5-dcf5-457b-aaf2-ff3b9daf8705"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 36 [unconnected-(J701-NC-Pad36)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 113.1,
+                        "y": 33.0
+                    },
+                    "uuid": "afdde55f-08ba-4a4e-bf21-ced3728fcaf1"
+                },
+                {
+                    "description": "Pad 38 [unconnected-(J701-DEVSLP-Pad38)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 113.6,
+                        "y": 33.0
+                    },
+                    "uuid": "8e9951fb-092b-4bcd-8446-9ddf02def78d"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 37 [unconnected-(J701-PERp1-Pad37)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 113.35,
+                        "y": 25.45
+                    },
+                    "uuid": "7df02fc5-dcf5-457b-aaf2-ff3b9daf8705"
+                },
+                {
+                    "description": "Pad 39 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 113.85,
+                        "y": 25.45
+                    },
+                    "uuid": "cb0d4fb2-660b-479d-9672-6860287d007d"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 38 [unconnected-(J701-DEVSLP-Pad38)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 113.6,
+                        "y": 33.0
+                    },
+                    "uuid": "8e9951fb-092b-4bcd-8446-9ddf02def78d"
+                },
+                {
+                    "description": "Pad 40 [unconnected-(J701-NC-Pad40)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 114.1,
+                        "y": 33.0
+                    },
+                    "uuid": "59144e4c-44b8-468e-8868-0e97031669e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 39 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 113.85,
+                        "y": 25.45
+                    },
+                    "uuid": "cb0d4fb2-660b-479d-9672-6860287d007d"
+                },
+                {
+                    "description": "Pad 41 [/CM5/PCIE_PI.RX_P] of J701 on F.Cu",
+                    "pos": {
+                        "x": 114.35,
+                        "y": 25.45
+                    },
+                    "uuid": "57fa5ced-35c1-46bf-ac23-49a54ca80247"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 40 [unconnected-(J701-NC-Pad40)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 114.1,
+                        "y": 33.0
+                    },
+                    "uuid": "59144e4c-44b8-468e-8868-0e97031669e2"
+                },
+                {
+                    "description": "Pad 42 [unconnected-(J701-NC-Pad42)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 114.6,
+                        "y": 33.0
+                    },
+                    "uuid": "6be3f713-b378-4b12-89b7-affdde0e3304"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 41 [/CM5/PCIE_PI.RX_P] of J701 on F.Cu",
+                    "pos": {
+                        "x": 114.35,
+                        "y": 25.45
+                    },
+                    "uuid": "57fa5ced-35c1-46bf-ac23-49a54ca80247"
+                },
+                {
+                    "description": "Pad 43 [/CM5/PCIE_PI.RX_N] of J701 on F.Cu",
+                    "pos": {
+                        "x": 114.85,
+                        "y": 25.45
+                    },
+                    "uuid": "c124db7d-7689-44bd-a636-cf6e0bb5d7fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 42 [unconnected-(J701-NC-Pad42)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 114.6,
+                        "y": 33.0
+                    },
+                    "uuid": "6be3f713-b378-4b12-89b7-affdde0e3304"
+                },
+                {
+                    "description": "Pad 44 [unconnected-(J701-NC-Pad44)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 115.1,
+                        "y": 33.0
+                    },
+                    "uuid": "5bc08bdf-a02d-4b95-82b3-9fb00bb643de"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 43 [/CM5/PCIE_PI.RX_N] of J701 on F.Cu",
+                    "pos": {
+                        "x": 114.85,
+                        "y": 25.45
+                    },
+                    "uuid": "c124db7d-7689-44bd-a636-cf6e0bb5d7fa"
+                },
+                {
+                    "description": "Pad 45 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 115.35,
+                        "y": 25.45
+                    },
+                    "uuid": "224181b1-c2a6-481e-8ab7-f6fe6e4c910d"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 44 [unconnected-(J701-NC-Pad44)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 115.1,
+                        "y": 33.0
+                    },
+                    "uuid": "5bc08bdf-a02d-4b95-82b3-9fb00bb643de"
+                },
+                {
+                    "description": "Pad 46 [unconnected-(J701-NC-Pad46)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 33.0
+                    },
+                    "uuid": "4fe78437-ab44-4752-9c18-372ae8c5547e"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 45 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 115.35,
+                        "y": 25.45
+                    },
+                    "uuid": "224181b1-c2a6-481e-8ab7-f6fe6e4c910d"
+                },
+                {
+                    "description": "Pad 47 [/CM5/PCIE_PI.TX_P] of J701 on F.Cu",
+                    "pos": {
+                        "x": 115.85,
+                        "y": 25.45
+                    },
+                    "uuid": "37b5557a-36be-4179-b2da-abb425e8026e"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 46 [unconnected-(J701-NC-Pad46)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 33.0
+                    },
+                    "uuid": "4fe78437-ab44-4752-9c18-372ae8c5547e"
+                },
+                {
+                    "description": "Pad 48 [unconnected-(J701-NC-Pad48)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 116.1,
+                        "y": 33.0
+                    },
+                    "uuid": "99efe708-be2f-40fd-865b-6891e9f92440"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 47 [/CM5/PCIE_PI.TX_P] of J701 on F.Cu",
+                    "pos": {
+                        "x": 115.85,
+                        "y": 25.45
+                    },
+                    "uuid": "37b5557a-36be-4179-b2da-abb425e8026e"
+                },
+                {
+                    "description": "Pad 49 [/CM5/PCIE_PI.TX_N] of J701 on F.Cu",
+                    "pos": {
+                        "x": 116.35,
+                        "y": 25.45
+                    },
+                    "uuid": "819b4d80-61a3-4655-96d6-6e53f46f89ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 48 [unconnected-(J701-NC-Pad48)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 116.1,
+                        "y": 33.0
+                    },
+                    "uuid": "99efe708-be2f-40fd-865b-6891e9f92440"
+                },
+                {
+                    "description": "Pad 50 [/CM5/PCIE_PI.nRST] of J701 on F.Cu",
+                    "pos": {
+                        "x": 116.6,
+                        "y": 33.0
+                    },
+                    "uuid": "84f22d90-b0c0-480f-9b47-063878fad16f"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 49 [/CM5/PCIE_PI.TX_N] of J701 on F.Cu",
+                    "pos": {
+                        "x": 116.35,
+                        "y": 25.45
+                    },
+                    "uuid": "819b4d80-61a3-4655-96d6-6e53f46f89ac"
+                },
+                {
+                    "description": "Pad 51 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 116.85,
+                        "y": 25.45
+                    },
+                    "uuid": "d00d36da-722d-4f6b-958d-d214dc45ce8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 50 [/CM5/PCIE_PI.nRST] of J701 on F.Cu",
+                    "pos": {
+                        "x": 116.6,
+                        "y": 33.0
+                    },
+                    "uuid": "84f22d90-b0c0-480f-9b47-063878fad16f"
+                },
+                {
+                    "description": "Pad 52 [/CM5/PCIE_PI.nCLKREQ] of J701 on F.Cu",
+                    "pos": {
+                        "x": 117.1,
+                        "y": 33.0
+                    },
+                    "uuid": "b914981c-6f9a-499e-b4ed-892420f412bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 51 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 116.85,
+                        "y": 25.45
+                    },
+                    "uuid": "d00d36da-722d-4f6b-958d-d214dc45ce8e"
+                },
+                {
+                    "description": "Pad 53 [/CM5/PCIE_PI.CLK_N] of J701 on F.Cu",
+                    "pos": {
+                        "x": 117.35,
+                        "y": 25.45
+                    },
+                    "uuid": "0139c005-c087-43ca-90b5-3dc0b90c5ad2"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 52 [/CM5/PCIE_PI.nCLKREQ] of J701 on F.Cu",
+                    "pos": {
+                        "x": 117.1,
+                        "y": 33.0
+                    },
+                    "uuid": "b914981c-6f9a-499e-b4ed-892420f412bb"
+                },
+                {
+                    "description": "Pad 54 [/CM5/PCIE_PI.nWAKE] of J701 on F.Cu",
+                    "pos": {
+                        "x": 117.6,
+                        "y": 33.0
+                    },
+                    "uuid": "b2eed435-e2c5-41d6-8c1b-a478cb4ffd0f"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 53 [/CM5/PCIE_PI.CLK_N] of J701 on F.Cu",
+                    "pos": {
+                        "x": 117.35,
+                        "y": 25.45
+                    },
+                    "uuid": "0139c005-c087-43ca-90b5-3dc0b90c5ad2"
+                },
+                {
+                    "description": "Pad 55 [/CM5/PCIE_PI.CLK_P] of J701 on F.Cu",
+                    "pos": {
+                        "x": 117.85,
+                        "y": 25.45
+                    },
+                    "uuid": "c7e4e00a-8ede-4b0a-ae4a-febee37fe18d"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 54 [/CM5/PCIE_PI.nWAKE] of J701 on F.Cu",
+                    "pos": {
+                        "x": 117.6,
+                        "y": 33.0
+                    },
+                    "uuid": "b2eed435-e2c5-41d6-8c1b-a478cb4ffd0f"
+                },
+                {
+                    "description": "Pad 56 [unconnected-(J701-NC-Pad56)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 118.1,
+                        "y": 33.0
+                    },
+                    "uuid": "1c2488be-24c7-4bc5-8902-b5e7bbf8e5e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 55 [/CM5/PCIE_PI.CLK_P] of J701 on F.Cu",
+                    "pos": {
+                        "x": 117.85,
+                        "y": 25.45
+                    },
+                    "uuid": "c7e4e00a-8ede-4b0a-ae4a-febee37fe18d"
+                },
+                {
+                    "description": "Pad 57 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 118.35,
+                        "y": 25.45
+                    },
+                    "uuid": "d0f04061-a714-4d1e-ad50-3a303553e139"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 56 [unconnected-(J701-NC-Pad56)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 118.1,
+                        "y": 33.0
+                    },
+                    "uuid": "1c2488be-24c7-4bc5-8902-b5e7bbf8e5e5"
+                },
+                {
+                    "description": "Pad 58 [unconnected-(J701-NC-Pad58)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 118.6,
+                        "y": 33.0
+                    },
+                    "uuid": "f9d8b326-46a7-45e1-b0ed-e2f3669a9152"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 67 [unconnected-(J701-NC-Pad67)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 120.85,
+                        "y": 25.45
+                    },
+                    "uuid": "e1a6b0f2-1286-47e4-9696-0609cd10b23b"
+                },
+                {
+                    "description": "Pad 69 [unconnected-(J701-PEDET-Pad69)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 121.35,
+                        "y": 25.45
+                    },
+                    "uuid": "2234b2fa-f4e8-4620-bf9f-d7a9541d60b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 68 [Net-(J701-SUSCLK)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 121.1,
+                        "y": 33.0
+                    },
+                    "uuid": "c6af0bbe-fb3f-45c1-9aed-0e148f25602d"
+                },
+                {
+                    "description": "Pad 70 [M2_3V3] of J701 on F.Cu",
+                    "pos": {
+                        "x": 121.6,
+                        "y": 33.0
+                    },
+                    "uuid": "881d9297-9df3-4cd1-a7cd-5aa9870a8103"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 69 [unconnected-(J701-PEDET-Pad69)] of J701 on F.Cu",
+                    "pos": {
+                        "x": 121.35,
+                        "y": 25.45
+                    },
+                    "uuid": "2234b2fa-f4e8-4620-bf9f-d7a9541d60b7"
+                },
+                {
+                    "description": "Pad 71 [GND] of J701 on F.Cu",
+                    "pos": {
+                        "x": 121.85,
+                        "y": 25.45
+                    },
+                    "uuid": "9a3e834f-b719-48b0-926c-f2331b174853"
+                }
+            ],
+            "severity": "warning",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of kibuzzard-67EBEF55 on F.Silkscreen",
+                    "pos": {
+                        "x": 118.213948,
+                        "y": 58.887983
+                    },
+                    "uuid": "8f8f0a3e-5116-4cd7-836e-42a42de09967"
+                },
+                {
+                    "description": "Segment of J701 on F.Silkscreen",
+                    "pos": {
+                        "x": 125.1,
+                        "y": 58.975
+                    },
+                    "uuid": "b6458bd2-b8ad-4127-95e5-f7178a252fb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of kibuzzard-6773C2D7 on F.Silkscreen",
+                    "pos": {
+                        "x": 85.297283,
+                        "y": 55.609747
+                    },
+                    "uuid": "55498041-6a77-494c-8bb8-6e0b7b068ee7"
+                },
+                {
+                    "description": "Circle of TP101 on F.Silkscreen",
+                    "pos": {
+                        "x": 89.43,
+                        "y": 56.07
+                    },
+                    "uuid": "9be93199-abc0-4d87-9136-c6bea75afc8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C702 on F.Silkscreen",
+                    "pos": {
+                        "x": 81.04,
+                        "y": 66.3425
+                    },
+                    "uuid": "381a5dfe-11fe-4fdc-bf93-7e73d1eb3c08"
+                },
+                {
+                    "description": "Polygon of kibuzzard-675EDCA4 on F.Silkscreen",
+                    "pos": {
+                        "x": 79.257511,
+                        "y": 64.893681
+                    },
+                    "uuid": "ba96ed31-494e-45a6-8b90-ed515772e961"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C702 on F.Silkscreen",
+                    "pos": {
+                        "x": 84.06,
+                        "y": 66.3425
+                    },
+                    "uuid": "31e35579-80d1-4db9-b390-548a34fb1ce1"
+                },
+                {
+                    "description": "Polygon of kibuzzard-675EDCA4 on F.Silkscreen",
+                    "pos": {
+                        "x": 79.257511,
+                        "y": 64.893681
+                    },
+                    "uuid": "ba96ed31-494e-45a6-8b90-ed515772e961"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C702 on F.Silkscreen",
+                    "pos": {
+                        "x": 84.06,
+                        "y": 70.5525
+                    },
+                    "uuid": "8479a072-4a41-44fc-8c08-6bb6223db08b"
+                },
+                {
+                    "description": "Polygon of kibuzzard-675EDCA4 on F.Silkscreen",
+                    "pos": {
+                        "x": 79.257511,
+                        "y": 64.893681
+                    },
+                    "uuid": "ba96ed31-494e-45a6-8b90-ed515772e961"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J701 on F.Silkscreen",
+                    "pos": {
+                        "x": 102.1,
+                        "y": 58.975
+                    },
+                    "uuid": "50f3b8d0-8404-4715-899c-36d12a13ccc4"
+                },
+                {
+                    "description": "Polygon of kibuzzard-6773B9CA on F.Silkscreen",
+                    "pos": {
+                        "x": 102.842664,
+                        "y": 58.929175
+                    },
+                    "uuid": "5a01225c-061a-43f6-9cb3-97aa19d16a09"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of kibuzzard-6773B9F7 on F.Silkscreen",
+                    "pos": {
+                        "x": 126.714993,
+                        "y": 61.406476
+                    },
+                    "uuid": "2485d03d-7b02-4ab9-b9eb-88f807bd9c37"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 130.13,
+                        "y": 62.07
+                    },
+                    "uuid": "29866215-9913-46fe-9413-b0520322c3bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of kibuzzard-67EBEF55 on F.Silkscreen",
+                    "pos": {
+                        "x": 118.213948,
+                        "y": 58.887983
+                    },
+                    "uuid": "8f8f0a3e-5116-4cd7-836e-42a42de09967"
+                },
+                {
+                    "description": "Segment of J701 on F.Silkscreen",
+                    "pos": {
+                        "x": 117.6,
+                        "y": 58.975
+                    },
+                    "uuid": "fcc361a4-9a82-41f9-83e6-e57a5b1bf185"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-6773B9F7",
+                    "pos": {
+                        "x": 128.22,
+                        "y": 58.358476
+                    },
+                    "uuid": "212eb26c-d0c7-44e5-b8bb-8686e5e3de9d"
+                },
+                {
+                    "description": "Pad 2 [Net-(R605-Pad2)] of R605 on F.Cu",
+                    "pos": {
+                        "x": 128.28,
+                        "y": 58.09
+                    },
+                    "uuid": "fd518420-e403-4ed8-9760-b8d4042932b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of U702 on F.Silkscreen",
+                    "pos": {
+                        "x": 127.655,
+                        "y": 71.02
+                    },
+                    "uuid": "917d9a86-ef9b-4f6f-8da3-97ed98bb1726"
+                },
+                {
+                    "description": "Pad 2 [GND] of R706 on F.Cu",
+                    "pos": {
+                        "x": 128.3,
+                        "y": 70.915
+                    },
+                    "uuid": "0824a4b4-381d-4a98-b72d-edd28b69b6fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 26.1
+                    },
+                    "uuid": "a7c5af3d-f4bc-4fa7-ab3d-69038ff91f28"
+                },
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 26.1
+                    },
+                    "uuid": "fa04971e-8c49-4c90-b1b0-a872f3b593c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 29.599999
+                    },
+                    "uuid": "0cde438c-aa73-4dac-8a63-66ec1364fe0c"
+                },
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 26.1
+                    },
+                    "uuid": "a7c5af3d-f4bc-4fa7-ab3d-69038ff91f28"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 29.6
+                    },
+                    "uuid": "659517a6-ecc6-496b-8ec9-e9507722d67b"
+                },
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 26.1
+                    },
+                    "uuid": "a7c5af3d-f4bc-4fa7-ab3d-69038ff91f28"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "65c7911f-e8e0-4970-8c0d-de4ea3751820"
+                },
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "d1806b6e-8ed7-48e9-bf05-78a2207721a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 29.599999
+                    },
+                    "uuid": "0cde438c-aa73-4dac-8a63-66ec1364fe0c"
+                },
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "65c7911f-e8e0-4970-8c0d-de4ea3751820"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "65c7911f-e8e0-4970-8c0d-de4ea3751820"
+                },
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 77.600001
+                    },
+                    "uuid": "a6bc6a5c-f763-4246-90a5-63f3b0f648c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 26.1
+                    },
+                    "uuid": "fa04971e-8c49-4c90-b1b0-a872f3b593c5"
+                },
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 29.599999
+                    },
+                    "uuid": "fcf27561-56a6-4b80-a422-c1c0615ca321"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "d1806b6e-8ed7-48e9-bf05-78a2207721a4"
+                },
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 29.599999
+                    },
+                    "uuid": "fcf27561-56a6-4b80-a422-c1c0615ca321"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 29.599999
+                    },
+                    "uuid": "0cde438c-aa73-4dac-8a63-66ec1364fe0c"
+                },
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 29.599999
+                    },
+                    "uuid": "fcf27561-56a6-4b80-a422-c1c0615ca321"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 29.6
+                    },
+                    "uuid": "c8038f0c-1ecd-4107-bbf2-c838c021d551"
+                },
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 26.1
+                    },
+                    "uuid": "fa04971e-8c49-4c90-b1b0-a872f3b593c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 77.600001
+                    },
+                    "uuid": "452572f6-3f68-42ca-809b-7377fab2752d"
+                },
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "d1806b6e-8ed7-48e9-bf05-78a2207721a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 81.1
+                    },
+                    "uuid": "d5cac4ec-7553-456d-87b5-2c2091b77ddb"
+                },
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 81.1
+                    },
+                    "uuid": "ebb8637f-b0b8-4a7d-9b75-8a58d9fe8847"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 77.6
+                    },
+                    "uuid": "23b44f45-07c2-43e8-97cc-863774f59ab5"
+                },
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 81.1
+                    },
+                    "uuid": "ebb8637f-b0b8-4a7d-9b75-8a58d9fe8847"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 77.600001
+                    },
+                    "uuid": "a6bc6a5c-f763-4246-90a5-63f3b0f648c6"
+                },
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 81.1
+                    },
+                    "uuid": "ebb8637f-b0b8-4a7d-9b75-8a58d9fe8847"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 77.6
+                    },
+                    "uuid": "9609ed45-62e9-4f0b-b223-5c451d881185"
+                },
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 81.1
+                    },
+                    "uuid": "d5cac4ec-7553-456d-87b5-2c2091b77ddb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 77.600001
+                    },
+                    "uuid": "452572f6-3f68-42ca-809b-7377fab2752d"
+                },
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 81.1
+                    },
+                    "uuid": "d5cac4ec-7553-456d-87b5-2c2091b77ddb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 29.6
+                    },
+                    "uuid": "659517a6-ecc6-496b-8ec9-e9507722d67b"
+                },
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 29.6
+                    },
+                    "uuid": "c8038f0c-1ecd-4107-bbf2-c838c021d551"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 90.75,
+                        "y": 29.6
+                    },
+                    "uuid": "3d4d6bd7-d3dd-4cf6-9659-4888c1402b23"
+                },
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 29.6
+                    },
+                    "uuid": "c8038f0c-1ecd-4107-bbf2-c838c021d551"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 29.6
+                    },
+                    "uuid": "659517a6-ecc6-496b-8ec9-e9507722d67b"
+                },
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 90.75,
+                        "y": 29.6
+                    },
+                    "uuid": "b9b05568-6293-4053-8571-1ee91592160d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 90.75,
+                        "y": 29.6
+                    },
+                    "uuid": "3d4d6bd7-d3dd-4cf6-9659-4888c1402b23"
+                },
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 90.75,
+                        "y": 29.6
+                    },
+                    "uuid": "b9b05568-6293-4053-8571-1ee91592160d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 77.6
+                    },
+                    "uuid": "23b44f45-07c2-43e8-97cc-863774f59ab5"
+                },
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 90.75,
+                        "y": 29.6
+                    },
+                    "uuid": "b9b05568-6293-4053-8571-1ee91592160d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 90.75,
+                        "y": 29.6
+                    },
+                    "uuid": "3d4d6bd7-d3dd-4cf6-9659-4888c1402b23"
+                },
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 77.6
+                    },
+                    "uuid": "9609ed45-62e9-4f0b-b223-5c451d881185"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 77.6
+                    },
+                    "uuid": "23b44f45-07c2-43e8-97cc-863774f59ab5"
+                },
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 77.6
+                    },
+                    "uuid": "9609ed45-62e9-4f0b-b223-5c451d881185"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67795592",
+                    "pos": {
+                        "x": 125.35,
+                        "y": 74.700742
+                    },
+                    "uuid": "81af470a-276f-4ca2-a8b1-3fcbef9f4bc2"
+                },
+                {
+                    "description": "Polygon of kibuzzard-67EBAC4C on B.Silkscreen",
+                    "pos": {
+                        "x": 123.986783,
+                        "y": 75.004888
+                    },
+                    "uuid": "ee92ab5d-e84d-4027-aeee-0ea26da54e87"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 77.600001
+                    },
+                    "uuid": "452572f6-3f68-42ca-809b-7377fab2752d"
+                },
+                {
+                    "description": "Arc of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.250001,
+                        "y": 77.600001
+                    },
+                    "uuid": "a6bc6a5c-f763-4246-90a5-63f3b0f648c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "65c7911f-e8e0-4970-8c0d-de4ea3751820"
+                },
+                {
+                    "description": "PTH pad [<no net>] of SW101",
+                    "pos": {
+                        "x": 130.74,
+                        "y": 71.38
+                    },
+                    "uuid": "37154f15-5603-438c-87e6-02d6521da221"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "65c7911f-e8e0-4970-8c0d-de4ea3751820"
+                },
+                {
+                    "description": "PTH pad [<no net>] of SW101",
+                    "pos": {
+                        "x": 130.74,
+                        "y": 74.38
+                    },
+                    "uuid": "cf9d8c22-0019-4bfa-a425-aed23294e7d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "65c7911f-e8e0-4970-8c0d-de4ea3751820"
+                },
+                {
+                    "description": "Pad 4 [GND] of SW101 on B.Cu",
+                    "pos": {
+                        "x": 130.81,
+                        "y": 75.88
+                    },
+                    "uuid": "db592456-5d1f-4c25-a4d3-f1be13c9d5f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "65c7911f-e8e0-4970-8c0d-de4ea3751820"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of SW501",
+                    "pos": {
+                        "x": 131.07,
+                        "y": 64.12
+                    },
+                    "uuid": "23616150-7ca8-4c62-9a81-a76026f2f92b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "65c7911f-e8e0-4970-8c0d-de4ea3751820"
+                },
+                {
+                    "description": "PTH pad 5 [GND] of SW501",
+                    "pos": {
+                        "x": 131.07,
+                        "y": 68.42
+                    },
+                    "uuid": "edb35b25-cf43-4f81-b824-fdd152549d14"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module301 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "65c7911f-e8e0-4970-8c0d-de4ea3751820"
+                },
+                {
+                    "description": "Pad 5 [GND] of SW101 on B.Cu",
+                    "pos": {
+                        "x": 130.81,
+                        "y": 69.88
+                    },
+                    "uuid": "ebac18f2-e858-4dbe-b1c6-8ae158422848"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "d1806b6e-8ed7-48e9-bf05-78a2207721a4"
+                },
+                {
+                    "description": "PTH pad [<no net>] of SW101",
+                    "pos": {
+                        "x": 130.74,
+                        "y": 71.38
+                    },
+                    "uuid": "37154f15-5603-438c-87e6-02d6521da221"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "d1806b6e-8ed7-48e9-bf05-78a2207721a4"
+                },
+                {
+                    "description": "PTH pad [<no net>] of SW101",
+                    "pos": {
+                        "x": 130.74,
+                        "y": 74.38
+                    },
+                    "uuid": "cf9d8c22-0019-4bfa-a425-aed23294e7d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "d1806b6e-8ed7-48e9-bf05-78a2207721a4"
+                },
+                {
+                    "description": "Pad 4 [GND] of SW101 on B.Cu",
+                    "pos": {
+                        "x": 130.81,
+                        "y": 75.88
+                    },
+                    "uuid": "db592456-5d1f-4c25-a4d3-f1be13c9d5f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "d1806b6e-8ed7-48e9-bf05-78a2207721a4"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of SW501",
+                    "pos": {
+                        "x": 131.07,
+                        "y": 64.12
+                    },
+                    "uuid": "23616150-7ca8-4c62-9a81-a76026f2f92b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "d1806b6e-8ed7-48e9-bf05-78a2207721a4"
+                },
+                {
+                    "description": "PTH pad 5 [GND] of SW501",
+                    "pos": {
+                        "x": 131.07,
+                        "y": 68.42
+                    },
+                    "uuid": "edb35b25-cf43-4f81-b824-fdd152549d14"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Module302 on B.Silkscreen",
+                    "pos": {
+                        "x": 130.75,
+                        "y": 77.6
+                    },
+                    "uuid": "d1806b6e-8ed7-48e9-bf05-78a2207721a4"
+                },
+                {
+                    "description": "Pad 5 [GND] of SW101 on B.Cu",
+                    "pos": {
+                        "x": 130.81,
+                        "y": 69.88
+                    },
+                    "uuid": "ebac18f2-e858-4dbe-b1c6-8ae158422848"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBD221",
+                    "pos": {
+                        "x": 78.826325,
+                        "y": 79.7
+                    },
+                    "uuid": "e77d3529-2ff1-4cf9-84b8-358373f23ec3"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of H105",
+                    "pos": {
+                        "x": 78.15,
+                        "y": 81.35
+                    },
+                    "uuid": "9e3e3e88-dcad-4e11-ac40-1f45a9b7a1cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBAC4C",
+                    "pos": {
+                        "x": 126.35,
+                        "y": 78.052888
+                    },
+                    "uuid": "32defa47-b857-4b81-8e8d-a68fb8dd3341"
+                },
+                {
+                    "description": "NPTH pad of Module301",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 77.6
+                    },
+                    "uuid": "64acb3a9-c169-4664-b336-dea3b55de041"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of kibuzzard-67EBAC4C",
+                    "pos": {
+                        "x": 126.35,
+                        "y": 78.052888
+                    },
+                    "uuid": "32defa47-b857-4b81-8e8d-a68fb8dd3341"
+                },
+                {
+                    "description": "NPTH pad of Module302",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 77.6
+                    },
+                    "uuid": "79e4ed43-b7a2-4b37-82e9-812fd8bdff79"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}
