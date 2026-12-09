@@ -5,11 +5,12 @@ tooling. Consumed by **universal-netlist** and **pcb-lens** (as a git submodule 
 `test/fixtures`) for CI tests. See `README.md`; attribution in `NOTICE.md`.
 
 ## Structure
-- `kicad/` — 16 KiCad projects, deliberately diverse for **KiCad parser development**:
+- `kicad/` — 17 KiCad projects, deliberately diverse for **KiCad parser development**:
   flat → deep hierarchy (up to 24 sheets, depth 5), buses, global/hierarchical labels,
   power symbols, varied domains. Exactly one single-sheet design among the schematic fixtures
-  (no-hierarchy baseline). Three small single-sheet projects cover board formats: KiCad 4
-  (`sensact-inpext-kicad4`), KiCad 5 (`ir-thermometer-kicad5`) and a KiCad 10 `padstack`
+  (no-hierarchy baseline). Four small projects cover board formats: KiCad 4
+  (`sensact-inpext-kicad4`), KiCad 5 (`ir-thermometer-kicad5`, unrouted, and `ingame-hid-kicad5`,
+  routed with stored zone fill) and a KiCad 10 `padstack`
   (`wafer-space-cob-mezzanine`).
 - `altium/` — Altium `.PrjPcb`/`.SchDoc` designs.
 - `cadence/` — Cadence Allegro/CIS designs (+ exported `.dat`).
@@ -25,7 +26,11 @@ tooling. Consumed by **universal-netlist** and **pcb-lens** (as a git submodule 
 - **Only redistributable fixtures** (permissive / OSHW licenses). Add every new fixture to
   `NOTICE.md` (upstream URL + license + copyright). No unlicensed / all-rights-reserved files.
 - **Keep it small and curated.**
-- Prune non-design files (gerbers, 3D, production outputs) from KiCad fixtures.
+- Prune 3D models and production outputs a test does not read from KiCad fixtures.
+- A KiCad board fixture keeps KiCad's own plots of its board in `plots/` (Gerber, drill and position
+  files from `kicad-cli`, with the commands and the KiCad version in `plots/README.md`): they are the
+  reference a board reader is compared with. Films the upstream project published are kept in
+  `upstream-gerbers/` only where they draw the same board as the fixture's file.
 - universal-netlist/pcb-lens pull this via submodule; after changing fixtures, those repos'
   submodule pointers must be bumped (`git submodule update --remote`) to pick up the change.
 
