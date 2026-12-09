@@ -11,3 +11,5 @@ kicad-cli pcb export pos --format csv --units mm --side both --output kicad/wafe
 Every enabled layer is plotted. Zones are plotted as the board file stores them: `--check-zones` is not given, so nothing is refilled. Defaults apply to the options not given.
 
 kicad-cli writes a `.kicad_prl` file beside the board when it runs; delete it rather than commit it.
+
+The board sets some text in the font Audiowide, which the machine that made these plots does not have: kicad-cli drew that text in Verdana Regular. The films are no proof of how that text is drawn.

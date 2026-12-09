@@ -12,3 +12,5 @@ Only the twelve copper films, the outline film and the drill files are kept. Thi
 Zones are plotted as the board file stores them: `--check-zones` is not given, so nothing is refilled. Defaults apply to the options not given.
 
 kicad-cli writes a `.kicad_prl` file beside the board when it runs; delete it rather than commit it.
+
+The board sets some text in the font Lato, which the machine that made these plots does not have: kicad-cli drew that text in Verdana Bold. The films are no proof of how that text is drawn.
