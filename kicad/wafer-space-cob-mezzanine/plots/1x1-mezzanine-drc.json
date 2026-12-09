@@ -1,0 +1,1848 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "ignored_checks": [
+        {
+            "description": "Solder mask aperture bridges items with different nets",
+            "key": "solder_mask_bridge"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "1x1-mezzanine.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint U102",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 85.19
+                    },
+                    "uuid": "bf94420c-2334-4d65-aaea-aab6ad4baffd"
+                }
+            ],
+            "severity": "error",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint G***",
+                    "pos": {
+                        "x": 173.61,
+                        "y": 78.845
+                    },
+                    "uuid": "feff2a52-722b-4a51-b0a3-fb9919da10e3"
+                }
+            ],
+            "severity": "error",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint U101",
+                    "pos": {
+                        "x": 168.83,
+                        "y": 85.16
+                    },
+                    "uuid": "f98ff4a5-2fd5-4076-ae08-dcef4fd7b54d"
+                }
+            ],
+            "severity": "error",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'WaferSpace'",
+            "items": [
+                {
+                    "description": "Footprint U102",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 85.19
+                    },
+                    "uuid": "bf94420c-2334-4d65-aaea-aab6ad4baffd"
+                }
+            ],
+            "severity": "error",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'waferspace_pin1_silk' not found in library 'Symbol'",
+            "items": [
+                {
+                    "description": "Footprint G***",
+                    "pos": {
+                        "x": 173.61,
+                        "y": 78.845
+                    },
+                    "uuid": "feff2a52-722b-4a51-b0a3-fb9919da10e3"
+                }
+            ],
+            "severity": "error",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'C_0201_0603Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C106",
+                    "pos": {
+                        "x": 175.06,
+                        "y": 85.085
+                    },
+                    "uuid": "25318878-1019-48d4-8a38-6398c3941b16"
+                }
+            ],
+            "severity": "error",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0201_0603Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C108",
+                    "pos": {
+                        "x": 175.07,
+                        "y": 87.0
+                    },
+                    "uuid": "6b8bd4b4-e16d-405f-85e8-78b77ac2abfb"
+                }
+            ],
+            "severity": "error",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0201_0603Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C104",
+                    "pos": {
+                        "x": 175.07,
+                        "y": 82.5
+                    },
+                    "uuid": "b9004c18-d6e4-4e9d-9807-0c0913043c19"
+                }
+            ],
+            "severity": "error",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0201_0603Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C101",
+                    "pos": {
+                        "x": 162.58,
+                        "y": 90.735
+                    },
+                    "uuid": "c1bbc834-14fa-4567-a253-6734e265efcf"
+                }
+            ],
+            "severity": "error",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0201_0603Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C102",
+                    "pos": {
+                        "x": 175.08,
+                        "y": 79.995
+                    },
+                    "uuid": "c7fc0373-075c-4778-be76-809cf9fdf94a"
+                }
+            ],
+            "severity": "error",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0201_0603Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C107",
+                    "pos": {
+                        "x": 162.57,
+                        "y": 80.35
+                    },
+                    "uuid": "ce398b88-2d3a-4a97-bb03-634166ddcf2b"
+                }
+            ],
+            "severity": "error",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0201_0603Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C105",
+                    "pos": {
+                        "x": 162.57,
+                        "y": 85.155
+                    },
+                    "uuid": "d129573d-ca05-4f11-8600-5ce01b1cb418"
+                }
+            ],
+            "severity": "error",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0201_0603Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C103",
+                    "pos": {
+                        "x": 162.56,
+                        "y": 88.395
+                    },
+                    "uuid": "d26d15d6-55b7-4ab9-98b0-0d31cfcf0dd8"
+                }
+            ],
+            "severity": "error",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CONN-SMD_70P-P0.40_HCTL_HC-PBB40C-70DP-0.4V-02' not found in library 'Connector'",
+            "items": [
+                {
+                    "description": "Footprint U101",
+                    "pos": {
+                        "x": 168.83,
+                        "y": 85.16
+                    },
+                    "uuid": "f98ff4a5-2fd5-4076-ae08-dcef4fd7b54d"
+                }
+            ],
+            "severity": "error",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Text thickness out of range (TrueType font characters with insufficient stroke weight)",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                }
+            ],
+            "severity": "error",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text thickness out of range (TrueType font characters with insufficient stroke weight)",
+            "items": [
+                {
+                    "description": "PCB text 'wafer.space \nGF180MCU Run 1' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.64,
+                        "y": 85.68
+                    },
+                    "uuid": "24635af1-31a2-46e9-b3fa-1e0a898bebf6"
+                }
+            ],
+            "severity": "error",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.82,
+                        "y": 77.155
+                    },
+                    "uuid": "f4e2f640-ede4-4d14-a2d4-17852e1f5764"
+                },
+                {
+                    "description": "Pad 9 [GND] of U102 on F.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 80.49
+                    },
+                    "uuid": "169559b0-947d-4199-9d20-3417ff0baa2d"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.82,
+                        "y": 77.155
+                    },
+                    "uuid": "f4e2f640-ede4-4d14-a2d4-17852e1f5764"
+                },
+                {
+                    "description": "Pad 19 [GND] of U102 on F.Cu",
+                    "pos": {
+                        "x": 164.52,
+                        "y": 81.79
+                    },
+                    "uuid": "198cf730-ecc8-47af-98f2-2997d4b4794e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.82,
+                        "y": 77.155
+                    },
+                    "uuid": "f4e2f640-ede4-4d14-a2d4-17852e1f5764"
+                },
+                {
+                    "description": "Pad 27 [GND] of U102 on F.Cu",
+                    "pos": {
+                        "x": 164.52,
+                        "y": 84.99
+                    },
+                    "uuid": "38d73a08-0623-4abd-bdeb-31a0797c38b1"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.82,
+                        "y": 77.155
+                    },
+                    "uuid": "f4e2f640-ede4-4d14-a2d4-17852e1f5764"
+                },
+                {
+                    "description": "Pad 34 [GND] of U102 on F.Cu",
+                    "pos": {
+                        "x": 164.52,
+                        "y": 87.79
+                    },
+                    "uuid": "4618db0e-e918-4be3-9b51-bb5968a7abeb"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.82,
+                        "y": 77.155
+                    },
+                    "uuid": "f4e2f640-ede4-4d14-a2d4-17852e1f5764"
+                },
+                {
+                    "description": "Pad 36 [GND] of U102 on F.Cu",
+                    "pos": {
+                        "x": 164.52,
+                        "y": 88.59
+                    },
+                    "uuid": "6af5cc1a-9a9f-4e1b-aeec-fa2b5f12e94f"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.82,
+                        "y": 77.155
+                    },
+                    "uuid": "f4e2f640-ede4-4d14-a2d4-17852e1f5764"
+                },
+                {
+                    "description": "Pad 46 [GND] of U102 on F.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 89.89
+                    },
+                    "uuid": "0f83283a-e8b6-4f91-9598-3302961af860"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.82,
+                        "y": 77.155
+                    },
+                    "uuid": "f4e2f640-ede4-4d14-a2d4-17852e1f5764"
+                },
+                {
+                    "description": "Pad 57 [GND] of U102 on F.Cu",
+                    "pos": {
+                        "x": 173.12,
+                        "y": 88.19
+                    },
+                    "uuid": "f46e5e64-cd18-4883-b90e-0f01443f1568"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.82,
+                        "y": 77.155
+                    },
+                    "uuid": "f4e2f640-ede4-4d14-a2d4-17852e1f5764"
+                },
+                {
+                    "description": "Pad 63 [GND] of U102 on F.Cu",
+                    "pos": {
+                        "x": 173.12,
+                        "y": 85.79
+                    },
+                    "uuid": "274d8fca-37ab-4d88-8a1d-e88b8e75d796"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.82,
+                        "y": 77.155
+                    },
+                    "uuid": "f4e2f640-ede4-4d14-a2d4-17852e1f5764"
+                },
+                {
+                    "description": "Pad 73 [GND] of U102 on F.Cu",
+                    "pos": {
+                        "x": 173.12,
+                        "y": 81.79
+                    },
+                    "uuid": "f451f180-8532-4d4e-bb7a-9870696231b6"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 91.005
+                    },
+                    "uuid": "313b5f32-c115-4576-9205-98d43d9b8cb1"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 165.17,
+                        "y": 92.405
+                    },
+                    "uuid": "98370478-32f8-42f2-b2e4-649feb558b35"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_39] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 164.303002,
+                        "y": 91.171778
+                    },
+                    "uuid": "aaeb15fb-43e8-4c12-9090-a80b70847187"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_40] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 164.889805,
+                        "y": 91.338406
+                    },
+                    "uuid": "d7002862-1d2c-4a7d-8ca7-0570f6bb3ebb"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_41] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 165.424397,
+                        "y": 91.632199
+                    },
+                    "uuid": "9eaba177-412c-4d5e-b6bb-25c13bd84c0b"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_42] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 165.97,
+                        "y": 91.905
+                    },
+                    "uuid": "c09a5ea2-48c7-4b69-8e0b-cb6b2b7a38a2"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_43] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 166.524378,
+                        "y": 92.159497
+                    },
+                    "uuid": "554856ab-a05d-4dad-ae31-16fa539ec2da"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_38] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 164.157968,
+                        "y": 90.579268
+                    },
+                    "uuid": "d9126a35-1c09-4e5d-8073-8afc8badde44"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 92.355
+                    },
+                    "uuid": "139e2e35-9370-4f32-8d66-103c403f8cbf"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_44] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.12,
+                        "y": 91.955
+                    },
+                    "uuid": "387ec507-cf90-4481-8a6f-6849c3ac4392"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_46] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 169.47,
+                        "y": 91.955
+                    },
+                    "uuid": "4b961d1b-dccb-4b75-be9c-cc9ce0fa47dc"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_47] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.12,
+                        "y": 92.105
+                    },
+                    "uuid": "8afaeee6-ff3e-406f-9a39-5911c72c4bd5"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_48] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.737589,
+                        "y": 91.881213
+                    },
+                    "uuid": "74157c3e-aae3-43a1-a1ca-cef2b8b0349b"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_52] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 173.908369,
+                        "y": 90.897447
+                    },
+                    "uuid": "723b8c55-1c10-4be2-9848-586f1db61237"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 172.82,
+                        "y": 92.405
+                    },
+                    "uuid": "c396bba7-371b-40ec-9304-1bc4285a1b17"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_49] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 172.3,
+                        "y": 91.645
+                    },
+                    "uuid": "16b5f59e-eae0-48df-9bb4-14d2a1fe2846"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_50] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 172.898954,
+                        "y": 91.448378
+                    },
+                    "uuid": "65a7688d-a9a8-4cf8-a6d3-79434f43bc3e"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 163.82,
+                        "y": 90.69
+                    },
+                    "uuid": "89546fe7-f720-467a-86b5-4c6dddf5ec34"
+                },
+                {
+                    "description": "Via [/pad_51] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 173.501249,
+                        "y": 91.351712
+                    },
+                    "uuid": "2030b591-063b-43b6-bd5a-8ddeb29ea11f"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of G*** on F.Silkscreen",
+                    "pos": {
+                        "x": 172.520281,
+                        "y": 78.078882
+                    },
+                    "uuid": "7597c0fe-dc8a-4ccf-a0a8-94fbf1ef612c"
+                },
+                {
+                    "description": "Via [/pad_4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 172.17,
+                        "y": 78.405
+                    },
+                    "uuid": "7c9b9b9c-797c-470c-b057-149238d5c92b"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of G*** on F.Silkscreen",
+                    "pos": {
+                        "x": 174.454221,
+                        "y": 78.593517
+                    },
+                    "uuid": "2f670921-48c0-409c-b527-f24fa832b5b2"
+                },
+                {
+                    "description": "Via [/pad_0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 173.87,
+                        "y": 80.105
+                    },
+                    "uuid": "f1a5a3a7-dead-4e89-8e6e-fd5af3f1f4b1"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of G*** on F.Silkscreen",
+                    "pos": {
+                        "x": 173.589416,
+                        "y": 78.002788
+                    },
+                    "uuid": "de1c5456-d0e0-4b3c-9e1c-66b86a5de079"
+                },
+                {
+                    "description": "Via [/pad_3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 172.709817,
+                        "y": 78.810805
+                    },
+                    "uuid": "2aae2d50-55fa-4ac6-86f0-1f7afbe60ecd"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of G*** on F.Silkscreen",
+                    "pos": {
+                        "x": 173.589416,
+                        "y": 78.002788
+                    },
+                    "uuid": "de1c5456-d0e0-4b3c-9e1c-66b86a5de079"
+                },
+                {
+                    "description": "Via [/pad_2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 173.260039,
+                        "y": 79.074164
+                    },
+                    "uuid": "c8a35c2b-1ffd-406d-a078-e19ae9841691"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of G*** on F.Silkscreen",
+                    "pos": {
+                        "x": 173.876871,
+                        "y": 78.985052
+                    },
+                    "uuid": "54090ad1-1396-4913-9c16-5bedca167e79"
+                },
+                {
+                    "description": "Via [/pad_1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 173.677103,
+                        "y": 79.519316
+                    },
+                    "uuid": "98e0f5d6-132c-4ddf-907a-ac87e3a33272"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of G*** on F.Silkscreen",
+                    "pos": {
+                        "x": 173.228579,
+                        "y": 78.61201
+                    },
+                    "uuid": "bc36c20f-0e38-4c8d-8977-6c8823dfa6ef"
+                },
+                {
+                    "description": "Via [/pad_3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 172.709817,
+                        "y": 78.810805
+                    },
+                    "uuid": "2aae2d50-55fa-4ac6-86f0-1f7afbe60ecd"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of G*** on F.Silkscreen",
+                    "pos": {
+                        "x": 173.228579,
+                        "y": 78.61201
+                    },
+                    "uuid": "bc36c20f-0e38-4c8d-8977-6c8823dfa6ef"
+                },
+                {
+                    "description": "Via [/pad_2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 173.260039,
+                        "y": 79.074164
+                    },
+                    "uuid": "c8a35c2b-1ffd-406d-a078-e19ae9841691"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "PTH pad 78 [GND] of U102",
+                    "pos": {
+                        "x": 171.32,
+                        "y": 82.09
+                    },
+                    "uuid": "6b894a98-70e8-488d-a9d4-f462e5b16207"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "PTH pad 77 [GND] of U102",
+                    "pos": {
+                        "x": 171.32,
+                        "y": 85.19
+                    },
+                    "uuid": "b8043981-cc09-424f-9498-744dc7e6ef06"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [/pad_65] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 172.09,
+                        "y": 84.17
+                    },
+                    "uuid": "cb549b49-a8fa-47c5-a706-5449ab541795"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 172.07,
+                        "y": 85.805
+                    },
+                    "uuid": "7cbc651a-4ed7-48e7-a053-89b3e816e256"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "PTH pad 76 [GND] of U102",
+                    "pos": {
+                        "x": 171.32,
+                        "y": 88.29
+                    },
+                    "uuid": "e278551a-9053-4e39-9417-42979cf2335f"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [/pad_67] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 172.2,
+                        "y": 83.28
+                    },
+                    "uuid": "756eaa66-c91e-4664-a954-d581854a1441"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [/pad_69] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 173.995192,
+                        "y": 82.929538
+                    },
+                    "uuid": "35370d14-80d2-46a5-9ac1-334e0e3be859"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [/pad_68] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 174.418944,
+                        "y": 83.318204
+                    },
+                    "uuid": "cc8b6485-bd14-492f-a872-03d80adb3238"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [/pad_66] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 174.07,
+                        "y": 83.92
+                    },
+                    "uuid": "9272a8a8-afb6-4194-a19b-f5cb35794a77"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [/pad_64] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 174.305516,
+                        "y": 84.444558
+                    },
+                    "uuid": "f3c76b78-7ee1-4071-ad02-58f5ece0bb8c"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [/pad_61] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 174.121073,
+                        "y": 86.262214
+                    },
+                    "uuid": "367131d0-f7b3-4260-bd7c-43aa21924a84"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [/pad_55] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 174.33734,
+                        "y": 88.835704
+                    },
+                    "uuid": "1fda8bb2-5cb0-4313-87e5-86480cdfe3a5"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 174.14,
+                        "y": 88.245
+                    },
+                    "uuid": "1d3ac0d4-ea62-467a-a467-a4556e4deebf"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [/pad_54] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 174.044446,
+                        "y": 89.330518
+                    },
+                    "uuid": "c92cab58-8d54-4d16-8b06-548c62659307"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '70 PIN MEZZANINE\n74 PIN PADRING\nVERSION: TT01' on B.Silkscreen",
+                    "pos": {
+                        "x": 174.84,
+                        "y": 85.41
+                    },
+                    "uuid": "d0fbcc3d-db1a-4fe9-a3b0-dd5056bd9ad1"
+                },
+                {
+                    "description": "Via [/pad_53] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 174.02,
+                        "y": 89.905
+                    },
+                    "uuid": "e5e66268-4017-493c-8b9b-56813a4de08e"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U101 on B.Silkscreen",
+                    "pos": {
+                        "x": 168.576,
+                        "y": 80.08
+                    },
+                    "uuid": "1b685fa5-6f74-4b50-b8eb-1b9adb291d7a"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 82.795
+                    },
+                    "uuid": "3b5a4189-cb1a-4f5b-a666-9ad0f01ab45e"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U101 on B.Silkscreen",
+                    "pos": {
+                        "x": 168.576,
+                        "y": 80.08
+                    },
+                    "uuid": "1b685fa5-6f74-4b50-b8eb-1b9adb291d7a"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 81.455
+                    },
+                    "uuid": "b2b7aa65-6e2f-4ba7-a502-c43424539986"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U101 on B.Silkscreen",
+                    "pos": {
+                        "x": 168.576,
+                        "y": 82.747
+                    },
+                    "uuid": "e3e23a66-e99c-4c50-95c0-fb9fe9ff904c"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 82.795
+                    },
+                    "uuid": "3b5a4189-cb1a-4f5b-a666-9ad0f01ab45e"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U101 on B.Silkscreen",
+                    "pos": {
+                        "x": 169.084,
+                        "y": 82.747
+                    },
+                    "uuid": "921ef526-82ad-4aa7-b43d-5596b595b088"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 82.795
+                    },
+                    "uuid": "3b5a4189-cb1a-4f5b-a666-9ad0f01ab45e"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U101 on B.Silkscreen",
+                    "pos": {
+                        "x": 169.084,
+                        "y": 82.747
+                    },
+                    "uuid": "921ef526-82ad-4aa7-b43d-5596b595b088"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 81.455
+                    },
+                    "uuid": "b2b7aa65-6e2f-4ba7-a502-c43424539986"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'wafer.space \nGF180MCU Run 1' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.64,
+                        "y": 85.68
+                    },
+                    "uuid": "24635af1-31a2-46e9-b3fa-1e0a898bebf6"
+                },
+                {
+                    "description": "PTH pad 79 [GND] of U102",
+                    "pos": {
+                        "x": 166.32,
+                        "y": 82.09
+                    },
+                    "uuid": "df905a1a-62f0-4acf-b23c-a629484b6cb8"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'wafer.space \nGF180MCU Run 1' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.64,
+                        "y": 85.68
+                    },
+                    "uuid": "24635af1-31a2-46e9-b3fa-1e0a898bebf6"
+                },
+                {
+                    "description": "Via [/pad_21] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 165.57,
+                        "y": 83.213
+                    },
+                    "uuid": "139c865b-b952-4c64-a87e-63099b499cea"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'wafer.space \nGF180MCU Run 1' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.64,
+                        "y": 85.68
+                    },
+                    "uuid": "24635af1-31a2-46e9-b3fa-1e0a898bebf6"
+                },
+                {
+                    "description": "Via [/pad_23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 165.57,
+                        "y": 84.083
+                    },
+                    "uuid": "c9b57ac7-e5a4-442f-89a8-770fdfe4b0c5"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'wafer.space \nGF180MCU Run 1' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.64,
+                        "y": 85.68
+                    },
+                    "uuid": "24635af1-31a2-46e9-b3fa-1e0a898bebf6"
+                },
+                {
+                    "description": "PTH pad 80 [GND] of U102",
+                    "pos": {
+                        "x": 166.32,
+                        "y": 85.19
+                    },
+                    "uuid": "b15e3fc0-3852-4fc6-b843-d2a4875c259e"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'wafer.space \nGF180MCU Run 1' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.64,
+                        "y": 85.68
+                    },
+                    "uuid": "24635af1-31a2-46e9-b3fa-1e0a898bebf6"
+                },
+                {
+                    "description": "Via [/pad_27] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 165.57,
+                        "y": 85.39
+                    },
+                    "uuid": "55c140c0-8614-4f2f-ad6e-281b71e91706"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'wafer.space \nGF180MCU Run 1' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.64,
+                        "y": 85.68
+                    },
+                    "uuid": "24635af1-31a2-46e9-b3fa-1e0a898bebf6"
+                },
+                {
+                    "description": "Via [/pad_29] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 165.57,
+                        "y": 86.312
+                    },
+                    "uuid": "0727fc09-6f68-4cdc-807e-da0c95a9b447"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'wafer.space \nGF180MCU Run 1' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.64,
+                        "y": 85.68
+                    },
+                    "uuid": "24635af1-31a2-46e9-b3fa-1e0a898bebf6"
+                },
+                {
+                    "description": "Via [/pad_31] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 165.43,
+                        "y": 87.2
+                    },
+                    "uuid": "64bf0d47-49f4-4d8d-90c1-83d1938a631e"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'wafer.space \nGF180MCU Run 1' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.64,
+                        "y": 85.68
+                    },
+                    "uuid": "24635af1-31a2-46e9-b3fa-1e0a898bebf6"
+                },
+                {
+                    "description": "PTH pad 81 [GND] of U102",
+                    "pos": {
+                        "x": 166.32,
+                        "y": 88.29
+                    },
+                    "uuid": "3db0d10c-441f-4119-bb50-e9184f1117f9"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U101 on B.Silkscreen",
+                    "pos": {
+                        "x": 168.576,
+                        "y": 87.637
+                    },
+                    "uuid": "33be1be8-7d19-4800-9dec-5ed096086870"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 87.525
+                    },
+                    "uuid": "ac96decf-6583-4334-8316-6882e21144d6"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U101 on B.Silkscreen",
+                    "pos": {
+                        "x": 168.576,
+                        "y": 87.637
+                    },
+                    "uuid": "33be1be8-7d19-4800-9dec-5ed096086870"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.25,
+                        "y": 88.255
+                    },
+                    "uuid": "b0e59328-b66c-4e90-ad28-ab1a922f52ef"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U101 on B.Silkscreen",
+                    "pos": {
+                        "x": 169.084,
+                        "y": 87.637
+                    },
+                    "uuid": "0cb9188f-d5f8-4538-94fb-6dc0fec7eb47"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 87.525
+                    },
+                    "uuid": "ac96decf-6583-4334-8316-6882e21144d6"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U101 on B.Silkscreen",
+                    "pos": {
+                        "x": 169.084,
+                        "y": 90.303
+                    },
+                    "uuid": "37f7d682-71ac-46bd-b45a-6366fcf440a6"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 169.34,
+                        "y": 88.255
+                    },
+                    "uuid": "176987bc-8530-4569-961d-c34331bf08ae"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U101 on B.Silkscreen",
+                    "pos": {
+                        "x": 169.084,
+                        "y": 90.303
+                    },
+                    "uuid": "37f7d682-71ac-46bd-b45a-6366fcf440a6"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 87.525
+                    },
+                    "uuid": "ac96decf-6583-4334-8316-6882e21144d6"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'wafer.space \nGF180MCU Run 1' on B.Silkscreen",
+                    "pos": {
+                        "x": 166.64,
+                        "y": 85.68
+                    },
+                    "uuid": "24635af1-31a2-46e9-b3fa-1e0a898bebf6"
+                },
+                {
+                    "description": "Via [/pad_41] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 165.424397,
+                        "y": 91.632199
+                    },
+                    "uuid": "9eaba177-412c-4d5e-b6bb-25c13bd84c0b"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint U102",
+                    "pos": {
+                        "x": 168.82,
+                        "y": 85.19
+                    },
+                    "uuid": "bf94420c-2334-4d65-aaea-aab6ad4baffd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        }
+    ]
+}

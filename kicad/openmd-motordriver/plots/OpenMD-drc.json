@@ -1,0 +1,4905 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Solder mask aperture bridges items with different nets",
+            "key": "solder_mask_bridge"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Padstack is questionable",
+            "key": "padstack"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint doesn't match copy in library",
+            "key": "lib_footprint_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "OpenMD.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [/V_{MOTOR}] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 129.646,
+                        "y": 112.57
+                    },
+                    "uuid": "31edf56a-3987-4100-aa9e-035cc3d1f12a"
+                },
+                {
+                    "description": "Zone [/V_{MOTOR}] on F.Cu, B.Cu and 4 more, priority 1",
+                    "pos": {
+                        "x": 133.522,
+                        "y": 114.806
+                    },
+                    "uuid": "0e891588-09d8-4569-9a6c-66eeb4504c2d"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [/V_{MOTOR}] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 135.246131,
+                        "y": 82.82
+                    },
+                    "uuid": "6170583b-fa4b-4af2-abb8-8b65d08ab136"
+                },
+                {
+                    "description": "Zone [/V_{MOTOR}] on F.Cu, B.Cu and 4 more, priority 1",
+                    "pos": {
+                        "x": 133.425325,
+                        "y": 84.963089
+                    },
+                    "uuid": "7911df88-f6b2-48ec-afe4-84c10d3c5c0e"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [/V_{MOTOR}] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 129.296,
+                        "y": 97.92
+                    },
+                    "uuid": "c8cffdd6-75f0-4951-b415-93e7b44539ab"
+                },
+                {
+                    "description": "Zone [/V_{MOTOR}] on F.Cu, B.Cu and 4 more, priority 1",
+                    "pos": {
+                        "x": 133.426,
+                        "y": 100.134
+                    },
+                    "uuid": "8b5835fc-7204-4521-8a71-e343d2cbfa08"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C116",
+                    "pos": {
+                        "x": 133.496,
+                        "y": 96.07
+                    },
+                    "uuid": "011f6add-b36b-4ff4-bfb0-5728f7af8fb3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C25",
+                    "pos": {
+                        "x": 140.796,
+                        "y": 96.07
+                    },
+                    "uuid": "0347c388-5f36-431d-8ffb-1ef6e9adfa5e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R42",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 104.82
+                    },
+                    "uuid": "0b22bf21-9990-4e18-b2d6-442a71783752"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C112",
+                    "pos": {
+                        "x": 131.196,
+                        "y": 80.92
+                    },
+                    "uuid": "0bc5f624-2405-4c95-8e99-517f180c3973"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C110",
+                    "pos": {
+                        "x": 135.996,
+                        "y": 80.92
+                    },
+                    "uuid": "0d2c5d3a-9837-44b4-9323-d53e9b96f208"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 133.121,
+                        "y": 88.209
+                    },
+                    "uuid": "130a3299-d462-4d74-b637-713849bd7ce1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D16",
+                    "pos": {
+                        "x": 127.996,
+                        "y": 103.62
+                    },
+                    "uuid": "13eacdeb-6aa0-49f4-ad82-c324a8cc6b8c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 133.096,
+                        "y": 115.62
+                    },
+                    "uuid": "183caef0-f8ec-44dd-b868-c23417ff6033"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C10",
+                    "pos": {
+                        "x": 138.396,
+                        "y": 96.07
+                    },
+                    "uuid": "18fc1c03-e40f-4968-a98a-c51de16dec05"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D30",
+                    "pos": {
+                        "x": 132.596,
+                        "y": 90.82
+                    },
+                    "uuid": "19fa856d-0efe-42e7-844f-c695570a2e92"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D27",
+                    "pos": {
+                        "x": 132.296,
+                        "y": 83.02
+                    },
+                    "uuid": "1c8a787d-fc2c-4212-8d66-99ee8a206cd7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R29",
+                    "pos": {
+                        "x": 148.954,
+                        "y": 117.541
+                    },
+                    "uuid": "1d6993d3-2596-4939-adf2-9b73669cf404"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C45",
+                    "pos": {
+                        "x": 130.496,
+                        "y": 115.42
+                    },
+                    "uuid": "22e8d7ff-6de4-442d-bdef-7b54216a855c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C123",
+                    "pos": {
+                        "x": 136.296,
+                        "y": 110.72
+                    },
+                    "uuid": "23bc9db8-f41c-4b23-9020-4b2f737dc899"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C55",
+                    "pos": {
+                        "x": 141.096,
+                        "y": 110.72
+                    },
+                    "uuid": "23eaee07-a20b-4797-8b1f-a85261d6bb97"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C61",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 100.92
+                    },
+                    "uuid": "24610e1d-e8c2-42b9-8741-f82e2c905d86"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C73",
+                    "pos": {
+                        "x": 144.396,
+                        "y": 80.92
+                    },
+                    "uuid": "2baa1930-76db-497b-b30b-62f71e4ab43b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R26",
+                    "pos": {
+                        "x": 148.954,
+                        "y": 102.936
+                    },
+                    "uuid": "2ca91517-0628-4579-b057-f42c3d86c4a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C118",
+                    "pos": {
+                        "x": 133.596,
+                        "y": 80.945
+                    },
+                    "uuid": "2f74ea89-aaed-456d-98f7-52da1cbe3760"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D15",
+                    "pos": {
+                        "x": 128.296,
+                        "y": 88.22
+                    },
+                    "uuid": "32538bdc-5788-4ade-b767-253bc6e0d005"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 132.496,
+                        "y": 84.209
+                    },
+                    "uuid": "32ff7e37-5a7c-4ef2-a7b4-ebb9bbb4c3db"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 133.096,
+                        "y": 118.02
+                    },
+                    "uuid": "3ae8870e-8138-4570-85fb-a7e3beaa704b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R40",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 114.02
+                    },
+                    "uuid": "3f6691dc-afa4-46bf-bcd5-b3487db8700d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C74",
+                    "pos": {
+                        "x": 143.196,
+                        "y": 96.07
+                    },
+                    "uuid": "3f66de68-8fec-4894-adf3-ce2612f504e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D9",
+                    "pos": {
+                        "x": 166.646,
+                        "y": 111.82
+                    },
+                    "uuid": "3f76df1a-ce8d-40a6-8c4c-3562767b9e33"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C46",
+                    "pos": {
+                        "x": 146.796,
+                        "y": 80.92
+                    },
+                    "uuid": "41234066-7888-4c28-8618-92ced37bc97b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C60",
+                    "pos": {
+                        "x": 147.096,
+                        "y": 110.72
+                    },
+                    "uuid": "42588e2b-1342-4ade-8b4c-14ae61adfd2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 131.396,
+                        "y": 117.12
+                    },
+                    "uuid": "42afa6a8-0e76-41c9-83f3-b04768386e33"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D14",
+                    "pos": {
+                        "x": 128.296,
+                        "y": 117.72
+                    },
+                    "uuid": "477bab3d-517d-4e17-a301-e810be97c0a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C17",
+                    "pos": {
+                        "x": 139.896,
+                        "y": 110.72
+                    },
+                    "uuid": "4f3082f2-46b2-4257-8ade-aabfe4c258b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C121",
+                    "pos": {
+                        "x": 134.796,
+                        "y": 80.92
+                    },
+                    "uuid": "5105f0bf-a18a-4ccd-8674-66d50f5d006d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint Q3",
+                    "pos": {
+                        "x": 136.921,
+                        "y": 120.72
+                    },
+                    "uuid": "513d6327-93e9-46bd-b31b-4d94dfa33edb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 132.596,
+                        "y": 104.909
+                    },
+                    "uuid": "57e1865c-5cd0-44ca-8c73-c9bc77b21240"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R39",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 99.42
+                    },
+                    "uuid": "5c28151d-34d8-454b-bb1d-e19f660f257d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C38",
+                    "pos": {
+                        "x": 130.676,
+                        "y": 89.009
+                    },
+                    "uuid": "5db50f8b-4a8b-4a9d-a315-e3d164407684"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R23",
+                    "pos": {
+                        "x": 148.9955,
+                        "y": 87.696
+                    },
+                    "uuid": "5dc4e536-e9d4-402e-a84e-8a8f4fea389e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C66",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 115.52
+                    },
+                    "uuid": "60a8fd5c-c757-42c6-b4a4-04d1e970c115"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C48",
+                    "pos": {
+                        "x": 145.596,
+                        "y": 80.92
+                    },
+                    "uuid": "6153a409-7584-482e-94f9-f37517b26aec"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C40",
+                    "pos": {
+                        "x": 130.696,
+                        "y": 105.209
+                    },
+                    "uuid": "616ca322-72a4-4281-b44f-17ffbd6327ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C53",
+                    "pos": {
+                        "x": 145.596,
+                        "y": 96.07
+                    },
+                    "uuid": "62bb62cc-3120-414a-ad6d-4aa53b866bd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C43",
+                    "pos": {
+                        "x": 130.696,
+                        "y": 119.809
+                    },
+                    "uuid": "6ccc3d2e-13a6-4c07-8c8d-bdcb6a6518b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C122",
+                    "pos": {
+                        "x": 134.796,
+                        "y": 96.07
+                    },
+                    "uuid": "6cd2d7c4-a057-4b60-8e3a-dc367a3159e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C20",
+                    "pos": {
+                        "x": 143.196,
+                        "y": 80.92
+                    },
+                    "uuid": "6d7625c2-3218-4a62-af0c-9b5a23413599"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C113",
+                    "pos": {
+                        "x": 135.996,
+                        "y": 96.07
+                    },
+                    "uuid": "6f012022-f51b-467a-8e8a-0645d48d2998"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C33",
+                    "pos": {
+                        "x": 137.196,
+                        "y": 96.07
+                    },
+                    "uuid": "73d578ef-4b97-4115-89d8-1a465992b72e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C120",
+                    "pos": {
+                        "x": 135.096,
+                        "y": 110.745
+                    },
+                    "uuid": "7535dfb6-ff60-45a1-b3f2-cc94d3866108"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 132.596,
+                        "y": 114.12
+                    },
+                    "uuid": "75ceb5b3-2870-4384-88c2-f0214501848d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 141.996,
+                        "y": 80.92
+                    },
+                    "uuid": "78f1f949-b27d-4fd6-bf89-69723e084be9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 131.396,
+                        "y": 102.52
+                    },
+                    "uuid": "79f52600-572d-4f25-9374-a3d7f9ef2a9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C39",
+                    "pos": {
+                        "x": 130.496,
+                        "y": 85.609
+                    },
+                    "uuid": "7b7ebcd2-0e24-4046-8662-b3ca5cbecede"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D28",
+                    "pos": {
+                        "x": 132.496,
+                        "y": 98.27
+                    },
+                    "uuid": "82c21f6d-d107-4e60-9c57-e52e2a5e09e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C44",
+                    "pos": {
+                        "x": 130.696,
+                        "y": 118.809
+                    },
+                    "uuid": "839678a1-2d5b-447f-8384-0e270dd20892"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint Q2",
+                    "pos": {
+                        "x": 136.921,
+                        "y": 106.12
+                    },
+                    "uuid": "84784068-8cdd-4064-bfed-5867b9909234"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 132.596,
+                        "y": 89.67
+                    },
+                    "uuid": "85b1544f-cb6e-4dee-868c-45dd0b9f21ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C115",
+                    "pos": {
+                        "x": 132.396,
+                        "y": 80.92
+                    },
+                    "uuid": "8713d6ed-fbce-468e-b5ef-af57bc2de087"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 139.596,
+                        "y": 96.07
+                    },
+                    "uuid": "88b66e63-168a-458e-a2cf-312ff15e9cc3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint Q5",
+                    "pos": {
+                        "x": 136.896,
+                        "y": 100.72
+                    },
+                    "uuid": "899d7b22-4bf6-43a2-a237-c156908f6956"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint G***",
+                    "pos": {
+                        "x": 106.896,
+                        "y": 107.32
+                    },
+                    "uuid": "8a27f4da-b43a-45e9-a3ed-83922278585e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 131.421,
+                        "y": 87.32
+                    },
+                    "uuid": "8a9f7614-aad8-49f8-a9dc-78ae13fc5398"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C114",
+                    "pos": {
+                        "x": 133.896,
+                        "y": 110.745
+                    },
+                    "uuid": "8e10136d-4674-4e89-8581-8a82fa04537d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C50",
+                    "pos": {
+                        "x": 144.396,
+                        "y": 96.07
+                    },
+                    "uuid": "924817df-0c22-439b-a5fb-7129bd6156d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C77",
+                    "pos": {
+                        "x": 103.996,
+                        "y": 93.17
+                    },
+                    "uuid": "962acfc0-812c-4a5b-b160-0773a7758c6a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R43",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 119.42
+                    },
+                    "uuid": "9876a2db-9987-407e-8b42-3057f558babc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C83",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 91.12
+                    },
+                    "uuid": "98b1f382-6ce2-4f1e-bb9f-744e7dd9a5f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C109",
+                    "pos": {
+                        "x": 131.096,
+                        "y": 96.02
+                    },
+                    "uuid": "99432972-7c2b-45b8-9343-d252e76fbbee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R34",
+                    "pos": {
+                        "x": 103.996,
+                        "y": 94.12
+                    },
+                    "uuid": "a299a3cf-7322-43c9-aa23-92f9f5941e3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C41",
+                    "pos": {
+                        "x": 130.696,
+                        "y": 104.209
+                    },
+                    "uuid": "a3bd4cfa-8c80-4bf9-b1cb-1cbe958e0f85"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C30",
+                    "pos": {
+                        "x": 137.196,
+                        "y": 80.92
+                    },
+                    "uuid": "a61d6fc2-b836-4a1c-9b99-844c7ed6c041"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C36",
+                    "pos": {
+                        "x": 137.496,
+                        "y": 110.72
+                    },
+                    "uuid": "a9b6cade-1249-46e6-9ead-51bce11ae396"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 136.921,
+                        "y": 90.92
+                    },
+                    "uuid": "a9bd8ad3-4976-44ef-94f3-7ca009079c57"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C42",
+                    "pos": {
+                        "x": 130.496,
+                        "y": 100.809
+                    },
+                    "uuid": "adedb71c-5323-40ad-90dc-fba8463fca58"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D17",
+                    "pos": {
+                        "x": 128.296,
+                        "y": 118.72
+                    },
+                    "uuid": "afb68556-78d8-4a29-aaeb-18f4cffe9fe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D31",
+                    "pos": {
+                        "x": 132.546,
+                        "y": 106.17
+                    },
+                    "uuid": "b091986e-5e2f-42a1-b949-787c4c9eed86"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D29",
+                    "pos": {
+                        "x": 132.596,
+                        "y": 112.92
+                    },
+                    "uuid": "b273820a-e361-48db-b30f-075271219677"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C56",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 85.82
+                    },
+                    "uuid": "b3709f03-4407-4687-a7df-cf88f7a5a908"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D13",
+                    "pos": {
+                        "x": 127.996,
+                        "y": 102.62
+                    },
+                    "uuid": "b42f52ff-dd4c-4d19-9697-be4babf6277d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C70",
+                    "pos": {
+                        "x": 141.996,
+                        "y": 96.07
+                    },
+                    "uuid": "b4662324-237b-482b-a90b-9454538fc494"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 133.121,
+                        "y": 85.72
+                    },
+                    "uuid": "b5c55e9f-2a1c-4fc7-88fe-73d8e2eaf4ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint Q4",
+                    "pos": {
+                        "x": 136.921,
+                        "y": 85.52
+                    },
+                    "uuid": "b9d073d5-ea3b-43c9-a4e4-60460f675f95"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C71",
+                    "pos": {
+                        "x": 145.896,
+                        "y": 110.72
+                    },
+                    "uuid": "be588039-29c1-4c96-b98d-1276cc506895"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C117",
+                    "pos": {
+                        "x": 132.696,
+                        "y": 110.72
+                    },
+                    "uuid": "c1d8f9bd-f57c-4aa9-9894-2b677f3efc01"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 139.596,
+                        "y": 80.92
+                    },
+                    "uuid": "c67b6f0d-bf5d-4e7a-971f-df88f5965c0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint TH1",
+                    "pos": {
+                        "x": 130.696,
+                        "y": 106.17
+                    },
+                    "uuid": "cabcfef6-3925-4f13-a60f-2d45740f7ffa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 138.396,
+                        "y": 80.92
+                    },
+                    "uuid": "cc60e3f9-6eab-4fff-b0c3-92e6226b78e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C37",
+                    "pos": {
+                        "x": 130.696,
+                        "y": 90.009
+                    },
+                    "uuid": "cc6712e6-67b2-4bac-9dd3-dbdf7eca4ed5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C72",
+                    "pos": {
+                        "x": 143.496,
+                        "y": 110.72
+                    },
+                    "uuid": "cccc7d8f-e2f8-4c02-aa24-7a5100192eb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R38",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 84.32
+                    },
+                    "uuid": "cd97db52-ca70-4267-823e-4917ed39eb46"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint Q6",
+                    "pos": {
+                        "x": 136.921,
+                        "y": 115.32
+                    },
+                    "uuid": "cddd1091-8580-4ab5-9833-461b1feb416e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C13",
+                    "pos": {
+                        "x": 138.696,
+                        "y": 110.72
+                    },
+                    "uuid": "d0ad5f6e-8a9c-4b17-8c82-03441bb5c2e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C75",
+                    "pos": {
+                        "x": 144.696,
+                        "y": 110.72
+                    },
+                    "uuid": "d3be5e79-8717-4d87-ae95-f0c32d38021e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 133.0913,
+                        "y": 103.409
+                    },
+                    "uuid": "d7999b03-8270-440d-a93c-82d386d31726"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 132.596,
+                        "y": 99.409
+                    },
+                    "uuid": "d7b03dc3-56c3-4b53-a2a8-7077c45ae21a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R41",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 89.62
+                    },
+                    "uuid": "db387d11-96ec-4311-bbe5-f4f9a4569938"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C119",
+                    "pos": {
+                        "x": 132.296,
+                        "y": 96.02
+                    },
+                    "uuid": "dc7d2796-3e97-4559-a807-c10204dc826d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D12",
+                    "pos": {
+                        "x": 128.296,
+                        "y": 87.22
+                    },
+                    "uuid": "dd501fc8-0e64-4956-bf42-7723c5f2b5cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D8",
+                    "pos": {
+                        "x": 166.646,
+                        "y": 96.82
+                    },
+                    "uuid": "dda30baa-0496-4d52-b132-f6802acc6930"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C51",
+                    "pos": {
+                        "x": 146.796,
+                        "y": 96.07
+                    },
+                    "uuid": "e64c563c-60b5-4852-abe6-92c2f58fd668"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C84",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 106.32
+                    },
+                    "uuid": "e9f956c9-26ee-45c1-a432-32804b197e5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 133.096,
+                        "y": 100.909
+                    },
+                    "uuid": "ece3a0c8-2cc7-4a13-9aa9-8880e748f6fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C58",
+                    "pos": {
+                        "x": 142.296,
+                        "y": 110.72
+                    },
+                    "uuid": "ee7fd94b-e818-4596-88eb-b0605594c53b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D7",
+                    "pos": {
+                        "x": 166.646,
+                        "y": 94.07
+                    },
+                    "uuid": "efbebdea-89cb-4835-b9c1-1ad49f0b6bef"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C111",
+                    "pos": {
+                        "x": 131.496,
+                        "y": 110.72
+                    },
+                    "uuid": "f1bb878a-46f9-4b2c-8ab4-f1496882aa2b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D32",
+                    "pos": {
+                        "x": 132.546,
+                        "y": 120.62
+                    },
+                    "uuid": "f2486af4-ac07-45e7-ace1-e8a3683d2026"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R12",
+                    "pos": {
+                        "x": 132.596,
+                        "y": 119.42
+                    },
+                    "uuid": "f4afb21a-6a0e-49ad-b4ed-84f204511b3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C85",
+                    "pos": {
+                        "x": 141.696,
+                        "y": 120.92
+                    },
+                    "uuid": "f6197f15-2d58-4fd9-bff8-e1f94a18e95d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C22",
+                    "pos": {
+                        "x": 140.796,
+                        "y": 80.92
+                    },
+                    "uuid": "fda0d2c2-9b40-419c-82d2-e7bfc49c216b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C67",
+                    "pos": {
+                        "x": 147.996,
+                        "y": 85.52
+                    },
+                    "uuid": "008f16a8-cfad-4e2a-9943-f64b6c70bd22"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C106",
+                    "pos": {
+                        "x": 123.996,
+                        "y": 120.52
+                    },
+                    "uuid": "055bbdfb-473e-4422-9e0c-c184a779d13f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C18",
+                    "pos": {
+                        "x": 123.996,
+                        "y": 103.12
+                    },
+                    "uuid": "07c2078e-98c5-4a51-8a15-676d3f3e0422"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 116.596,
+                        "y": 105.22
+                    },
+                    "uuid": "0bf28aa9-898b-4eaa-937f-6ac81538b401"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C95",
+                    "pos": {
+                        "x": 149.996,
+                        "y": 100.82
+                    },
+                    "uuid": "0d62b90e-ecf5-47fa-a877-e9bab4bef143"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C104",
+                    "pos": {
+                        "x": 128.796,
+                        "y": 111.32
+                    },
+                    "uuid": "110df059-9462-4605-aef7-db14a211a7ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C27",
+                    "pos": {
+                        "x": 123.996,
+                        "y": 100.22
+                    },
+                    "uuid": "18027b4e-7995-4de7-94f1-c529f1ae5880"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 110.646,
+                        "y": 107.57
+                    },
+                    "uuid": "192353e3-fdb0-4222-89e2-8a1ece0dffd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C81",
+                    "pos": {
+                        "x": 131.596,
+                        "y": 81.32
+                    },
+                    "uuid": "2046e79e-c042-4967-b160-cb99e68fc13a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 123.996,
+                        "y": 111.82
+                    },
+                    "uuid": "2266fd8a-ac8b-4166-8916-2e782efe7140"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint D19",
+                    "pos": {
+                        "x": 108.696,
+                        "y": 97.57
+                    },
+                    "uuid": "2344db6c-43c3-4279-a102-3d1b7d59d41e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C94",
+                    "pos": {
+                        "x": 140.396,
+                        "y": 96.82
+                    },
+                    "uuid": "24ef10ad-ea63-4682-bfa0-ca2885dce5fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 119.896,
+                        "y": 102.32
+                    },
+                    "uuid": "28c479c9-67f6-42ec-b750-664cbcb0ee35"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 146.096,
+                        "y": 81.32
+                    },
+                    "uuid": "2b2a1644-cef4-437d-aadf-0d56dd6644a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C57",
+                    "pos": {
+                        "x": 149.496,
+                        "y": 122.92
+                    },
+                    "uuid": "2d051173-ea4a-44c2-bf36-8078c4dd25f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C35",
+                    "pos": {
+                        "x": 132.196,
+                        "y": 118.07
+                    },
+                    "uuid": "2eb2f03a-7506-4528-9121-036e902324f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C29",
+                    "pos": {
+                        "x": 129.296,
+                        "y": 103.32
+                    },
+                    "uuid": "30fb375e-0f47-4e74-b2d4-d1cee9a80a10"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C91",
+                    "pos": {
+                        "x": 137.496,
+                        "y": 111.32
+                    },
+                    "uuid": "3619caa7-de44-47f8-9b37-a14ea84bb820"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint U8",
+                    "pos": {
+                        "x": 148.996,
+                        "y": 90.72
+                    },
+                    "uuid": "3cb35677-2274-4f8e-a897-89acf20319dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C69",
+                    "pos": {
+                        "x": 147.996,
+                        "y": 115.52
+                    },
+                    "uuid": "4038f809-3bf9-490e-9d9e-33fc82a1f967"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C103",
+                    "pos": {
+                        "x": 114.896,
+                        "y": 97.57
+                    },
+                    "uuid": "415d3481-d910-4655-9e06-3768a4cf5765"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 119.036,
+                        "y": 109.42
+                    },
+                    "uuid": "45e877bc-7d24-4b89-a7b7-af45cfbbb5fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C24",
+                    "pos": {
+                        "x": 123.9835,
+                        "y": 88.62
+                    },
+                    "uuid": "49b6e115-8e1f-495f-96d0-62d13eba886f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C79",
+                    "pos": {
+                        "x": 137.496,
+                        "y": 96.82
+                    },
+                    "uuid": "4abb9e04-00e6-4d0c-916a-d947bb7201d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R25",
+                    "pos": {
+                        "x": 148.096,
+                        "y": 102.82
+                    },
+                    "uuid": "4ce00f81-81da-4992-a884-9be66ed7f520"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 123.996,
+                        "y": 114.72
+                    },
+                    "uuid": "4cf5b29b-e3fd-431b-9d3f-67edfa3c263b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C49",
+                    "pos": {
+                        "x": 148.896,
+                        "y": 88.52
+                    },
+                    "uuid": "4d547e73-7d0c-4b5e-b3f2-292e371a8072"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R31",
+                    "pos": {
+                        "x": 106.496,
+                        "y": 98.32
+                    },
+                    "uuid": "4e762288-f922-4849-9894-53ef8db9744e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 157.896,
+                        "y": 117.82
+                    },
+                    "uuid": "527a7260-b05d-4248-96d1-ebd739b9248d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C102",
+                    "pos": {
+                        "x": 146.196,
+                        "y": 96.82
+                    },
+                    "uuid": "53863c57-f0dc-4ec7-a231-437ac1284977"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C54",
+                    "pos": {
+                        "x": 149.096,
+                        "y": 103.82
+                    },
+                    "uuid": "572a7ba4-ec55-4a5f-bf1c-51e8b8d9f0e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 131.696,
+                        "y": 111.32
+                    },
+                    "uuid": "57360393-1109-41be-893e-5a7ecb318950"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C88",
+                    "pos": {
+                        "x": 129.296,
+                        "y": 87.92
+                    },
+                    "uuid": "58cf3e1e-07a6-4b2d-a32b-76358827d132"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 102.146,
+                        "y": 93.77
+                    },
+                    "uuid": "5c646850-337e-41fa-b738-5be97fe2b531"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C82",
+                    "pos": {
+                        "x": 134.496,
+                        "y": 81.32
+                    },
+                    "uuid": "5e104abf-d397-4d13-9a28-311e5a6caf30"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint G***",
+                    "pos": {
+                        "x": 102.396,
+                        "y": 103.57
+                    },
+                    "uuid": "62c5919a-bcfd-455c-9994-05d5ca08ab71"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C89",
+                    "pos": {
+                        "x": 140.396,
+                        "y": 111.295
+                    },
+                    "uuid": "66ebae46-1e3c-4d6d-9c70-91b13c472cd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 112.894,
+                        "y": 87.87
+                    },
+                    "uuid": "675664ed-f834-4ac6-a901-f2dc647a439b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C26",
+                    "pos": {
+                        "x": 123.9835,
+                        "y": 117.62
+                    },
+                    "uuid": "6ed41c75-0a3a-401e-8134-0790644c554a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C97",
+                    "pos": {
+                        "x": 149.896,
+                        "y": 115.52
+                    },
+                    "uuid": "7543cf6c-28cf-4871-ae70-a202e4047bfa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R21",
+                    "pos": {
+                        "x": 147.996,
+                        "y": 116.52
+                    },
+                    "uuid": "75edd398-7372-4964-8cce-2924372f80bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C92",
+                    "pos": {
+                        "x": 107.026,
+                        "y": 103.82
+                    },
+                    "uuid": "7893d57d-2e3a-48af-8d4f-f5f91036bae1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C108",
+                    "pos": {
+                        "x": 128.496,
+                        "y": 96.845
+                    },
+                    "uuid": "7e34a78c-0aa1-455a-a477-2c3d3fc7b44e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C64",
+                    "pos": {
+                        "x": 107.146,
+                        "y": 108.27
+                    },
+                    "uuid": "7e6ee4e3-a5d8-4962-b358-36b654f54f5e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C31",
+                    "pos": {
+                        "x": 129.296,
+                        "y": 118.095
+                    },
+                    "uuid": "7f899294-97fd-49a7-9f9a-cc6416867f0a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C11",
+                    "pos": {
+                        "x": 107.146,
+                        "y": 107.32
+                    },
+                    "uuid": "80f4bd2b-fce0-481f-a3c8-21bed04ef7f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C80",
+                    "pos": {
+                        "x": 123.9835,
+                        "y": 97.32
+                    },
+                    "uuid": "83ce46ab-ef30-488c-ae14-9826985c7ff0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C105",
+                    "pos": {
+                        "x": 123.996,
+                        "y": 123.42
+                    },
+                    "uuid": "84768689-10bb-4884-9943-325a3d80bb71"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C63",
+                    "pos": {
+                        "x": 106.496,
+                        "y": 99.32
+                    },
+                    "uuid": "866a84d6-4191-4dd8-903f-e3b4f79a55aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R22",
+                    "pos": {
+                        "x": 147.996,
+                        "y": 87.52
+                    },
+                    "uuid": "879f2a54-7896-4245-bac5-9dad3aa37883"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R19",
+                    "pos": {
+                        "x": 148.096,
+                        "y": 101.82
+                    },
+                    "uuid": "87abd623-f0a3-4464-be79-2991137ce79b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C107",
+                    "pos": {
+                        "x": 128.696,
+                        "y": 81.32
+                    },
+                    "uuid": "88ca8c0c-7a61-4314-8470-e563bf771a63"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 123.9345,
+                        "y": 85.72
+                    },
+                    "uuid": "91be6db5-bc82-4d61-8e78-affd2b94573b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C100",
+                    "pos": {
+                        "x": 111.646,
+                        "y": 97.57
+                    },
+                    "uuid": "948266e6-c58b-4868-bdfa-1ada874b17fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C99",
+                    "pos": {
+                        "x": 131.696,
+                        "y": 96.82
+                    },
+                    "uuid": "9715153b-ba0c-4a76-9b91-25f498fcd6d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C98",
+                    "pos": {
+                        "x": 143.296,
+                        "y": 96.82
+                    },
+                    "uuid": "9a9c2da8-cfab-4118-a2c7-6eea35f04feb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R16",
+                    "pos": {
+                        "x": 149.896,
+                        "y": 86.52
+                    },
+                    "uuid": "9b3632ff-5c76-4425-afe7-dd14d7948435"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 118.146,
+                        "y": 97.57
+                    },
+                    "uuid": "9d40456c-dda5-421c-907b-0f40af35fab5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C59",
+                    "pos": {
+                        "x": 148.954,
+                        "y": 118.52
+                    },
+                    "uuid": "a10fe5cb-f539-432f-925f-eabb9a7b7339"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R30",
+                    "pos": {
+                        "x": 149.896,
+                        "y": 117.52
+                    },
+                    "uuid": "a291eb9a-5ca1-4334-af37-fb86afffce10"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C19",
+                    "pos": {
+                        "x": 146.196,
+                        "y": 111.295
+                    },
+                    "uuid": "a5aaabab-4d3d-4a45-9b00-7933c9ef6cdf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C23",
+                    "pos": {
+                        "x": 123.996,
+                        "y": 94.42
+                    },
+                    "uuid": "aafba80d-ac80-4cf0-97c9-206bb3ed73e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R27",
+                    "pos": {
+                        "x": 149.996,
+                        "y": 102.82
+                    },
+                    "uuid": "b186ea64-27e8-4f7e-a5bf-6fba4e0f9c47"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C93",
+                    "pos": {
+                        "x": 143.196,
+                        "y": 81.32
+                    },
+                    "uuid": "b2239e0b-1228-430c-aa95-3872e2061718"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 149.196,
+                        "y": 83.57
+                    },
+                    "uuid": "b52aeb1e-6819-4e43-b489-d8c697388ed8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 149.396,
+                        "y": 113.52
+                    },
+                    "uuid": "b5f0d71c-5c03-49c0-8d50-87fa73868179"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C12",
+                    "pos": {
+                        "x": 123.996,
+                        "y": 108.92
+                    },
+                    "uuid": "b6f066b5-aa74-4366-8357-d8457944366c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C47",
+                    "pos": {
+                        "x": 149.496,
+                        "y": 92.92
+                    },
+                    "uuid": "bcf685dc-9883-4c32-a416-ac2e75d6254f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C28",
+                    "pos": {
+                        "x": 132.196,
+                        "y": 87.895
+                    },
+                    "uuid": "bd7656d3-f0e3-4dd3-aa21-aa4ddda0445d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 112.894,
+                        "y": 117.62
+                    },
+                    "uuid": "c0f06c2d-bb99-4b84-90b3-015178708d4a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R32",
+                    "pos": {
+                        "x": 106.496,
+                        "y": 97.32
+                    },
+                    "uuid": "c6ae4e1c-cb6f-4672-a821-2672f1adbb53"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C34",
+                    "pos": {
+                        "x": 132.196,
+                        "y": 103.32
+                    },
+                    "uuid": "ca61bcb3-523e-4fc1-971c-d94e3a6bf365"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C87",
+                    "pos": {
+                        "x": 137.396,
+                        "y": 81.32
+                    },
+                    "uuid": "cad1eaee-5c01-4408-a1a9-51b0c77c25e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 123.9345,
+                        "y": 82.82
+                    },
+                    "uuid": "cc91d55a-0e94-4901-bd1c-4fd8fc59fca9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C62",
+                    "pos": {
+                        "x": 114.996,
+                        "y": 100.72
+                    },
+                    "uuid": "cd16b52f-6aa7-4961-9267-88314540a0fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 157.896,
+                        "y": 102.82
+                    },
+                    "uuid": "cfd4039a-7936-4b82-a2fc-5661e18df128"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C65",
+                    "pos": {
+                        "x": 107.146,
+                        "y": 106.32
+                    },
+                    "uuid": "d33efab1-9552-46be-9ace-1405fadf772e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 157.896,
+                        "y": 87.82
+                    },
+                    "uuid": "d496d633-cbb1-499c-af52-90495265f17d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R18",
+                    "pos": {
+                        "x": 149.996,
+                        "y": 101.82
+                    },
+                    "uuid": "d4da9650-69b4-4ba4-a4d5-c1c16b0b88ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 149.296,
+                        "y": 98.82
+                    },
+                    "uuid": "d58411ab-c454-4d81-859e-3b30c9d6af72"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R17",
+                    "pos": {
+                        "x": 147.996,
+                        "y": 86.52
+                    },
+                    "uuid": "d5d1c8ea-d7cf-4f55-b624-44718d0e67cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C32",
+                    "pos": {
+                        "x": 140.296,
+                        "y": 81.32
+                    },
+                    "uuid": "d688b157-201f-42fc-96ff-fdf77120f66d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 102.296,
+                        "y": 111.82
+                    },
+                    "uuid": "d73083d4-3a5c-4291-a4bb-8c83b40b9898"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C52",
+                    "pos": {
+                        "x": 149.696,
+                        "y": 108.22
+                    },
+                    "uuid": "d93c0bf3-1621-4475-8768-8b8b5442a4a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C90",
+                    "pos": {
+                        "x": 107.126,
+                        "y": 109.22
+                    },
+                    "uuid": "d971a8be-444b-47ef-b54d-ed85813038f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C86",
+                    "pos": {
+                        "x": 143.296,
+                        "y": 111.32
+                    },
+                    "uuid": "da8ce15e-b691-4e27-8ed7-3eb9b1ad53c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R20",
+                    "pos": {
+                        "x": 149.896,
+                        "y": 116.52
+                    },
+                    "uuid": "db6c688a-01a4-47ce-8e7a-d51d00559f9c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C96",
+                    "pos": {
+                        "x": 149.896,
+                        "y": 85.52
+                    },
+                    "uuid": "dd51c38f-9c8e-44fe-afcf-3516de8a3492"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C9",
+                    "pos": {
+                        "x": 123.996,
+                        "y": 106.02
+                    },
+                    "uuid": "dfc2af66-0b8c-4aea-904a-5d448886f4c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 117.136,
+                        "y": 109.42
+                    },
+                    "uuid": "e20facbb-ed73-463f-af12-abd18a2f9c71"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint U10",
+                    "pos": {
+                        "x": 148.9335,
+                        "y": 120.72
+                    },
+                    "uuid": "eb2fd6c9-8468-4857-b7c8-9c8febd89251"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint R24",
+                    "pos": {
+                        "x": 149.896,
+                        "y": 87.52
+                    },
+                    "uuid": "eff708fa-ef4a-413b-8568-f7f882a64e8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'OpenMD'",
+            "items": [
+                {
+                    "description": "Footprint C76",
+                    "pos": {
+                        "x": 115.186,
+                        "y": 109.42
+                    },
+                    "uuid": "f632f73e-3232-4d7b-9025-00eb8a1a84c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.47267,
+                        "y": 99.05683
+                    },
+                    "uuid": "a006e627-ed5b-4228-b03a-2b4ad721e869"
+                },
+                {
+                    "description": "Pad 6 [/SW.B] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 138.171,
+                        "y": 100.72
+                    },
+                    "uuid": "cfa44087-4f47-44c1-9610-5bc317ad847a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.47267,
+                        "y": 99.05683
+                    },
+                    "uuid": "a006e627-ed5b-4228-b03a-2b4ad721e869"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 139.248,
+                        "y": 100.72
+                    },
+                    "uuid": "0e68795d-c41b-4345-bfe7-5792b645db27"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.64175,
+                        "y": 99.05325
+                    },
+                    "uuid": "cac6406a-3d65-4af7-a775-4b6b0150b747"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 139.248,
+                        "y": 100.72
+                    },
+                    "uuid": "0e68795d-c41b-4345-bfe7-5792b645db27"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 104.45683
+                    },
+                    "uuid": "ef0b4ceb-c1a3-454b-8576-a161859bd786"
+                },
+                {
+                    "description": "Pad 6 [/GND] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 138.196,
+                        "y": 106.12
+                    },
+                    "uuid": "c2b65c3a-a9dd-4875-8fa9-33d8a0bf6cd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 104.45683
+                    },
+                    "uuid": "ef0b4ceb-c1a3-454b-8576-a161859bd786"
+                },
+                {
+                    "description": "Pad 7 [/SW.B] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 106.12
+                    },
+                    "uuid": "54491c0d-9d5a-41bc-8f88-bf38feaffbe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.66675,
+                        "y": 104.45325
+                    },
+                    "uuid": "0ef8cba1-32fc-4691-a857-6b7cc1a779ff"
+                },
+                {
+                    "description": "Pad 7 [/SW.B] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 106.12
+                    },
+                    "uuid": "54491c0d-9d5a-41bc-8f88-bf38feaffbe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.47267,
+                        "y": 102.38333
+                    },
+                    "uuid": "f26c5022-db96-46d0-993c-d150943666ba"
+                },
+                {
+                    "description": "Pad 6 [/SW.B] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 138.171,
+                        "y": 100.72
+                    },
+                    "uuid": "cfa44087-4f47-44c1-9610-5bc317ad847a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.47267,
+                        "y": 102.38333
+                    },
+                    "uuid": "f26c5022-db96-46d0-993c-d150943666ba"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 139.248,
+                        "y": 100.72
+                    },
+                    "uuid": "0e68795d-c41b-4345-bfe7-5792b645db27"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.6415,
+                        "y": 102.0225
+                    },
+                    "uuid": "f18c6b66-80f7-4999-af81-d56d3f4eaa4a"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 139.248,
+                        "y": 100.72
+                    },
+                    "uuid": "0e68795d-c41b-4345-bfe7-5792b645db27"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.19925,
+                        "y": 84.121
+                    },
+                    "uuid": "5985dc8d-ebdb-4fa1-b45f-043adfc61c2a"
+                },
+                {
+                    "description": "Pad 1 [/AH] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 84.298
+                    },
+                    "uuid": "aa9b2238-ea68-4a56-a28b-3a2f64ba9c80"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.14242,
+                        "y": 83.85683
+                    },
+                    "uuid": "05458ff8-1116-443e-8dc2-ccc2c70db73d"
+                },
+                {
+                    "description": "Pad 1 [/AH] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 84.298
+                    },
+                    "uuid": "aa9b2238-ea68-4a56-a28b-3a2f64ba9c80"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.14242,
+                        "y": 83.85683
+                    },
+                    "uuid": "05458ff8-1116-443e-8dc2-ccc2c70db73d"
+                },
+                {
+                    "description": "Pad 3 [/V_{MOTOR}] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 135.646,
+                        "y": 85.52
+                    },
+                    "uuid": "f8fd8e5f-a8b2-4f19-8213-6acf35b5fab3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.172,
+                        "y": 83.8295
+                    },
+                    "uuid": "4de6649e-0bd9-4c42-90d0-77833264b523"
+                },
+                {
+                    "description": "Pad 1 [/AH] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 84.298
+                    },
+                    "uuid": "aa9b2238-ea68-4a56-a28b-3a2f64ba9c80"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.1995,
+                        "y": 86.793
+                    },
+                    "uuid": "6332658b-724e-4b92-89a5-0047d48a88b7"
+                },
+                {
+                    "description": "Pad 2 [/SW.A] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 86.178
+                    },
+                    "uuid": "d1692b16-d60a-4c69-a2d0-5fccaedaccfa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1265,
+                        "y": 87.17025
+                    },
+                    "uuid": "3230ef6c-5a10-44a6-868b-13f7533b6e47"
+                },
+                {
+                    "description": "Pad 2 [/SW.A] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 86.178
+                    },
+                    "uuid": "d1692b16-d60a-4c69-a2d0-5fccaedaccfa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1265,
+                        "y": 87.17025
+                    },
+                    "uuid": "3230ef6c-5a10-44a6-868b-13f7533b6e47"
+                },
+                {
+                    "description": "Pad 3 [/V_{MOTOR}] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 135.646,
+                        "y": 85.52
+                    },
+                    "uuid": "f8fd8e5f-a8b2-4f19-8213-6acf35b5fab3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 87.18333
+                    },
+                    "uuid": "4322346f-5f79-4aa9-b4a5-e125a1302396"
+                },
+                {
+                    "description": "Pad 6 [/SW.A] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 138.196,
+                        "y": 85.52
+                    },
+                    "uuid": "f2de8bf4-22be-493a-8a02-040ce4ef09b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 87.18333
+                    },
+                    "uuid": "4322346f-5f79-4aa9-b4a5-e125a1302396"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 85.52
+                    },
+                    "uuid": "9863b5ea-ee9d-43fb-a1a9-8615737f255e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.6665,
+                        "y": 86.8225
+                    },
+                    "uuid": "564f6a07-ee9c-4965-bd4f-32ced84dd78f"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 85.52
+                    },
+                    "uuid": "9863b5ea-ee9d-43fb-a1a9-8615737f255e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.66675,
+                        "y": 83.85325
+                    },
+                    "uuid": "40d548d9-535d-4e6b-9521-c554c8e652c6"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 85.52
+                    },
+                    "uuid": "9863b5ea-ee9d-43fb-a1a9-8615737f255e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 83.85683
+                    },
+                    "uuid": "0b9cec66-c4ce-4e44-8f39-c61ca4146e04"
+                },
+                {
+                    "description": "Pad 6 [/SW.A] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 138.196,
+                        "y": 85.52
+                    },
+                    "uuid": "f2de8bf4-22be-493a-8a02-040ce4ef09b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q4 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 83.85683
+                    },
+                    "uuid": "0b9cec66-c4ce-4e44-8f39-c61ca4146e04"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 85.52
+                    },
+                    "uuid": "9863b5ea-ee9d-43fb-a1a9-8615737f255e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.1995,
+                        "y": 92.193
+                    },
+                    "uuid": "7e4424e2-d9b2-4efe-bef2-31905bfb26dd"
+                },
+                {
+                    "description": "Pad 2 [/GND] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 91.578
+                    },
+                    "uuid": "17bbf530-6ac6-4058-892b-4025312cf807"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 92.58333
+                    },
+                    "uuid": "823823b4-979d-45ec-a4bb-30c33f412c3a"
+                },
+                {
+                    "description": "Pad 6 [/GND] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 138.196,
+                        "y": 90.92
+                    },
+                    "uuid": "def34824-aee7-4226-8410-44ac4708a553"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 92.58333
+                    },
+                    "uuid": "823823b4-979d-45ec-a4bb-30c33f412c3a"
+                },
+                {
+                    "description": "Pad 7 [/SW.A] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 90.92
+                    },
+                    "uuid": "0cf46649-b440-4f7a-b274-e17a155b7bee"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1265,
+                        "y": 92.57025
+                    },
+                    "uuid": "221bbdb2-524c-40d3-ab4e-dd28fecbeb33"
+                },
+                {
+                    "description": "Pad 2 [/GND] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 91.578
+                    },
+                    "uuid": "17bbf530-6ac6-4058-892b-4025312cf807"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1265,
+                        "y": 92.57025
+                    },
+                    "uuid": "221bbdb2-524c-40d3-ab4e-dd28fecbeb33"
+                },
+                {
+                    "description": "Pad 3 [/SW.A] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 135.646,
+                        "y": 90.92
+                    },
+                    "uuid": "e9d99939-d091-4a04-9227-e893a4301981"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.19925,
+                        "y": 89.521
+                    },
+                    "uuid": "b4c18d74-5d9f-45be-a6d3-7fb11a9f6d49"
+                },
+                {
+                    "description": "Pad 1 [/AL] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 89.698
+                    },
+                    "uuid": "74240e92-7d46-495d-82c3-e4790c490867"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.14242,
+                        "y": 89.25683
+                    },
+                    "uuid": "b9270e22-f282-4c5b-a645-1999bef4474a"
+                },
+                {
+                    "description": "Pad 1 [/AL] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 89.698
+                    },
+                    "uuid": "74240e92-7d46-495d-82c3-e4790c490867"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.14242,
+                        "y": 89.25683
+                    },
+                    "uuid": "b9270e22-f282-4c5b-a645-1999bef4474a"
+                },
+                {
+                    "description": "Pad 3 [/SW.A] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 135.646,
+                        "y": 90.92
+                    },
+                    "uuid": "e9d99939-d091-4a04-9227-e893a4301981"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 89.25683
+                    },
+                    "uuid": "385d617b-9f63-478c-a4b5-f13045ab2ef4"
+                },
+                {
+                    "description": "Pad 7 [/SW.A] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 90.92
+                    },
+                    "uuid": "0cf46649-b440-4f7a-b274-e17a155b7bee"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 89.25683
+                    },
+                    "uuid": "385d617b-9f63-478c-a4b5-f13045ab2ef4"
+                },
+                {
+                    "description": "Pad 6 [/GND] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 138.196,
+                        "y": 90.92
+                    },
+                    "uuid": "def34824-aee7-4226-8410-44ac4708a553"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.172,
+                        "y": 89.2295
+                    },
+                    "uuid": "af577a0e-3568-4bf5-b46d-a9ac22e2ab3f"
+                },
+                {
+                    "description": "Pad 1 [/AL] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 89.698
+                    },
+                    "uuid": "74240e92-7d46-495d-82c3-e4790c490867"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.6665,
+                        "y": 92.2225
+                    },
+                    "uuid": "ecce75f6-8054-4bb3-8b4b-ed2e58a9b543"
+                },
+                {
+                    "description": "Pad 7 [/SW.A] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 90.92
+                    },
+                    "uuid": "0cf46649-b440-4f7a-b274-e17a155b7bee"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q1 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.66675,
+                        "y": 89.25325
+                    },
+                    "uuid": "717126d7-e30e-4c57-af4b-d7c8c290b501"
+                },
+                {
+                    "description": "Pad 7 [/SW.A] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 90.92
+                    },
+                    "uuid": "0cf46649-b440-4f7a-b274-e17a155b7bee"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 107.78333
+                    },
+                    "uuid": "04bc2bb6-9330-4845-b3ce-9107a839e333"
+                },
+                {
+                    "description": "Pad 6 [/GND] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 138.196,
+                        "y": 106.12
+                    },
+                    "uuid": "c2b65c3a-a9dd-4875-8fa9-33d8a0bf6cd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 107.78333
+                    },
+                    "uuid": "04bc2bb6-9330-4845-b3ce-9107a839e333"
+                },
+                {
+                    "description": "Pad 7 [/SW.B] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 106.12
+                    },
+                    "uuid": "54491c0d-9d5a-41bc-8f88-bf38feaffbe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.6665,
+                        "y": 107.4225
+                    },
+                    "uuid": "2a17f82c-3492-474f-96e4-6cdd99804e19"
+                },
+                {
+                    "description": "Pad 7 [/SW.B] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 106.12
+                    },
+                    "uuid": "54491c0d-9d5a-41bc-8f88-bf38feaffbe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 113.65683
+                    },
+                    "uuid": "a37b87a8-60b2-412d-ba68-b423f92604bc"
+                },
+                {
+                    "description": "Pad 6 [/SW.C] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 138.196,
+                        "y": 115.32
+                    },
+                    "uuid": "98da8a97-e6c0-4ef8-a762-a205f9b6d6d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 113.65683
+                    },
+                    "uuid": "a37b87a8-60b2-412d-ba68-b423f92604bc"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 115.32
+                    },
+                    "uuid": "3c99881a-da60-42fc-a900-437036581b3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.14242,
+                        "y": 113.65683
+                    },
+                    "uuid": "e26c97a2-1206-4ec3-b4b8-8cef75ffbdb3"
+                },
+                {
+                    "description": "Pad 1 [/CH] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 114.098
+                    },
+                    "uuid": "7d77d32e-6f6c-46ab-b459-7a3f9e11a18d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.14242,
+                        "y": 113.65683
+                    },
+                    "uuid": "e26c97a2-1206-4ec3-b4b8-8cef75ffbdb3"
+                },
+                {
+                    "description": "Pad 3 [/V_{MOTOR}] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 135.646,
+                        "y": 115.32
+                    },
+                    "uuid": "fd6fae61-8886-4e88-8359-d244e2f20085"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 116.98333
+                    },
+                    "uuid": "9a50f624-3b8d-4526-a622-88cdd3ad8d27"
+                },
+                {
+                    "description": "Pad 6 [/SW.C] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 138.196,
+                        "y": 115.32
+                    },
+                    "uuid": "98da8a97-e6c0-4ef8-a762-a205f9b6d6d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 116.98333
+                    },
+                    "uuid": "9a50f624-3b8d-4526-a622-88cdd3ad8d27"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 115.32
+                    },
+                    "uuid": "3c99881a-da60-42fc-a900-437036581b3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.6665,
+                        "y": 116.6225
+                    },
+                    "uuid": "d812c7f2-c96b-477a-a963-6ea93bc97876"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 115.32
+                    },
+                    "uuid": "3c99881a-da60-42fc-a900-437036581b3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.66675,
+                        "y": 113.65325
+                    },
+                    "uuid": "98ed5585-cbfb-4c7e-92d4-baad83e609eb"
+                },
+                {
+                    "description": "Pad 7 [/V_{MOTOR}] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 115.32
+                    },
+                    "uuid": "3c99881a-da60-42fc-a900-437036581b3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.172,
+                        "y": 113.6295
+                    },
+                    "uuid": "fa2560ac-1099-4bb0-ae4a-cf318a255258"
+                },
+                {
+                    "description": "Pad 1 [/CH] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 114.098
+                    },
+                    "uuid": "7d77d32e-6f6c-46ab-b459-7a3f9e11a18d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.19925,
+                        "y": 113.921
+                    },
+                    "uuid": "cb19b9e9-71b8-4b57-92ad-6751ec44b8be"
+                },
+                {
+                    "description": "Pad 1 [/CH] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 114.098
+                    },
+                    "uuid": "7d77d32e-6f6c-46ab-b459-7a3f9e11a18d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.1995,
+                        "y": 116.593
+                    },
+                    "uuid": "602a051e-37a0-4760-adaa-e153d4eca38e"
+                },
+                {
+                    "description": "Pad 2 [/SW.C] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 115.978
+                    },
+                    "uuid": "3bfb0a12-1435-4a69-a17f-50e19b8f66d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1265,
+                        "y": 116.97025
+                    },
+                    "uuid": "ddfd45fa-d296-4ab3-9bbc-c76653f100d7"
+                },
+                {
+                    "description": "Pad 2 [/SW.C] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 115.978
+                    },
+                    "uuid": "3bfb0a12-1435-4a69-a17f-50e19b8f66d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q6 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1265,
+                        "y": 116.97025
+                    },
+                    "uuid": "ddfd45fa-d296-4ab3-9bbc-c76653f100d7"
+                },
+                {
+                    "description": "Pad 3 [/V_{MOTOR}] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 135.646,
+                        "y": 115.32
+                    },
+                    "uuid": "fd6fae61-8886-4e88-8359-d244e2f20085"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 119.05683
+                    },
+                    "uuid": "3e89e05a-293d-4baa-800f-affc94a5ca7d"
+                },
+                {
+                    "description": "Pad 7 [/SW.C] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 120.72
+                    },
+                    "uuid": "e90077fe-2b42-4bcb-ad10-51c8c58a247c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 119.05683
+                    },
+                    "uuid": "3e89e05a-293d-4baa-800f-affc94a5ca7d"
+                },
+                {
+                    "description": "Pad 6 [/GND] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 138.196,
+                        "y": 120.72
+                    },
+                    "uuid": "e31fba16-2718-4fbe-912e-3de2c0d01539"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 122.38333
+                    },
+                    "uuid": "dccb207c-2884-448d-8f06-29098163aed1"
+                },
+                {
+                    "description": "Pad 6 [/GND] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 138.196,
+                        "y": 120.72
+                    },
+                    "uuid": "e31fba16-2718-4fbe-912e-3de2c0d01539"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.49767,
+                        "y": 122.38333
+                    },
+                    "uuid": "dccb207c-2884-448d-8f06-29098163aed1"
+                },
+                {
+                    "description": "Pad 7 [/SW.C] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 120.72
+                    },
+                    "uuid": "e90077fe-2b42-4bcb-ad10-51c8c58a247c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.6665,
+                        "y": 122.0225
+                    },
+                    "uuid": "b4541b5d-888a-4f32-9776-385030015c4e"
+                },
+                {
+                    "description": "Pad 7 [/SW.C] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 120.72
+                    },
+                    "uuid": "e90077fe-2b42-4bcb-ad10-51c8c58a247c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 139.66675,
+                        "y": 119.05325
+                    },
+                    "uuid": "ce867492-752f-4a19-b2ad-2fa2806ad45d"
+                },
+                {
+                    "description": "Pad 7 [/SW.C] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 139.273,
+                        "y": 120.72
+                    },
+                    "uuid": "e90077fe-2b42-4bcb-ad10-51c8c58a247c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.19925,
+                        "y": 119.321
+                    },
+                    "uuid": "79583dde-35dd-4bb2-8e9b-ddee49293492"
+                },
+                {
+                    "description": "Pad 1 [/CL] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 119.498
+                    },
+                    "uuid": "c19afcf6-bbe2-4914-818f-531831cdc0fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.1995,
+                        "y": 121.993
+                    },
+                    "uuid": "357bb38f-15b8-4ae9-9c74-9535e7a01d4d"
+                },
+                {
+                    "description": "Pad 2 [/GND] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 121.378
+                    },
+                    "uuid": "002c4408-57a8-411a-979c-e541583b8e51"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1265,
+                        "y": 122.37025
+                    },
+                    "uuid": "1958a7dc-dfd4-494a-8e27-fb84945fdf6c"
+                },
+                {
+                    "description": "Pad 2 [/GND] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 121.378
+                    },
+                    "uuid": "002c4408-57a8-411a-979c-e541583b8e51"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1265,
+                        "y": 122.37025
+                    },
+                    "uuid": "1958a7dc-dfd4-494a-8e27-fb84945fdf6c"
+                },
+                {
+                    "description": "Pad 3 [/SW.C] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 135.646,
+                        "y": 120.72
+                    },
+                    "uuid": "c21791d9-dba9-41ba-b2cc-c5598e6e6105"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.14242,
+                        "y": 119.05683
+                    },
+                    "uuid": "d763d994-ecdb-455f-b354-dd1a577f4755"
+                },
+                {
+                    "description": "Pad 1 [/CL] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 119.498
+                    },
+                    "uuid": "c19afcf6-bbe2-4914-818f-531831cdc0fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.14242,
+                        "y": 119.05683
+                    },
+                    "uuid": "d763d994-ecdb-455f-b354-dd1a577f4755"
+                },
+                {
+                    "description": "Pad 3 [/SW.C] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 135.646,
+                        "y": 120.72
+                    },
+                    "uuid": "c21791d9-dba9-41ba-b2cc-c5598e6e6105"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.172,
+                        "y": 119.0295
+                    },
+                    "uuid": "65cddae7-cdf8-4e54-ae4f-fb985446b392"
+                },
+                {
+                    "description": "Pad 1 [/CL] of Q3 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 119.498
+                    },
+                    "uuid": "c19afcf6-bbe2-4914-818f-531831cdc0fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.172,
+                        "y": 104.4295
+                    },
+                    "uuid": "7cb967ef-2a3f-4e1e-9970-6e78f4375fd6"
+                },
+                {
+                    "description": "Pad 1 [/BL] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 104.898
+                    },
+                    "uuid": "684653d0-f009-41ba-af5d-2329445835f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.17425,
+                        "y": 99.321
+                    },
+                    "uuid": "8604deb6-b3e8-4143-82bd-aec3a6107ee0"
+                },
+                {
+                    "description": "Pad 1 [/BH] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 134.544,
+                        "y": 99.498
+                    },
+                    "uuid": "00cbd4bd-900d-433a-833d-6e822b0e928a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.1745,
+                        "y": 101.993
+                    },
+                    "uuid": "ba9b50b2-280b-4c19-acc3-c0ec6cb62196"
+                },
+                {
+                    "description": "Pad 2 [/SW.B] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 134.544,
+                        "y": 101.378
+                    },
+                    "uuid": "a1f073de-410f-4d4f-a313-cc4812895d8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1015,
+                        "y": 102.37025
+                    },
+                    "uuid": "1ac3c509-f620-4a40-bc33-8f03f65312c5"
+                },
+                {
+                    "description": "Pad 2 [/SW.B] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 134.544,
+                        "y": 101.378
+                    },
+                    "uuid": "a1f073de-410f-4d4f-a313-cc4812895d8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1015,
+                        "y": 102.37025
+                    },
+                    "uuid": "1ac3c509-f620-4a40-bc33-8f03f65312c5"
+                },
+                {
+                    "description": "Pad 3 [/V_{MOTOR}] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 135.621,
+                        "y": 100.72
+                    },
+                    "uuid": "d06b4b18-d68f-429e-88e0-db374294f895"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.19925,
+                        "y": 104.721
+                    },
+                    "uuid": "7300e6ec-88a6-4c9c-80d8-60ae2894cf2e"
+                },
+                {
+                    "description": "Pad 1 [/BL] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 104.898
+                    },
+                    "uuid": "684653d0-f009-41ba-af5d-2329445835f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.1995,
+                        "y": 107.393
+                    },
+                    "uuid": "ed931942-4d61-4dd3-9566-a9d7a59c5110"
+                },
+                {
+                    "description": "Pad 2 [/GND] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 106.778
+                    },
+                    "uuid": "d464acef-058d-425e-bafd-94babfb18909"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1265,
+                        "y": 107.77025
+                    },
+                    "uuid": "ac5002b4-45cb-4bfa-8648-834290689de2"
+                },
+                {
+                    "description": "Pad 2 [/GND] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 106.778
+                    },
+                    "uuid": "d464acef-058d-425e-bafd-94babfb18909"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.1265,
+                        "y": 107.77025
+                    },
+                    "uuid": "ac5002b4-45cb-4bfa-8648-834290689de2"
+                },
+                {
+                    "description": "Pad 3 [/SW.B] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 135.646,
+                        "y": 106.12
+                    },
+                    "uuid": "7c3df854-fe81-40f0-8974-192542e680f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.14242,
+                        "y": 104.45683
+                    },
+                    "uuid": "4662d810-1d26-4641-8d7a-10bce6364f3a"
+                },
+                {
+                    "description": "Pad 3 [/SW.B] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 135.646,
+                        "y": 106.12
+                    },
+                    "uuid": "7c3df854-fe81-40f0-8974-192542e680f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q2 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.14242,
+                        "y": 104.45683
+                    },
+                    "uuid": "4662d810-1d26-4641-8d7a-10bce6364f3a"
+                },
+                {
+                    "description": "Pad 1 [/BL] of Q2 on F.Cu",
+                    "pos": {
+                        "x": 134.569,
+                        "y": 104.898
+                    },
+                    "uuid": "684653d0-f009-41ba-af5d-2329445835f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.11742,
+                        "y": 99.05683
+                    },
+                    "uuid": "904a2a80-8274-413b-b336-1d5f86643ceb"
+                },
+                {
+                    "description": "Pad 3 [/V_{MOTOR}] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 135.621,
+                        "y": 100.72
+                    },
+                    "uuid": "d06b4b18-d68f-429e-88e0-db374294f895"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 135.11742,
+                        "y": 99.05683
+                    },
+                    "uuid": "904a2a80-8274-413b-b336-1d5f86643ceb"
+                },
+                {
+                    "description": "Pad 1 [/BH] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 134.544,
+                        "y": 99.498
+                    },
+                    "uuid": "00cbd4bd-900d-433a-833d-6e822b0e928a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of Q5 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.147,
+                        "y": 99.0295
+                    },
+                    "uuid": "c9f13c4b-78b9-4d2d-a781-4e2c10a1fbb2"
+                },
+                {
+                    "description": "Pad 1 [/BH] of Q5 on F.Cu",
+                    "pos": {
+                        "x": 134.544,
+                        "y": 99.498
+                    },
+                    "uuid": "00cbd4bd-900d-433a-833d-6e822b0e928a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

@@ -1,0 +1,2935 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.9931,
+                        "y": 75.417
+                    },
+                    "uuid": "30fc4edc-7d83-43e9-9991-a285c8b4b41e"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 136.1778,
+                        "y": 88.4
+                    },
+                    "uuid": "681d03c2-ab85-4569-8fb1-cb934fd7a29b"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 129.6205,
+                        "y": 91.4541
+                    },
+                    "uuid": "aac3a32c-7d1f-4243-befb-8f7da4b1f208"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 125.0684,
+                        "y": 100.7434
+                    },
+                    "uuid": "6e7c12f2-f75f-4e1e-a926-78063c3b6dc0"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 124.45,
+                        "y": 81.2
+                    },
+                    "uuid": "4755035e-f662-417f-8155-ee2394ba11b3"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 154.5,
+                        "y": 76.15
+                    },
+                    "uuid": "66cc1120-c0c2-4e7e-ba8f-cf0983c71b5d"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 155.75,
+                        "y": 93.7
+                    },
+                    "uuid": "6063432d-f99f-4157-a50b-9cfc61232455"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 165.05,
+                        "y": 81.8
+                    },
+                    "uuid": "b05b1a88-52dd-4b5f-9398-ea12c7a2341c"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.3795,
+                        "y": 77.7208
+                    },
+                    "uuid": "cb83ea85-2078-41e0-bceb-5e3c0000d7ef"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.3708,
+                        "y": 73.767
+                    },
+                    "uuid": "a726b30c-ca5d-4efe-850a-e6636f9c85f3"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [Net-(C6-Pad1)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.256,
+                        "y": 87.6
+                    },
+                    "uuid": "e4e6bc18-3c17-4cd7-90f3-694593fca169"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [Net-(C6-Pad1)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.3434,
+                        "y": 97.7375
+                    },
+                    "uuid": "a7c0f198-d8d2-49c0-89c2-e62f763e5500"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/LED-K] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 156.7552,
+                        "y": 85.2661
+                    },
+                    "uuid": "6bd527e7-156a-4111-b084-fc7069b90a88"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/LED-K] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 153.0697,
+                        "y": 93.2553
+                    },
+                    "uuid": "edeb7b1d-d8d4-4b5a-a88d-941b69fed277"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/EN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.6325,
+                        "y": 77.8443
+                    },
+                    "uuid": "776b75cf-9261-487e-b82e-3b4a2fa10f45"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [Net-(C5-Pad1)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 136.4816,
+                        "y": 86.868
+                    },
+                    "uuid": "04f4b46f-96fa-4d65-bb42-f43abac4ddc1"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [Net-(C5-Pad1)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 131.7352,
+                        "y": 94.4789
+                    },
+                    "uuid": "f9aa8ba3-d3e2-4fe4-a7c3-d02fea326d1e"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/RX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.2142,
+                        "y": 94.6381
+                    },
+                    "uuid": "04a770e9-9271-40d0-8f8c-6e7adb6d1144"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/RX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 123.4866,
+                        "y": 74.605
+                    },
+                    "uuid": "ce9333f7-1d83-4fc2-be0c-e429dcbfd2db"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/RX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 126.3876,
+                        "y": 98.8923
+                    },
+                    "uuid": "980a310f-8caa-49c4-b6de-549224ee3793"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/TX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 135.8527,
+                        "y": 92.4
+                    },
+                    "uuid": "c84db067-5d8d-4c5d-a2e2-dd3bb1b70a67"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/MISO] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 157.58,
+                        "y": 73.77
+                    },
+                    "uuid": "16d35740-6248-41a2-ae56-41f95466b943"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/SCK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 138.7227,
+                        "y": 85.6516
+                    },
+                    "uuid": "27851af8-53a7-4bb3-bd46-a979fda1480f"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/MOSI] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 137.9001,
+                        "y": 86.2504
+                    },
+                    "uuid": "70e6ae6f-5448-4654-8f52-fc36570883ef"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/RESET] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 129.2256,
+                        "y": 98.7806
+                    },
+                    "uuid": "e7368164-3761-4539-b995-f3016dc4d49d"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [Net-(JP1-Pad2)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.1929,
+                        "y": 84.312
+                    },
+                    "uuid": "8631fa1f-aaf0-4f8d-bdf7-31371d5f386a"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/LED-C] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.6845,
+                        "y": 83.3127
+                    },
+                    "uuid": "a47624d0-7e89-4f2c-8dd1-9f0d29c0a3a5"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/IO0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 139.5807,
+                        "y": 81.6743
+                    },
+                    "uuid": "c5b05e39-2449-4ce0-b5e6-70f125876aca"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/LED-P] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.6762,
+                        "y": 84.3291
+                    },
+                    "uuid": "1b79264e-43f6-45fb-8206-915b69e591e3"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/PF7] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 159.0929,
+                        "y": 92.0726
+                    },
+                    "uuid": "45ff3c27-78f4-424f-882b-df00e3bc5355"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/PF6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 160.3116,
+                        "y": 91.2893
+                    },
+                    "uuid": "200f2270-664f-441f-8fde-362d9c506ab5"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/PF5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 161.66,
+                        "y": 90.589
+                    },
+                    "uuid": "69afac06-5536-42a5-91a8-448675311617"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/IO16] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 158.6663,
+                        "y": 93.2763
+                    },
+                    "uuid": "84dd8113-c432-4103-8c8c-e0eacbbd2d12"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [/IO16] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.636,
+                        "y": 95.9709
+                    },
+                    "uuid": "a4db0d79-7368-4d2d-a5e8-5b9610b32ddf"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [Net-(J1-PadA5)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 156.722,
+                        "y": 79.3077
+                    },
+                    "uuid": "98fdb704-de6b-427d-8d30-b62826cfa38a"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [Net-(J1-PadA5)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 156.4459,
+                        "y": 74.2394
+                    },
+                    "uuid": "8746f5e1-0f3f-45bf-b58b-7f2cc83d9ea7"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [Net-(J1-PadB5)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.3736,
+                        "y": 78.331
+                    },
+                    "uuid": "6b769cfb-4e17-4280-802b-7df6b2c39f3f"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "Via [Net-(J1-PadB5)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 149.2496,
+                        "y": 74.705
+                    },
+                    "uuid": "bc4e43e8-0133-4e8f-a965-a46426036127"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2009 mm)",
+            "items": [
+                {
+                    "description": "Track [/MISO] on B.Cu, length 26.3009 mm",
+                    "pos": {
+                        "x": 157.5541,
+                        "y": 100.4044
+                    },
+                    "uuid": "3f9a2791-9f84-48c9-ad2f-ddb13a8a1500"
+                },
+                {
+                    "description": "NPTH pad of J1",
+                    "pos": {
+                        "x": 158.18,
+                        "y": 79.26
+                    },
+                    "uuid": "f1ea7abe-05fd-4203-96f0-c62470eeff5c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2132 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J1-PadB5)] on F.Cu, length 1.6495 mm",
+                    "pos": {
+                        "x": 152.3736,
+                        "y": 78.331
+                    },
+                    "uuid": "004e2d93-8a08-43bd-8f87-c6a641d67596"
+                },
+                {
+                    "description": "NPTH pad of J1",
+                    "pos": {
+                        "x": 152.4,
+                        "y": 79.26
+                    },
+                    "uuid": "c6539f93-4908-4cab-9557-7d657b3e8394"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2044 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(J1-PadB5)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.3736,
+                        "y": 78.331
+                    },
+                    "uuid": "6b769cfb-4e17-4280-802b-7df6b2c39f3f"
+                },
+                {
+                    "description": "NPTH pad of J1",
+                    "pos": {
+                        "x": 152.4,
+                        "y": 79.26
+                    },
+                    "uuid": "c6539f93-4908-4cab-9557-7d657b3e8394"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2044 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(J1-PadB5)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.3736,
+                        "y": 78.331
+                    },
+                    "uuid": "6b769cfb-4e17-4280-802b-7df6b2c39f3f"
+                },
+                {
+                    "description": "NPTH pad of J1",
+                    "pos": {
+                        "x": 152.4,
+                        "y": 79.26
+                    },
+                    "uuid": "c6539f93-4908-4cab-9557-7d657b3e8394"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2534 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of JP2 on B.Cu",
+                    "pos": {
+                        "x": 144.05,
+                        "y": 76.25
+                    },
+                    "uuid": "379aacd2-9cbb-4d88-86e4-363834e002f2"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2534 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of JP1 on B.Cu",
+                    "pos": {
+                        "x": 147.6,
+                        "y": 76.25
+                    },
+                    "uuid": "b2052afb-b65f-4cd0-9c59-c84bbe906276"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2530 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [/D-] of R4 on F.Cu",
+                    "pos": {
+                        "x": 164.145,
+                        "y": 80.23
+                    },
+                    "uuid": "1d8f84b1-70d9-400d-b3a9-b92a27de7470"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [/EN] of R10 on F.Cu",
+                    "pos": {
+                        "x": 144.93,
+                        "y": 78.37
+                    },
+                    "uuid": "a664dc73-ceca-408e-81a4-1a13bc1b06c8"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D4-Pad2)] of D4 on F.Cu",
+                    "pos": {
+                        "x": 151.275,
+                        "y": 87.05
+                    },
+                    "uuid": "ee7c5674-d141-4865-9f43-f13c861134bd"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D1-Pad2)] of R1 on F.Cu",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 84.15
+                    },
+                    "uuid": "dc87452d-6b10-453f-9839-131d0ea52bed"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of R10 on F.Cu",
+                    "pos": {
+                        "x": 146.93,
+                        "y": 78.37
+                    },
+                    "uuid": "f4e6f4b1-6cc7-4f70-bcea-ea45b7cefb3f"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of R7 on F.Cu",
+                    "pos": {
+                        "x": 160.2,
+                        "y": 101.0
+                    },
+                    "uuid": "21545bcc-8e2b-470f-badc-52c50863423f"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D4-Pad2)] of R11 on F.Cu",
+                    "pos": {
+                        "x": 151.25,
+                        "y": 84.15
+                    },
+                    "uuid": "d95cb64b-acea-4e7b-9aee-82323fcf3b4a"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D3-Pad2)] of R8 on F.Cu",
+                    "pos": {
+                        "x": 155.5,
+                        "y": 84.15
+                    },
+                    "uuid": "f90829d5-bcc0-4e59-8781-79f114a3b8a8"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [/IO0] of R9 on F.Cu",
+                    "pos": {
+                        "x": 144.9,
+                        "y": 80.59
+                    },
+                    "uuid": "b3db8134-a882-4972-a490-59d315380557"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D2-Pad2)] of R6 on F.Cu",
+                    "pos": {
+                        "x": 159.75,
+                        "y": 84.15
+                    },
+                    "uuid": "2f046b5e-8f96-4cc7-a4a6-da59e41faa01"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2530 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [/_D-] of R4 on F.Cu",
+                    "pos": {
+                        "x": 162.495,
+                        "y": 80.23
+                    },
+                    "uuid": "c24d63be-3a56-4a0b-a49c-bfbd3f0ef638"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D2-Pad2)] of D2 on F.Cu",
+                    "pos": {
+                        "x": 159.775,
+                        "y": 87.05
+                    },
+                    "uuid": "22e92811-f419-41b2-ac86-47d759f51944"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2530 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of R3 on F.Cu",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 101.0
+                    },
+                    "uuid": "bab0e83b-12a1-4249-a86e-be5e8ad25292"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of R1 on F.Cu",
+                    "pos": {
+                        "x": 162.0,
+                        "y": 84.15
+                    },
+                    "uuid": "102822c9-e0ae-4080-aa31-96bb034f42c6"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [/XTAL1] of C1 on F.Cu",
+                    "pos": {
+                        "x": 129.5505,
+                        "y": 89.55
+                    },
+                    "uuid": "2f4d65c7-6bc1-4a87-943f-15513cc67e0d"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [/LED-K] of R6 on F.Cu",
+                    "pos": {
+                        "x": 157.75,
+                        "y": 84.15
+                    },
+                    "uuid": "bd1c4481-013d-4465-9209-ee7cded12740"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [/LED-P] of R11 on F.Cu",
+                    "pos": {
+                        "x": 149.25,
+                        "y": 84.15
+                    },
+                    "uuid": "99fc7218-0a10-452f-8339-135cef97ba24"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C3 on F.Cu",
+                    "pos": {
+                        "x": 133.4625,
+                        "y": 76.5
+                    },
+                    "uuid": "a83cce5d-aa03-4a18-b2b8-7f70831edccd"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [/LED-C] of R8 on F.Cu",
+                    "pos": {
+                        "x": 153.5,
+                        "y": 84.15
+                    },
+                    "uuid": "6b627c81-deda-4a84-b1e2-66fbd5cb65c9"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of R9 on F.Cu",
+                    "pos": {
+                        "x": 146.9,
+                        "y": 80.59
+                    },
+                    "uuid": "60f2468e-4e9b-4e79-928e-35f9b1a06110"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of C4 on F.Cu",
+                    "pos": {
+                        "x": 133.4625,
+                        "y": 79.6
+                    },
+                    "uuid": "3358297d-f096-441c-92e8-72add854c312"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C7 on F.Cu",
+                    "pos": {
+                        "x": 131.5875,
+                        "y": 92.8
+                    },
+                    "uuid": "bf653c85-21fc-4363-a06e-5e4d73a52508"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(C5-Pad1)] of C5 on F.Cu",
+                    "pos": {
+                        "x": 142.8,
+                        "y": 98.6625
+                    },
+                    "uuid": "eeaebf85-36af-44c7-8bac-a951e2332e79"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [/XTAL2] of C2 on F.Cu",
+                    "pos": {
+                        "x": 129.5125,
+                        "y": 86.3
+                    },
+                    "uuid": "f6b2e73e-11c2-460f-8683-f66ee14ac236"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D3-Pad2)] of D3 on F.Cu",
+                    "pos": {
+                        "x": 155.445,
+                        "y": 87.05
+                    },
+                    "uuid": "038e5591-ecda-4ad4-a156-0a049dba0ab5"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2528 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D1-Pad2)] of D1 on F.Cu",
+                    "pos": {
+                        "x": 164.025,
+                        "y": 87.05
+                    },
+                    "uuid": "57c704f8-94d3-4ec2-b503-d003aa82e1ec"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH pad of H3",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 75.0
+                    },
+                    "uuid": "c582bd63-4253-4360-a3df-fef45794f524"
+                },
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 88.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a9178e"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "items": [
+                {
+                    "description": "NPTH pad of H4",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 101.0
+                    },
+                    "uuid": "24276481-e73b-4156-a1d3-30033719a7b6"
+                },
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 88.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a9178e"
+                }
+            ],
+            "severity": "error",
+            "type": "npth_inside_courtyard"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4402 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 103.0
+                    },
+                    "uuid": "68a7c1e8-fa39-4dff-91bc-48e7e62203ce"
+                },
+                {
+                    "description": "Track [+5V] on F.Cu, length 2.9837 mm",
+                    "pos": {
+                        "x": 136.56,
+                        "y": 100.35
+                    },
+                    "uuid": "5c71b1c0-74b5-445a-8c73-39282c272d6f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4402 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 103.0
+                    },
+                    "uuid": "68a7c1e8-fa39-4dff-91bc-48e7e62203ce"
+                },
+                {
+                    "description": "Track [+5V] on F.Cu, length 12.0707 mm",
+                    "pos": {
+                        "x": 138.6698,
+                        "y": 102.4598
+                    },
+                    "uuid": "afd4ba96-7f8c-4e79-8bfe-27abf9ab91bc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4402 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 103.0
+                    },
+                    "uuid": "68a7c1e8-fa39-4dff-91bc-48e7e62203ce"
+                },
+                {
+                    "description": "Track [+5V] on F.Cu, length 1.9229 mm",
+                    "pos": {
+                        "x": 150.7405,
+                        "y": 102.4598
+                    },
+                    "uuid": "4a7ab7a1-91fc-4e6c-bd35-67445e366f41"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3670 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 73.0
+                    },
+                    "uuid": "f4f19baa-2103-4d7c-8a62-eb2f46bf7d36"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.3708,
+                        "y": 73.767
+                    },
+                    "uuid": "a726b30c-ca5d-4efe-850a-e6636f9c85f3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4154 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 73.0
+                    },
+                    "uuid": "f4f19baa-2103-4d7c-8a62-eb2f46bf7d36"
+                },
+                {
+                    "description": "Track [/MISO] on F.Cu, length 2.5816 mm",
+                    "pos": {
+                        "x": 130.7422,
+                        "y": 73.5154
+                    },
+                    "uuid": "ec438584-1f5c-424a-ad81-d530ffa93255"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 73.0
+                    },
+                    "uuid": "f4f19baa-2103-4d7c-8a62-eb2f46bf7d36"
+                },
+                {
+                    "description": "Via [/MISO] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 157.58,
+                        "y": 73.77
+                    },
+                    "uuid": "16d35740-6248-41a2-ae56-41f95466b943"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4154 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 73.0
+                    },
+                    "uuid": "f4f19baa-2103-4d7c-8a62-eb2f46bf7d36"
+                },
+                {
+                    "description": "Track [/MISO] on F.Cu, length 0.3601 mm",
+                    "pos": {
+                        "x": 157.3254,
+                        "y": 73.5154
+                    },
+                    "uuid": "a200a122-6246-4956-bba9-5733644812e8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4154 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 73.0
+                    },
+                    "uuid": "f4f19baa-2103-4d7c-8a62-eb2f46bf7d36"
+                },
+                {
+                    "description": "Track [/MISO] on F.Cu, length 26.5832 mm",
+                    "pos": {
+                        "x": 130.7422,
+                        "y": 73.5154
+                    },
+                    "uuid": "29397361-fe26-45b3-ba9e-ca4b03647a48"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4769 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 103.0
+                    },
+                    "uuid": "68a7c1e8-fa39-4dff-91bc-48e7e62203ce"
+                },
+                {
+                    "description": "Track [/IO17] on B.Cu, length 6.7430 mm",
+                    "pos": {
+                        "x": 159.9354,
+                        "y": 102.4231
+                    },
+                    "uuid": "74011828-5104-4525-bd73-0abfdca6e8de"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4769 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 103.0
+                    },
+                    "uuid": "68a7c1e8-fa39-4dff-91bc-48e7e62203ce"
+                },
+                {
+                    "description": "Track [/IO17] on B.Cu, length 8.7666 mm",
+                    "pos": {
+                        "x": 151.1688,
+                        "y": 102.4231
+                    },
+                    "uuid": "ebda2483-65fe-42ee-bb7f-18b17d635887"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4769 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 103.0
+                    },
+                    "uuid": "68a7c1e8-fa39-4dff-91bc-48e7e62203ce"
+                },
+                {
+                    "description": "Track [/IO17] on B.Cu, length 1.5054 mm",
+                    "pos": {
+                        "x": 150.1043,
+                        "y": 101.3586
+                    },
+                    "uuid": "0b1ec4fc-33c4-4aec-aac1-ee8a1d2f5570"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2790 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 75.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000620f1174"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Board'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 155.29,
+                        "y": 76.66
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000620ef4c4"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 147.05,
+                        "y": 75.53
+                    },
+                    "uuid": "00000000-0000-0000-0000-000063d7aa14"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 144.83,
+                        "y": 75.53
+                    },
+                    "uuid": "00000000-0000-0000-0000-000063d7aa03"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 163.34,
+                        "y": 78.59
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a915cf"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 163.32,
+                        "y": 80.23
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a915be"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SW_SPST_Omron_B3FS-100xP' does not match copy in library 'Button_Switch_SMD'",
+            "items": [
+                {
+                    "description": "Footprint SW2",
+                    "pos": {
+                        "x": 152.5,
+                        "y": 93.4
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a91686"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Board'",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 163.4,
+                        "y": 95.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006229a2c3"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 145.93,
+                        "y": 78.37
+                    },
+                    "uuid": "00000000-0000-0000-0000-000062299e65"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm' does not match copy in library 'Jumper'",
+            "items": [
+                {
+                    "description": "Footprint JP2",
+                    "pos": {
+                        "x": 144.05,
+                        "y": 75.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000062299d64"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm' does not match copy in library 'Jumper'",
+            "items": [
+                {
+                    "description": "Footprint JP1",
+                    "pos": {
+                        "x": 147.6,
+                        "y": 75.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000062299d52"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOT-223-3_TabPin2' does not match copy in library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 127.5,
+                        "y": 78.1
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006212bad0"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Board'",
+            "items": [
+                {
+                    "description": "Footprint DS1",
+                    "pos": {
+                        "x": 135.48,
+                        "y": 89.75
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a9136a"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'SW_SPST_Omron_B3FS-100xP' does not match copy in library 'Button_Switch_SMD'",
+            "items": [
+                {
+                    "description": "Footprint SW3",
+                    "pos": {
+                        "x": 160.8,
+                        "y": 93.4
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a916a6"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Crystal_SMD_HC49-SD' does not match copy in library 'Crystal'",
+            "items": [
+                {
+                    "description": "Footprint Y1",
+                    "pos": {
+                        "x": 125.4,
+                        "y": 89.3
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a917b1"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Board'",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 158.9,
+                        "y": 100.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000620f1576"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Board'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 75.8
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a91475"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'ESP32-WROOM-32' does not match copy in library 'RF_Module'",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 88.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a9178e"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TQFP-44_10x10mm_P0.8mm' does not match copy in library 'Package_QFP'",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 140.2,
+                        "y": 90.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a9171f"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R12",
+                    "pos": {
+                        "x": 145.5,
+                        "y": 92.5
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a91646"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 145.9,
+                        "y": 80.59
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a91635"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 150.25,
+                        "y": 84.15
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a91624"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 154.5,
+                        "y": 84.15
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a91613"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 159.2,
+                        "y": 101.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a91602"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 151.0,
+                        "y": 101.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a915f1"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 158.75,
+                        "y": 84.15
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a915e0"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 125.6,
+                        "y": 97.5
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a915ad"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 163.0,
+                        "y": 84.15
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a9159c"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder' does not match copy in library 'LED_SMD'",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 150.25,
+                        "y": 87.05
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a9143e"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder' does not match copy in library 'LED_SMD'",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 154.42,
+                        "y": 87.05
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a9142b"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder' does not match copy in library 'LED_SMD'",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 158.75,
+                        "y": 87.05
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a91418"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder' does not match copy in library 'LED_SMD'",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 163.0,
+                        "y": 87.05
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a91405"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 130.55,
+                        "y": 92.8
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a913f2"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 146.5,
+                        "y": 99.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a913e1"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 142.8,
+                        "y": 99.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a913d0"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 134.5,
+                        "y": 79.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a913bf"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 134.5,
+                        "y": 76.5
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a9139d"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 130.55,
+                        "y": 86.3
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a9138c"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 130.588,
+                        "y": 89.55
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061a9137b"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R14",
+                    "pos": {
+                        "x": 145.95,
+                        "y": 75.54
+                    },
+                    "uuid": "60da7272-9e58-454c-a766-7213af738b43"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R13",
+                    "pos": {
+                        "x": 143.7,
+                        "y": 75.54
+                    },
+                    "uuid": "aa66e02d-8bf2-4d05-8ecb-b53abed4fdc7"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R5",
+                    "pos": {
+                        "x": 161.23,
+                        "y": 78.6
+                    },
+                    "uuid": "61dbab58-0057-49bb-8a2e-63d80e372e36"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R4",
+                    "pos": {
+                        "x": 161.24,
+                        "y": 80.24
+                    },
+                    "uuid": "dfe357be-83b3-4bb5-8095-fa8a0443f6f3"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        }
+    ]
+}
