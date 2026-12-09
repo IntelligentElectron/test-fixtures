@@ -1,0 +1,2809 @@
+(export
+	(version "E")
+	(design
+		(source "USB Switch.kicad_sch")
+		(date "")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "KVM Project - Módulo USB 3.0")
+				(company)
+				(rev)
+				(date "2023-09-01")
+				(source "USB Switch.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "D1")
+			(value "LED")
+			(footprint "LED_SMD:LED_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "LED_SMD:LED_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB Switch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "USB Switch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cf375a86-f856-4b7f-b824-a28ee7f6cef9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "Conn_01x05_Socket")
+			(footprint "Connector_Wire:SolderWire-0.5sqmm_1x05_P4.8mm_D0.9mm_OD2.3mm")
+			(fields
+				(field
+					(name "Footprint") "Connector_Wire:SolderWire-0.5sqmm_1x05_P4.8mm_D0.9mm_OD2.3mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "Conn_01x05_Socket")
+				(description "Generic connector, single row, 01x05, script generated")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB Switch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "USB Switch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "07280dd0-ca91-4ad7-9ff9-7e73b41e42bd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "167R")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB Switch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "USB Switch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "df40cb8c-803d-4345-8da6-25e0609038b9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB Switch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "USB Switch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b4473b71-aff6-4650-819a-ba732c068b3e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB Switch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "USB Switch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bbee68bb-95e5-4cfc-8ae0-6039f314a3a1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB Switch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "USB Switch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "df1035ea-7701-4a60-bc51-5355ed632f9b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "S?")
+			(value "HD3SS215IRTQR")
+			(footprint "QFN50P800X800X100-57N")
+			(fields
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "Package") "QFN50P800X800X100-57N")
+				(field
+					(name "Footprint") "QFN50P800X800X100-57N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "")
+				(part "HD3SS215IRTQR_1")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Package")
+				(value "QFN50P800X800X100-57N")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB Switch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "USB Switch.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4edbac11-1897-46ca-a8e2-12d2512ebb43" "068a0dac-c778-45b1-b5d5-7f1e250f878a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "56")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "53")
+						)
+						(pin
+							(num "54")
+						)
+						(pin
+							(num "50")
+						)
+						(pin
+							(num "51")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "57")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "55")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "52")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "USB?")
+			(value "USB3_Molex_48393-0003")
+			(footprint "Custom_Footprints:USB3_Molex_48393-0003")
+			(datasheet "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/483/48393/483930003_sd.pdf?inline")
+			(fields
+				(field
+					(name "Height") "7.11")
+				(field
+					(name "Mouser Part Number") "538-48393-0003")
+				(field
+					(name "Mouser Price/Stock") "https://www.mouser.co.uk/ProductDetail/Molex/48393-0003?qs=KpdAywxU010pLgWj887I%252Bw%3D%3D")
+				(field
+					(name "Manufacturer_Name") "Molex")
+				(field
+					(name "Manufacturer_Part_Number") "48393-0003")
+				(field
+					(name "Footprint") "Custom_Footprints:USB3_Molex_48393-0003")
+				(field
+					(name "Datasheet") "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/483/48393/483930003_sd.pdf?inline")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Custom")
+				(part "USB3_Molex_48393-0003")
+				(description "MOLEX - 48393-0003 - USB Connector, USB Type A, USB 3.0, Receptacle, 9 Ways, Through Hole Mount, Right Angle")
+			)
+			(property
+				(name "Height")
+				(value "7.11")
+			)
+			(property
+				(name "Mouser Part Number")
+				(value "538-48393-0003")
+			)
+			(property
+				(name "Mouser Price/Stock")
+				(value "https://www.mouser.co.uk/ProductDetail/Molex/48393-0003?qs=KpdAywxU010pLgWj887I%252Bw%3D%3D")
+			)
+			(property
+				(name "Manufacturer_Name")
+				(value "Molex")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "48393-0003")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB Switch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "USB Switch.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f34d072d-7696-45b0-82d2-324c738a5262" "412cd9ef-0b2e-48b4-94be-db394cf02cee"
+				"ebadd20a-3fa7-45d8-9797-e6d901e94a66" "3483919e-55e2-4e7a-9cbd-927effb23f84"
+			)
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "MH4")
+						)
+						(pin
+							(num "MH3")
+						)
+						(pin
+							(num "MH2")
+						)
+						(pin
+							(num "MH1")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "")
+			(part "HD3SS215IRTQR_1")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "HD3SS215IRTQR")
+				(field
+					(name "Footprint") "QFN50P800X800X100-57N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "Package") "QFN50P800X800X100-57N")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "AUX_SEL")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "D0_C+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "D0_C-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "GND0")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "D1_C+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "D1_C-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "GND1")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "D2_C+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "D2_C-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "GND2")
+					(type "power_in")
+				)
+				(pin
+					(num "11")
+					(name "D3_C+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "D3_C-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "AUX_C+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "AUX_C-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "HPD_C")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "HPD_A")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "HPD_B")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "DDC_CLK_C")
+					(type "input")
+				)
+				(pin
+					(num "19")
+					(name "VDD0")
+					(type "power_in")
+				)
+				(pin
+					(num "20")
+					(name "NC0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "21")
+					(name "NC1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "DDC_CLK_B")
+					(type "input")
+				)
+				(pin
+					(num "23")
+					(name "DDC_DAT_B")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "AUX_B+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "AUX_B-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "DDC_DAT_C")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "DDC_CLK_A")
+					(type "input")
+				)
+				(pin
+					(num "28")
+					(name "DDC_DAT_A")
+					(type "bidirectional")
+				)
+				(pin
+					(num "29")
+					(name "AUX_A-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "AUX_A+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "D3_B-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "D3_B+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "33")
+					(name "GND3")
+					(type "power_in")
+				)
+				(pin
+					(num "34")
+					(name "D2_B-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "D2_B+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "GND4")
+					(type "power_in")
+				)
+				(pin
+					(num "37")
+					(name "D1_B-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "D1_B+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "39")
+					(name "GND5")
+					(type "power_in")
+				)
+				(pin
+					(num "40")
+					(name "D0_B-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "41")
+					(name "D0_B+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "42")
+					(name "NC2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "43")
+					(name "OE")
+					(type "input")
+				)
+				(pin
+					(num "44")
+					(name "D3_A-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "45")
+					(name "D3_A+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "46")
+					(name "GND6")
+					(type "power_in")
+				)
+				(pin
+					(num "47")
+					(name "D2_A-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "48")
+					(name "D2_A+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "49")
+					(name "GND7")
+					(type "power_in")
+				)
+				(pin
+					(num "50")
+					(name "D1_A-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "51")
+					(name "D1_A+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "52")
+					(name "GND8")
+					(type "power_in")
+				)
+				(pin
+					(num "53")
+					(name "D0_A-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "54")
+					(name "D0_A+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "55")
+					(name "VDD1")
+					(type "power_in")
+				)
+				(pin
+					(num "56")
+					(name "DX_SEL")
+					(type "input")
+				)
+				(pin
+					(num "57")
+					(name "PAD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "Conn_01x05_Socket")
+			(description "Generic connector, single row, 01x05, script generated")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x05_Socket")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x05, script generated")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Custom")
+			(part "USB3_Molex_48393-0003")
+			(description "MOLEX - 48393-0003 - USB Connector, USB Type A, USB 3.0, Receptacle, 9 Ways, Through Hole Mount, Right Angle")
+			(docs "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/483/48393/483930003_sd.pdf?inline")
+			(fields
+				(field
+					(name "Reference") "U?")
+				(field
+					(name "Value") "USB3_Molex_48393-0003")
+				(field
+					(name "Footprint") "Custom_Footprints:USB3_Molex_48393-0003")
+				(field
+					(name "Datasheet") "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/483/48393/483930003_sd.pdf?inline")
+				(field
+					(name "Description") "MOLEX - 48393-0003 - USB Connector, USB Type A, USB 3.0, Receptacle, 9 Ways, Through Hole Mount, Right Angle")
+				(field
+					(name "Height") "7.11")
+				(field
+					(name "Mouser Part Number") "538-48393-0003")
+				(field
+					(name "Mouser Price/Stock") "https://www.mouser.co.uk/ProductDetail/Molex/48393-0003?qs=KpdAywxU010pLgWj887I%252Bw%3D%3D")
+				(field
+					(name "Manufacturer_Name") "Molex")
+				(field
+					(name "Manufacturer_Part_Number") "48393-0003")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "D-")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "D+")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "SSRX-")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "SSRX+")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "GND_DRAIN")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "SSTX-")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "SSTX+")
+					(type "passive")
+				)
+				(pin
+					(num "MH1")
+					(name "MH1")
+					(type "passive")
+				)
+				(pin
+					(num "MH2")
+					(name "MH2")
+					(type "passive")
+				)
+				(pin
+					(num "MH3")
+					(name "MH3")
+					(type "passive")
+				)
+				(pin
+					(num "MH4")
+					(name "MH4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/+5V")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "S?")
+				(pin "19")
+				(pinfunction "VDD0_19")
+				(pintype "power_in")
+			)
+			(node
+				(ref "S?")
+				(pin "43")
+				(pinfunction "OE_43")
+				(pintype "input")
+			)
+			(node
+				(ref "S?")
+				(pin "55")
+				(pinfunction "VDD1_55")
+				(pintype "power_in")
+			)
+			(node
+				(ref "USB?")
+				(pin "1")
+				(pinfunction "VBUS_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "/CLOCK")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/D0+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "2")
+				(pinfunction "D0_C+_2")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "3")
+				(pinfunction "D+_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/D0-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "3")
+				(pinfunction "D0_C-_3")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "2")
+				(pinfunction "D-_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/D1+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "5")
+				(pinfunction "D1_C+_5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "6")
+				(pinfunction "SSRX+_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/D1-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "6")
+				(pinfunction "D1_C-_6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "5")
+				(pinfunction "SSRX-_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/D2+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "8")
+				(pinfunction "D2_C+_8")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "9")
+				(pinfunction "SSTX+_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/D2-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "9")
+				(pinfunction "D2_C-_9")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "8")
+				(pinfunction "SSTX-_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/S0")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "S?")
+				(pin "1")
+				(pinfunction "AUX_SEL_1")
+				(pintype "input")
+			)
+			(node
+				(ref "S?")
+				(pin "56")
+				(pinfunction "DX_SEL_56")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "10")
+			(name "/S1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "S?")
+				(pin "1")
+				(pinfunction "AUX_SEL_1")
+				(pintype "input")
+			)
+			(node
+				(ref "S?")
+				(pin "56")
+				(pinfunction "DX_SEL_56")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "11")
+			(name "/USB_AB_D0+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "2")
+				(pinfunction "D0_C+_2")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "S?")
+				(pin "54")
+				(pinfunction "D0_A+_54")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "/USB_AB_D0-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "3")
+				(pinfunction "D0_C-_3")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "S?")
+				(pin "53")
+				(pinfunction "D0_A-_53")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "/USB_AB_D1+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "5")
+				(pinfunction "D1_C+_5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "S?")
+				(pin "51")
+				(pinfunction "D1_A+_51")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "/USB_AB_D1-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "50")
+				(pinfunction "D1_A-_50")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "S?")
+				(pin "6")
+				(pinfunction "D1_C-_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "15")
+			(name "/USB_AB_D2+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "48")
+				(pinfunction "D2_A+_48")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "S?")
+				(pin "8")
+				(pinfunction "D2_C+_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "16")
+			(name "/USB_AB_D2-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "47")
+				(pinfunction "D2_A-_47")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "S?")
+				(pin "9")
+				(pinfunction "D2_C-_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "17")
+			(name "/USB_A_D0+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "54")
+				(pinfunction "D0_A+_54")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "3")
+				(pinfunction "D+_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "/USB_A_D0-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "53")
+				(pinfunction "D0_A-_53")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "2")
+				(pinfunction "D-_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "/USB_A_D1+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "51")
+				(pinfunction "D1_A+_51")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "6")
+				(pinfunction "SSRX+_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "/USB_A_D1-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "50")
+				(pinfunction "D1_A-_50")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "5")
+				(pinfunction "SSRX-_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "/USB_A_D2+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "48")
+				(pinfunction "D2_A+_48")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "9")
+				(pinfunction "SSTX+_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "/USB_A_D2-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "47")
+				(pinfunction "D2_A-_47")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "8")
+				(pinfunction "SSTX-_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "/USB_B_D0+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "41")
+				(pinfunction "D0_B+_41")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "3")
+				(pinfunction "D+_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "/USB_B_D0-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "40")
+				(pinfunction "D0_B-_40")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "2")
+				(pinfunction "D-_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "/USB_B_D1+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "38")
+				(pinfunction "D1_B+_38")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "6")
+				(pinfunction "SSRX+_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "/USB_B_D1-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "37")
+				(pinfunction "D1_B-_37")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "5")
+				(pinfunction "SSRX-_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "/USB_B_D2+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "35")
+				(pinfunction "D2_B+_35")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "9")
+				(pinfunction "SSTX+_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "/USB_B_D2-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "34")
+				(pinfunction "D2_B-_34")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "8")
+				(pinfunction "SSTX-_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "/USB_C_D0+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "41")
+				(pinfunction "D0_B+_41")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "3")
+				(pinfunction "D+_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "/USB_C_D0-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "40")
+				(pinfunction "D0_B-_40")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "2")
+				(pinfunction "D-_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "/USB_C_D1+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "38")
+				(pinfunction "D1_B+_38")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "6")
+				(pinfunction "SSRX+_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "/USB_C_D1-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "37")
+				(pinfunction "D1_B-_37")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "5")
+				(pinfunction "SSRX-_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "/USB_C_D2+")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "35")
+				(pinfunction "D2_B+_35")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "9")
+				(pinfunction "SSTX+_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "/USB_C_D2-")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "34")
+				(pinfunction "D2_B-_34")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "USB?")
+				(pin "8")
+				(pinfunction "SSTX-_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "S?")
+				(pin "10")
+				(pinfunction "GND2_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "S?")
+				(pin "33")
+				(pinfunction "GND3_33")
+				(pintype "power_in")
+			)
+			(node
+				(ref "S?")
+				(pin "36")
+				(pinfunction "GND4_36")
+				(pintype "power_in")
+			)
+			(node
+				(ref "S?")
+				(pin "39")
+				(pinfunction "GND5_39")
+				(pintype "power_in")
+			)
+			(node
+				(ref "S?")
+				(pin "4")
+				(pinfunction "GND0_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "S?")
+				(pin "46")
+				(pinfunction "GND6_46")
+				(pintype "power_in")
+			)
+			(node
+				(ref "S?")
+				(pin "49")
+				(pinfunction "GND7_49")
+				(pintype "power_in")
+			)
+			(node
+				(ref "S?")
+				(pin "52")
+				(pinfunction "GND8_52")
+				(pintype "power_in")
+			)
+			(node
+				(ref "S?")
+				(pin "57")
+				(pinfunction "PAD_57")
+				(pintype "passive")
+			)
+			(node
+				(ref "S?")
+				(pin "7")
+				(pinfunction "GND1_7")
+				(pintype "power_in")
+			)
+			(node
+				(ref "USB?")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "USB?")
+				(pin "7")
+				(pinfunction "GND_DRAIN_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "unconnected-(S?-96efd5e4-Pad11)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "11")
+				(pinfunction "D3_C+_11")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "38")
+			(name "unconnected-(S?-96efd5e4-Pad12)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "12")
+				(pinfunction "D3_C-_12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "39")
+			(name "unconnected-(S?-96efd5e4-Pad13)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "13")
+				(pinfunction "AUX_C+_13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "40")
+			(name "unconnected-(S?-96efd5e4-Pad14)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "14")
+				(pinfunction "AUX_C-_14")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "41")
+			(name "unconnected-(S?-96efd5e4-Pad15)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "15")
+				(pinfunction "HPD_C_15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "42")
+			(name "unconnected-(S?-96efd5e4-Pad16)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "16")
+				(pinfunction "HPD_A_16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "43")
+			(name "unconnected-(S?-96efd5e4-Pad17)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "17")
+				(pinfunction "HPD_B_17")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "44")
+			(name "unconnected-(S?-96efd5e4-Pad18)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "18")
+				(pinfunction "DDC_CLK_C_18")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(S?-96efd5e4-Pad20)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "20")
+				(pinfunction "NC0_20")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "46")
+			(name "unconnected-(S?-96efd5e4-Pad21)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "21")
+				(pinfunction "NC1_21")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "47")
+			(name "unconnected-(S?-96efd5e4-Pad22)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "22")
+				(pinfunction "DDC_CLK_B_22")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "48")
+			(name "unconnected-(S?-96efd5e4-Pad23)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "23")
+				(pinfunction "DDC_DAT_B_23")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "49")
+			(name "unconnected-(S?-96efd5e4-Pad24)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "24")
+				(pinfunction "AUX_B+_24")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "50")
+			(name "unconnected-(S?-96efd5e4-Pad25)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "25")
+				(pinfunction "AUX_B-_25")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "51")
+			(name "unconnected-(S?-96efd5e4-Pad26)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "26")
+				(pinfunction "DDC_DAT_C_26")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "52")
+			(name "unconnected-(S?-96efd5e4-Pad27)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "27")
+				(pinfunction "DDC_CLK_A_27")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "53")
+			(name "unconnected-(S?-96efd5e4-Pad28)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "28")
+				(pinfunction "DDC_DAT_A_28")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(S?-96efd5e4-Pad29)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "29")
+				(pinfunction "AUX_A-_29")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(S?-96efd5e4-Pad30)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "30")
+				(pinfunction "AUX_A+_30")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(S?-96efd5e4-Pad31)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "31")
+				(pinfunction "D3_B-_31")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(S?-96efd5e4-Pad32)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "32")
+				(pinfunction "D3_B+_32")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(S?-96efd5e4-Pad42)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "42")
+				(pinfunction "NC2_42")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(S?-96efd5e4-Pad44)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "44")
+				(pinfunction "D3_A-_44")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(S?-96efd5e4-Pad45)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "45")
+				(pinfunction "D3_A+_45")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(S?-c0abc3db-Pad11)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "11")
+				(pinfunction "D3_C+_11")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "62")
+			(name "unconnected-(S?-c0abc3db-Pad12)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "12")
+				(pinfunction "D3_C-_12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "63")
+			(name "unconnected-(S?-c0abc3db-Pad13)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "13")
+				(pinfunction "AUX_C+_13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "64")
+			(name "unconnected-(S?-c0abc3db-Pad14)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "14")
+				(pinfunction "AUX_C-_14")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "65")
+			(name "unconnected-(S?-c0abc3db-Pad15)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "15")
+				(pinfunction "HPD_C_15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "66")
+			(name "unconnected-(S?-c0abc3db-Pad16)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "16")
+				(pinfunction "HPD_A_16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(S?-c0abc3db-Pad17)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "17")
+				(pinfunction "HPD_B_17")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(S?-c0abc3db-Pad18)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "18")
+				(pinfunction "DDC_CLK_C_18")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(S?-c0abc3db-Pad20)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "20")
+				(pinfunction "NC0_20")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(S?-c0abc3db-Pad21)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "21")
+				(pinfunction "NC1_21")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(S?-c0abc3db-Pad22)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "22")
+				(pinfunction "DDC_CLK_B_22")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(S?-c0abc3db-Pad23)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "23")
+				(pinfunction "DDC_DAT_B_23")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(S?-c0abc3db-Pad24)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "24")
+				(pinfunction "AUX_B+_24")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(S?-c0abc3db-Pad25)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "25")
+				(pinfunction "AUX_B-_25")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(S?-c0abc3db-Pad26)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "26")
+				(pinfunction "DDC_DAT_C_26")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(S?-c0abc3db-Pad27)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "27")
+				(pinfunction "DDC_CLK_A_27")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "77")
+			(name "unconnected-(S?-c0abc3db-Pad28)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "28")
+				(pinfunction "DDC_DAT_A_28")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "78")
+			(name "unconnected-(S?-c0abc3db-Pad29)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "29")
+				(pinfunction "AUX_A-_29")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "79")
+			(name "unconnected-(S?-c0abc3db-Pad30)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "30")
+				(pinfunction "AUX_A+_30")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "80")
+			(name "unconnected-(S?-c0abc3db-Pad31)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "31")
+				(pinfunction "D3_B-_31")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "81")
+			(name "unconnected-(S?-c0abc3db-Pad32)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "32")
+				(pinfunction "D3_B+_32")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "82")
+			(name "unconnected-(S?-c0abc3db-Pad42)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "42")
+				(pinfunction "NC2_42")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "83")
+			(name "unconnected-(S?-c0abc3db-Pad44)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "44")
+				(pinfunction "D3_A-_44")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "84")
+			(name "unconnected-(S?-c0abc3db-Pad45)")
+			(class "Default")
+			(node
+				(ref "S?")
+				(pin "45")
+				(pinfunction "D3_A+_45")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "85")
+			(name "unconnected-(USB?-9baf252d-Pad1)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "1")
+				(pinfunction "VBUS_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "86")
+			(name "unconnected-(USB?-9baf252d-Pad4)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "87")
+			(name "unconnected-(USB?-9baf252d-Pad7)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "7")
+				(pinfunction "GND_DRAIN_7")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "88")
+			(name "unconnected-(USB?-9baf252d-PadMH1)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH1")
+				(pinfunction "MH1_MH1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "89")
+			(name "unconnected-(USB?-9baf252d-PadMH2)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH2")
+				(pinfunction "MH2_MH2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "90")
+			(name "unconnected-(USB?-9baf252d-PadMH3)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH3")
+				(pinfunction "MH3_MH3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "91")
+			(name "unconnected-(USB?-9baf252d-PadMH4)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH4")
+				(pinfunction "MH4_MH4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "92")
+			(name "unconnected-(USB?-2742f88b-PadMH1)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH1")
+				(pinfunction "MH1_MH1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "93")
+			(name "unconnected-(USB?-2742f88b-PadMH2)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH2")
+				(pinfunction "MH2_MH2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "94")
+			(name "unconnected-(USB?-2742f88b-PadMH3)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH3")
+				(pinfunction "MH3_MH3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "95")
+			(name "unconnected-(USB?-2742f88b-PadMH4)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH4")
+				(pinfunction "MH4_MH4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "96")
+			(name "unconnected-(USB?-14423798-Pad1)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "1")
+				(pinfunction "VBUS_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "97")
+			(name "unconnected-(USB?-14423798-Pad4)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "98")
+			(name "unconnected-(USB?-14423798-Pad7)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "7")
+				(pinfunction "GND_DRAIN_7")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "99")
+			(name "unconnected-(USB?-14423798-PadMH1)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH1")
+				(pinfunction "MH1_MH1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "100")
+			(name "unconnected-(USB?-14423798-PadMH2)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH2")
+				(pinfunction "MH2_MH2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "101")
+			(name "unconnected-(USB?-14423798-PadMH3)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH3")
+				(pinfunction "MH3_MH3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "102")
+			(name "unconnected-(USB?-14423798-PadMH4)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH4")
+				(pinfunction "MH4_MH4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "103")
+			(name "unconnected-(USB?-d7673126-Pad1)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "1")
+				(pinfunction "VBUS_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "104")
+			(name "unconnected-(USB?-d7673126-Pad4)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "105")
+			(name "unconnected-(USB?-d7673126-Pad7)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "7")
+				(pinfunction "GND_DRAIN_7")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "106")
+			(name "unconnected-(USB?-d7673126-PadMH1)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH1")
+				(pinfunction "MH1_MH1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "107")
+			(name "unconnected-(USB?-d7673126-PadMH2)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH2")
+				(pinfunction "MH2_MH2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "108")
+			(name "unconnected-(USB?-d7673126-PadMH3)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH3")
+				(pinfunction "MH3_MH3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "109")
+			(name "unconnected-(USB?-d7673126-PadMH4)")
+			(class "Default")
+			(node
+				(ref "USB?")
+				(pin "MH4")
+				(pinfunction "MH4_MH4")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)
