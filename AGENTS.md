@@ -5,6 +5,9 @@ tooling. Consumed by **universal-netlist** and **pcb-lens** (as a git submodule 
 `test/fixtures`) for CI tests. See `README.md`; attribution in `NOTICE.md`.
 
 ## Structure
+- `kicad-boards/` — KiCad boards with no schematic, for the board reader: a `.kicad_pcb` with its project file
+  and custom rules file (`.kicad_dru`), and in `plots/` the design rule check report of `kicad-cli` and the net class
+  KiCad resolves each net to. The two here are boards whose report cites custom rules by name.
 - `kicad/` — 19 KiCad projects, deliberately diverse for **KiCad parser development**:
   flat → deep hierarchy (up to 24 sheets, depth 5), buses, global/hierarchical labels,
   power symbols, varied domains. Exactly one single-sheet design among the schematic fixtures
