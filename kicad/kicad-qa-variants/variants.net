@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "/Users/valentino/Developer/IntelligentElectron/designs-dataset/kicad-corpus/SamirDawar__BaseBoard/kicad/qa/data/cli/variants/variants.kicad_sch")
+		(source "variants.kicad_sch")
 		(date "2026-09-11T13:59:12")
 		(tool "Eeschema 10.0.5")
 		(sheet
