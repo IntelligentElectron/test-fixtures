@@ -48,7 +48,7 @@ within each directory where available.
 | OSHW-Jetson-Series | [Seeed-Studio/OSHW-Jetson-Series](https://github.com/Seeed-Studio/OSHW-Jetson-Series) | Apache 2.0 | Seeed Studio |
 | parallella-aafm | [parallella/parallella-hw](https://github.com/parallella/parallella-hw/tree/master/aafm) | CC BY-SA 3.0 US | Parallella Foundation |
 | parallella-meta-carrier | [parallella/parallella-hw](https://github.com/parallella/parallella-hw/tree/master/meta_carrier) | CC BY-SA 3.0 US | Parallella Foundation |
-| parallella-board | [parallella/parallella-hw](https://github.com/parallella/parallella-hw/tree/af1d6ec/parallella/src) (`parallella_layout.brd`, commit af1d6ec; the board `ipc2581/parallella-RevB.xml` is Allegro's IPC-2581 export of) | CC BY-SA 3.0 US | Parallella Foundation |
+| parallella-board | [parallella/parallella-hw](https://github.com/parallella/parallella-hw/tree/af1d6ec/parallella/src) (`parallella_layout.brd`, commit af1d6ec; `ipc2581/parallella-RevB.xml` is its IPC-2581 export) | CC BY-SA 3.0 US | Parallella Foundation |
 | pintowin-sensor-board | [4lc0n/PinToWin](https://github.com/4lc0n/PinToWin) | MIT | 4lc0n |
 | scr-236 | [janghe11/Allegro_OrCAD_PCB_Design](https://github.com/janghe11/Allegro_OrCAD_PCB_Design/tree/master/1004) | No license file | janghe11 |
 | dune-gps-interface-board | [uob-hep-cad/upenn-dune-gib](https://github.com/uob-hep-cad/upenn-dune-gib/tree/main/allegro) (`gps_interface_boardv49dc_downrev.brd`, last changed in commit d661b0a; a fork of DavidCussans/upenn-dune-gib) | No license file | David Cussans and the DUNE GPS Interface Board contributors |
